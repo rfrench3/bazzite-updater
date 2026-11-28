@@ -19,28 +19,6 @@ Kirigami.Page {
     // Global drawer gamepad labels are placed in the page titles
     title: GP.Labels.east + GP.Labels.spacer_large + i18n("System Update")
 
-    function handleInput(buttonId: int, button_down: bool): void {
-        if (button_down == false)
-            return;
-
-        switch (buttonId) {
-        case 0: // A
-            updateButton.animateClick();
-            return;
-        }
-
-        if (consoleDrawer.drawerOpen) {
-            consoleDrawer.handleInput(buttonId, button_down);
-            return;
-        }
-
-        switch (buttonId) {
-        case 3: // Y
-            toggleConsole.trigger();
-            break;
-        }
-    }
-
     actions: [
         Kirigami.Action {
             id: updateAction
@@ -120,19 +98,6 @@ Kirigami.Page {
             ]
 
             onClosed: destroy()
-
-            function handleInput(buttonId, button_down) {
-                if (!button_down)
-                    return;
-                switch (buttonId) {
-                case 0: // A
-                    errorDialogConfirm.triggered();
-                    break;
-                case 1: // B
-                    errorDialogConfirm.triggered();
-                    break;
-                }
-            }
         }
     }
 

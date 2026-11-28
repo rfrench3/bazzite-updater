@@ -27,11 +27,6 @@ FC.FormCardPage {
     }
     property ScrollBar scrollbar: page.grabScrollbar(page)
 
-    GP.PageNavigation {
-        targetScrollbar: page.scrollbar
-        active: !globalDrawer.drawerOpen
-    }
-
     FC.FormHeader {
         title: i18n("Interface Settings")
     }

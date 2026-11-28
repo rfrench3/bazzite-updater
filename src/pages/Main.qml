@@ -52,44 +52,6 @@ StatefulApp.StatefulWindow {
         }
     }
 
-    // Handle global drawer navigation for controllers
-
-    // TODO: gamepad button handling needs a major overhaul, this should be removed when it is ready
-    Connections {
-        target: GP.Gamepad
-
-        function onButtonEvent(buttonId, button_down) {
-            if (AppDialogManager.activeDialog) {
-                AppDialogManager.activeDialog.handleInput(buttonId, button_down);
-                return;
-            }
-
-            // this is a bad system that must be fully reworked
-            if (typeof root.pageStack.currentItem.moreHandleInput === "function")
-                if (root.pageStack.currentItem.moreHandleInput(buttonId, button_down))
-                    return;
-
-            switch (buttonId) {
-            case 1: // B
-            case 4: // view, minus
-            case 6: // pause, plus
-                if (button_down)
-                    globalDrawer.drawerOpen = !globalDrawer.drawerOpen;
-                return;
-            }
-
-            if (globalDrawer.drawerOpen) {
-                globalDrawer.handleInput(buttonId, button_down);
-                return;
-            }
-
-            if (typeof root.pageStack.currentItem.handleInput === "function") {
-                root.pageStack.currentItem.handleInput(buttonId, button_down);
-                return;
-            }
-        }
-    }
-
     globalDrawer: Kirigami.GlobalDrawer {
         id: globalDrawer
 
@@ -302,29 +264,6 @@ StatefulApp.StatefulWindow {
                 globalDrawer.actions[newIndex].checked = true;
             }
         }
-
-        function handleInput(buttonId, button_down) {
-            if (!button_down)
-                return;
-
-            switch (buttonId) {
-            case 0: // A
-                drawerOpen = false;
-                break;
-            case 2: // X
-                actionQuit.triggered();
-                break;
-            case 3: // Y
-                actionReboot.triggered();
-                break;
-            case 11: // Dpad Up
-                __navigateGlobalDrawer(-1);
-                break;
-            case 12: // Dpad Down
-                __navigateGlobalDrawer(1);
-                break;
-            }
-        }
     }
 
     AppDialog {
@@ -363,19 +302,6 @@ StatefulApp.StatefulWindow {
             interval: 5000
             repeat: false
             onTriggered: root.showPassiveNotification(i18n("The app was unable to reboot. Reboot through your system menu to apply changes."))
-        }
-
-        function handleInput(buttonId, button_down) {
-            if (!button_down)
-                return;
-            switch (buttonId) {
-            case 0: // A
-                confirmReboot.triggered();
-                break;
-            case 1: // B
-                cancelReboot.triggered();
-                break;
-            }
         }
     }
 
@@ -432,24 +358,6 @@ StatefulApp.StatefulWindow {
         ]
 
         onAccepted: Qt.quit()
-
-        function handleInput(buttonId, button_down) {
-            if (!button_down)
-                return;
-
-            switch (buttonId) {
-            case 0: // A
-                confirmExit.triggered();
-                break;
-            case 1: // B
-                cancelExit.triggered();
-                break;
-            case 3: // Y
-                if (skipRebootReminder.visible)
-                    skipRebootReminder.animateClick();
-                break;
-            }
-        }
     }
 
     pageStack.initialPage: Qt.resolvedUrl("SystemUpdate.qml")

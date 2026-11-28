@@ -31,25 +31,7 @@ Kirigami.OverlayDrawer {
     maximumSize: parent.height - Kirigami.Units.gridUnit * 2.5
     preferredSize: parent.height * 0.5
 
-    function handleInput(buttonId, button_down) {
-        if (!button_down)
-            return;
-
-        switch (buttonId) {
-        case 2: // X
-            copy.animateClick();
-            break;
-        case 3: // Y
-            closeBtn.animateClick();
-            break;
-        }
-    }
-
     contentItem: RowLayout {
-
-        GP.ScrollHandler {
-            target: consoleView.scrollBar
-        }
 
         ConsoleView {
             id: consoleView

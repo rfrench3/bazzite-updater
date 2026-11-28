@@ -22,11 +22,6 @@ AppPage {
 
     title: GP.Labels.east + GP.Labels.spacer_large + i18n("Announcements")
 
-    GP.PageNavigation {
-        targetScrollbar: page.scrollBar
-        active: !globalDrawer.drawerOpen
-    }
-
     FC.FormCard {
 
         visible: modelLoader.item?.status !== XmlListModel.Ready

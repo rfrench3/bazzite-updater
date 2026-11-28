@@ -7,11 +7,6 @@ FormCard.AboutPage {
     id: page
     title: GP.Labels.east + GP.Labels.spacer_large + i18nc("@title", "About Application")
 
-    GP.PageNavigation {
-        targetScrollbar: page.grabScrollbar(page)
-        active: !globalDrawer.drawerOpen
-    }
-
     function grabScrollbar(item) {
         if (item.contentItem?.ScrollBar?.vertical)
             return item.contentItem.ScrollBar.vertical;
