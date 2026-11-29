@@ -80,6 +80,19 @@ Kirigami.Page {
         }
     ]
 
+    Keys.onPressed: event => {
+        switch (event.key) {
+        case GP.GamepadKeys.PRIMARY:
+            updateAction.trigger();
+            event.accepted = true;
+            break;
+        case GP.GamepadKeys.TERTIARY:
+            toggleConsole.trigger();
+            event.accepted = true;
+            break;
+        }
+    }
+
     Component {
         id: errorDialogComponent
 
@@ -302,6 +315,10 @@ Kirigami.Page {
     ConsoleDrawer {
         id: consoleDrawer
         model: SystemUpdateBackend.consoleModel
+
+        onOpened: consoleDrawer.forceActiveFocus(Qt.TabFocusReason)
+
+        onClosed: page.forceActiveFocus(Qt.TabFocusReason)
 
         readonly property ostreeDeployment __img: AppData.ostree.currentDeployment
         readonly property int __layeredCount: __img.layeredPackages?.length || 0

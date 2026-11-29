@@ -230,7 +230,7 @@ msgctxt "@title"
 msgid "About Application"
 msgstr "À propos"
 
-#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:201
+#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:203
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "À propos de %1"
@@ -240,58 +240,58 @@ msgctxt "@title:window"
 msgid "Bazzite Updater"
 msgstr "Mises à jour"
 
-#: src/pages/Main.qml:144 src/pages/system_update/SystemUpdate.qml:20
-#: src/pages/system_update/SystemUpdate.qml:131
+#: src/pages/Main.qml:146 src/pages/system_update/SystemUpdate.qml:20
+#: src/pages/system_update/SystemUpdate.qml:144
 msgid "System Update"
 msgstr "Mises à jour système"
 
-#: src/pages/Main.qml:156 src/pages/other_utils/OtherUtils.qml:19
+#: src/pages/Main.qml:158 src/pages/other_utils/OtherUtils.qml:19
 msgid "Other Utilities"
 msgstr "Autres outils"
 
-#: src/pages/Main.qml:168 src/pages/rebase_page/RebasePage.qml:34
+#: src/pages/Main.qml:170 src/pages/rebase_page/RebasePage.qml:34
 msgid "Rebase Helper"
 msgstr "Aide au rebasage"
 
-#: src/pages/Main.qml:180 src/pages/rss_feed/RssPage.qml:23
+#: src/pages/Main.qml:182 src/pages/rss_feed/RssPage.qml:23
 msgid "Announcements"
 msgstr "Actualité"
 
-#: src/pages/Main.qml:192 src/pages/settings/Settings.qml:17
+#: src/pages/Main.qml:194 src/pages/settings/Settings.qml:17
 msgid "Settings"
 msgstr "Paramètres"
 
-#: src/pages/Main.qml:210
+#: src/pages/Main.qml:212
 msgid "About Bazzite Updater"
 msgstr "À propos de Mises à jour"
 
-#: src/pages/Main.qml:223
+#: src/pages/Main.qml:225
 msgid "Reboot System"
 msgstr "Redémarrer le système"
 
-#: src/pages/Main.qml:234
+#: src/pages/Main.qml:236
 msgid "Quit"
 msgstr "Quitter"
 
-#: src/pages/Main.qml:250
+#: src/pages/Main.qml:252
 msgctxt "@title:window"
 msgid "Reboot System"
 msgstr "Redémarrer le système"
 
-#: src/pages/Main.qml:255
+#: src/pages/Main.qml:257
 msgid "This will reboot the system."
 msgstr "Cela va redémarrer votre appareil."
 
-#: src/pages/Main.qml:260
+#: src/pages/Main.qml:262
 msgid "Reboot"
 msgstr "Redémarrer"
 
-#: src/pages/Main.qml:266 src/pages/Main.qml:334
+#: src/pages/Main.qml:268 src/pages/Main.qml:336
 #: src/pages/rebase_page/RebasePage.qml:218
 msgid "Cancel"
 msgstr "Annuler"
 
-#: src/pages/Main.qml:283
+#: src/pages/Main.qml:285
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
@@ -299,21 +299,21 @@ msgstr ""
 "Mises à jour n'a pas pu redémarrer votre système. Veuillez redémarrer avec "
 "le menu système pour appliquer les changements."
 
-#: src/pages/Main.qml:289
+#: src/pages/Main.qml:291
 msgid "Exit Application"
 msgstr "Fermer l'application"
 
-#: src/pages/Main.qml:294
+#: src/pages/Main.qml:296
 msgid "You must reboot to apply system updates."
 msgstr "Un redémarrage est nécessaire pour appliquer les changements."
 
-#: src/pages/Main.qml:294
+#: src/pages/Main.qml:296
 msgid "No command is running, you may exit safely."
 msgstr ""
 "Aucune commande n'est en cours d'exécution, vous pouvez quitter "
 "l'application."
 
-#: src/pages/Main.qml:297
+#: src/pages/Main.qml:299
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
@@ -321,7 +321,7 @@ msgstr ""
 "Quitter l'application avant que les commandes ne soient achevées pourrait "
 "casser votre système."
 
-#: src/pages/Main.qml:299
+#: src/pages/Main.qml:301
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
@@ -329,11 +329,11 @@ msgstr ""
 "Si vous quitter l'application avant que les commandes soient achevées, ses "
 "changements ne seront pas appliqués."
 
-#: src/pages/Main.qml:309
+#: src/pages/Main.qml:311
 msgid "Do not show this again"
 msgstr "Ne plus afficher ce message"
 
-#: src/pages/Main.qml:327
+#: src/pages/Main.qml:329
 msgctxt "dialog to exit the application"
 msgid "Exit"
 msgstr "Quitter"
@@ -780,43 +780,43 @@ msgstr "Un redémarrage est nécessaire pour appliquer les changements."
 msgid "No reboot necessary."
 msgstr "Aucun redémarrage nécessaire."
 
-#: src/pages/system_update/SystemUpdate.qml:88
+#: src/pages/system_update/SystemUpdate.qml:101
 msgid "Update Error"
 msgstr "Erreur de mise à jour"
 
-#: src/pages/system_update/SystemUpdate.qml:94
+#: src/pages/system_update/SystemUpdate.qml:107
 msgid "Ok"
 msgstr "Ok"
 
-#: src/pages/system_update/SystemUpdate.qml:144
+#: src/pages/system_update/SystemUpdate.qml:157
 msgid "Click to update System Image and Software"
 msgstr "Mettre à jour l'image système et les logiciels"
 
-#: src/pages/system_update/SystemUpdate.qml:187
+#: src/pages/system_update/SystemUpdate.qml:200
 msgctxt "label, last update to the system."
 msgid "Last Update"
 msgstr "Dernière mise à jour"
 
-#: src/pages/system_update/SystemUpdate.qml:189
+#: src/pages/system_update/SystemUpdate.qml:202
 msgid "Right now!"
 msgstr "Maintenant !"
 
-#: src/pages/system_update/SystemUpdate.qml:230
+#: src/pages/system_update/SystemUpdate.qml:243
 msgid "The System Update command is not defined."
 msgstr "La commande de mise à jour système n'est pas définie."
 
-#: src/pages/system_update/SystemUpdate.qml:231
+#: src/pages/system_update/SystemUpdate.qml:244
 msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
 msgstr ""
 "Veuillez vérifier que le fichier de configuration (/etc/bazzite-updater/"
 "config.ini) est présent."
 
-#: src/pages/system_update/SystemUpdate.qml:249
+#: src/pages/system_update/SystemUpdate.qml:262
 msgctxt "progress bar displaying used storage space vs total available space"
 msgid "System Drive Used (%1)"
 msgstr "Lecteur système utilisé (%1)"
 
-#: src/pages/system_update/SystemUpdate.qml:318
+#: src/pages/system_update/SystemUpdate.qml:331
 msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] "%1 paquet superposé"
