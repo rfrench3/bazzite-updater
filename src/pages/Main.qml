@@ -39,6 +39,25 @@ StatefulApp.StatefulWindow {
         actionQuit.triggered();
     }
 
+    GP.GamepadSupport {
+        fallbackTarget: root.pageStack
+    }
+
+    onActiveFocusItemChanged: console.log("activeFocusItem: %1   %2".arg(activeFocusItem).arg(activeFocusItem.parent))
+
+    function focusCurrentPage(): void {
+        root.globalDrawer.drawerOpen = false;
+        root.pageStack.currentItem.forceActiveFocus(Qt.TabFocusReason);
+    }
+
+    contentItem.Keys.onPressed: event => {
+        if (event.key === GP.GamepadKeys.BACK) {
+            root.globalDrawer.drawerOpen = true;
+            event.accepted = true;
+            return;
+        }
+    }
+
     Shortcut {
         sequences: ["F11"]
         context: Qt.ApplicationShortcut
@@ -55,68 +74,66 @@ StatefulApp.StatefulWindow {
     globalDrawer: Kirigami.GlobalDrawer {
         id: globalDrawer
 
+        /* TODO:
+            - focus when entering the drawer is always on the first item, it should start on the current page
+            - separators can be selected by tabbing, upstream bug?
+            - resolve #62 (sidebar visibility)
+        */
+
+        function moveFocus(forward: bool): void {
+            const drawerRoot = globalDrawer.contentItem.parent; // QQuickPopupItem ("GlobalDrawer")
+            let current = root.activeFocusItem;
+            if (current !== drawerRoot && !QmlUtils.isDescendentOf(current, drawerRoot))
+                current = globalDrawer.contentItem;
+
+            const next = current.nextItemInFocusChain(forward);
+            if (next && QmlUtils.isDescendentOf(next, drawerRoot)) {
+                next.forceActiveFocus(Qt.TabFocusReason);
+            } else {
+                globalDrawer.contentItem.forceActiveFocus(Qt.TabFocusReason);
+            }
+        }
+
+        onOpened: Qt.callLater(() => moveFocus(true))
+
+        onClosed: root.pageStack.currentItem?.forceActiveFocus(Qt.TabFocusReason)
+
+        // Prevent pages from forcibly stealing focus, which breaks navigation
+        Connections {
+            target: root.pageStack
+            function onCurrentItemChanged() {
+                if (globalDrawer.drawerOpen) {
+                    Qt.callLater(() => {
+                        if (globalDrawer.drawerOpen) {
+                            globalDrawer.moveFocus(true);
+                        }
+                    });
+                }
+            }
+        }
+
+        contentItem.Keys.onPressed: event => {
+            switch (event.key) {
+            case Qt.Key_Up: // TODO: later Figure out why qml didnt register the GP.GamepadKeys.UP/DOWN
+                moveFocus(false);
+                event.accepted = true;
+                break;
+            case Qt.Key_Down:
+                moveFocus(true);
+                event.accepted = true;
+                break;
+            case GP.GamepadKeys.PRIMARY:
+                drawerOpen = false;
+                event.accepted = true;
+                break;
+            }
+        }
+
         Behavior on width {
             NumberAnimation {
                 duration: Kirigami.Units.shortDuration
                 easing.type: Easing.InOutQuad
             }
-        }
-
-        // In some versions of Kirigami, the drawer width does not function properly. Therefore it must be manually set
-        FontMetrics {
-            id: actionFontMetrics
-            font: Kirigami.Theme.defaultFont
-        }
-        function getMaxActionTextWidth() {
-            let maxWidth = 0;
-            for (let i = 0; i < actions.length; i++) {
-                if (actions[i].text) {
-                    // Measure the actual pixel width of this specific string
-                    let currentWidth = actionFontMetrics.advanceWidth(actions[i].text);
-                    if (currentWidth > maxWidth) {
-                        maxWidth = currentWidth;
-                    }
-                }
-            }
-            return maxWidth;
-        }
-        width: getMaxActionTextWidth() + Kirigami.Units.iconSizes.medium + (Kirigami.Units.largeSpacing * 4)
-
-        Shortcut {
-            sequences: [StandardKey.Back, StandardKey.Close, "F1", "Ctrl+M", "Escape"]
-            context: Qt.ApplicationShortcut
-            onActivated: {
-                if (AppDialogManager.activeDialog)
-                    AppDialogManager.activeDialog.reject();
-                else
-                    globalDrawer.drawerOpen = !globalDrawer.drawerOpen;
-            }
-        }
-
-        Shortcut {
-            sequences: ["Return"]
-            context: Qt.ApplicationShortcut
-            enabled: globalDrawer.drawerOpen || AppDialogManager.activeDialog
-            onActivated: {
-                if (AppDialogManager.activeDialog) {
-                    AppDialogManager.activeDialog.accept();
-                } else
-                    globalDrawer.drawerOpen = false;
-            }
-        }
-
-        Shortcut {
-            sequences: ["Up"]
-            context: Qt.ApplicationShortcut
-            enabled: globalDrawer.drawerOpen
-            onActivated: globalDrawer.__navigateGlobalDrawer(-1)
-        }
-
-        Shortcut {
-            sequences: ["Down"]
-            context: Qt.ApplicationShortcut
-            enabled: globalDrawer.drawerOpen
-            onActivated: globalDrawer.__navigateGlobalDrawer(1)
         }
 
         QQC2.ActionGroup {
@@ -180,7 +197,7 @@ StatefulApp.StatefulWindow {
                 checkable: true
                 QQC2.ActionGroup.group: pageSelector
 
-                onTriggered: pageStack.initialPage = Qt.resolvedUrl("Settings.qml")
+                onTriggered: root.pageStack.initialPage = Qt.resolvedUrl("Settings.qml")
             },
             Kirigami.Action {
                 text: i18nc("About (user's OS)", "About %1", AppData.aboutDataOs.displayName)
@@ -228,42 +245,6 @@ StatefulApp.StatefulWindow {
                 }
             }
         ]
-
-        function __navigateGlobalDrawer(direction) {
-            // direction = +1 or -1, used to navigate with a controller or arrow keys
-
-            // Find the current page
-            let currentIndex = -1;
-            for (let i = 0; i < globalDrawer.actions.length; i++) {
-                if (globalDrawer.actions[i].checked) {
-                    currentIndex = i;
-                    break;
-                }
-            }
-
-            let newIndex = currentIndex;
-
-            // Find the next page (skip non-page elements of the list)
-            for (let j = 0; j < globalDrawer.actions.length; j++) {
-                newIndex += direction;
-
-                // Do not wrap around
-                if (newIndex < 0 || newIndex >= globalDrawer.actions.length)
-                    return;
-
-                let item = globalDrawer.actions[newIndex];
-                if (item.checkable && item.visible && item.enabled)
-                    break;
-            }
-
-            // The next page was found, naviagte to it
-            if (newIndex !== currentIndex) {
-                if (currentIndex >= 0)
-                    globalDrawer.actions[currentIndex].checked = false;
-                globalDrawer.actions[newIndex].triggered();
-                globalDrawer.actions[newIndex].checked = true;
-            }
-        }
     }
 
     AppDialog {
