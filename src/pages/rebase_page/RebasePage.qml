@@ -19,9 +19,6 @@ import io.github.rfrench3.bazzite_updater
 AppPage {
     id: page
 
-    // If a ScrollView of a FCSystemImage is focused, it is stored here
-    property Item focusedViewCard: null
-
     readonly property var currentImage: ({
             url: RebaseModel.currentImage.url,
             name: RebaseModel.currentImage.name,
@@ -33,7 +30,6 @@ AppPage {
 
     title: GP.Labels.east + GP.Labels.spacer_large + i18n("Rebase Helper")
 
-    actionToggleDrawer: toggleConsole
     actions: [
         Kirigami.Action {
             id: toggleConsole
@@ -42,8 +38,6 @@ AppPage {
             onTriggered: consoleDrawer.drawerOpen = !consoleDrawer.drawerOpen
         }
     ]
-
-    drawer: consoleDrawer
 
     Loader {
         asynchronous: true
@@ -92,10 +86,6 @@ AppPage {
                     rebaseDialog.imageRef = page.currentImage.ref;
                     rebaseDialog.tag = tag;
                     AppDialogManager.show(rebaseDialog);
-                }
-
-                onListViewFocused: item => {
-                    page.focusedViewCard = item;
                 }
             }
 
@@ -171,10 +161,6 @@ AppPage {
                         rebaseDialog.imageRef = `${imageCard.url}/${imageCard.name}`;
                         rebaseDialog.tag = tag;
                         AppDialogManager.show(rebaseDialog);
-                    }
-
-                    onListViewFocused: item => {
-                        page.focusedViewCard = item;
                     }
                 }
             }

@@ -6,7 +6,6 @@ Not Yet Started
 - FCRssDelegate
 - RebasePage
 - FCSystemImage
-- OtherUtils
 - FCLayeredPackages
 - ConsoleDrawer
 - ConsoleView
@@ -24,4 +23,4 @@ Started
 - SystemUpdate
 
 Finished
-- 
+- OtherUtils

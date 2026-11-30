@@ -1,7 +1,8 @@
 import QtQuick
 import QtQuick.Controls
-import org.kde.kirigami as Kirigami
+import QtQuick.Layouts
 import org.kde.kirigamiaddons.formcard as FC
+import io.github.rfrench3.controllable as GP
 
 FC.FormCardPage {
     id: root
@@ -16,6 +17,21 @@ FC.FormCardPage {
     }
     readonly property ScrollBar scrollBar: grabScrollbar(root)
 
-    property var drawer: null
-    property var actionToggleDrawer: null
+    default property alias content: internalLayout.data
+
+    signal keyPressed(KeyEvent key)
+
+    // Required to catch the Keys.onPressed event before the page's internals grab it
+    ColumnLayout {
+        id: internalLayout
+        Layout.fillWidth: true
+        spacing: 0
+
+        Keys.onPressed: event => {
+            root.keyPressed(event);
+            if (event.accepted)
+                return;
+            GP.KeyNavigator.navigateEvent(event, Window.activeFocusItem, root);
+        }
+    }
 }

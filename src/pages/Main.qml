@@ -96,7 +96,7 @@ StatefulApp.StatefulWindow {
 
         onOpened: Qt.callLater(() => moveFocus(true))
 
-        onClosed: root.pageStack.currentItem?.forceActiveFocus(Qt.TabFocusReason)
+        onClosed: root.focusCurrentPage()
 
         // Prevent pages from forcibly stealing focus, which breaks navigation
         Connections {
@@ -114,11 +114,11 @@ StatefulApp.StatefulWindow {
 
         contentItem.Keys.onPressed: event => {
             switch (event.key) {
-            case Qt.Key_Up: // TODO: later Figure out why qml didnt register the GP.GamepadKeys.UP/DOWN
+            case GP.GamepadKeys.UP:
                 moveFocus(false);
                 event.accepted = true;
                 break;
-            case Qt.Key_Down:
+            case GP.GamepadKeys.DOWN:
                 moveFocus(true);
                 event.accepted = true;
                 break;
