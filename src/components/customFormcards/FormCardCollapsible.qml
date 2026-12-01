@@ -5,8 +5,9 @@ import QtQuick
 import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.formcard as FC
+import io.github.rfrench3.controllable as GP
 
-// TODO: When FormDelegateCollapsible is available in fedora, replace this.
+// TODO: replace this with FormDelegateCollapsible.
 
 FC.FormCard {
     id: root
@@ -61,6 +62,14 @@ FC.FormCard {
         opacity: 0
         spacing: 0
         Layout.fillWidth: true
+
+        Keys.onPressed: event => {
+            if (event.key === GP.GamepadKeys.BACK) {
+                buttonDelegate.forceActiveFocus(Qt.TabFocusReason);
+                root.expanded = false;
+                event.accepted = true;
+            }
+        }
 
         // animation poorly handles using Layout.preferredHeight directly
         property real currentHeight: 0

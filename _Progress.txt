@@ -1,6 +1,3 @@
-Not Yet Started
-- FormCardCollapsible
-
 Started
 - Main
 
@@ -23,3 +20,4 @@ Finished
 - Settings
 - FCOsRelease
 - FCSystemInfo
+- FormCardCollapsible

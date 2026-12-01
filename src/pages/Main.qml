@@ -43,8 +43,6 @@ StatefulApp.StatefulWindow {
         fallbackTarget: root.pageStack
     }
 
-    onActiveFocusItemChanged: console.log("activeFocusItem: %1   %2".arg(activeFocusItem).arg(activeFocusItem.parent))
-
     function focusCurrentPage(): void {
         root.globalDrawer.drawerOpen = false;
         const page = root.pageStack.currentItem;
