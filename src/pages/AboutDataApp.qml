@@ -7,7 +7,7 @@ FormCard.AboutPage {
     id: page
     title: GP.Labels.east + GP.Labels.spacer_large + i18nc("@title", "About Application")
 
-    function grabScrollbar(item) {
+    function grabScrollbar(item: Item): ScrollBar {
         if (item.contentItem?.ScrollBar?.vertical)
             return item.contentItem.ScrollBar.vertical;
 
@@ -16,4 +16,6 @@ FormCard.AboutPage {
 
         console.warn("Parent scrollbar not found, controller scrolling will not function!");
     }
+
+    contentItem.Keys.onPressed: event => GP.KeyNavigator.navigateEvent(event, Window.activeFocusItem, page)
 }

@@ -17,22 +17,13 @@ FC.FormCardPage {
     }
     readonly property ScrollBar scrollBar: grabScrollbar(root)
 
-    default property alias content: internalLayout.data
-
     // Allow pages to override default behavior
     signal keyPressed(KeyEvent key)
 
-    // Required to catch the Keys.onPressed event before the page's internals grab it
-    ColumnLayout {
-        id: internalLayout
-        Layout.fillWidth: true
-        spacing: 0
-
-        Keys.onPressed: event => {
-            root.keyPressed(event);
-            if (event.accepted)
-                return;
-            GP.KeyNavigator.navigateEvent(event, Window.activeFocusItem, root);
-        }
+    contentItem.Keys.onPressed: event => {
+        root.keyPressed(event);
+        if (event.accepted)
+            return;
+        GP.KeyNavigator.navigateEvent(event, Window.activeFocusItem, root);
     }
 }

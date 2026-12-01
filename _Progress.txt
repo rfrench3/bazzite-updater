@@ -1,6 +1,4 @@
 Not Yet Started
-- AboutDataApp
-- AboutDataOS
 - Settings
 - RssPage
 - FCRssDelegate
@@ -24,3 +22,5 @@ Finished
 - ConsoleView
 - AppDialogManager
 - SystemUpdate
+- AboutDataApp
+- AboutDataOS

@@ -6,9 +6,9 @@ import io.github.rfrench3.bazzite_updater
 
 FormCard.AboutPage {
     id: page
-    title: GP.Labels.east + GP.Labels.spacer_large + i18nc("About (user's OS)", "About %1", AppData.aboutDataOs.displayName)
+    title: GP.Labels.east + GP.Labels.spacer_large + i18nc("About (user's OS)", "About %1", AppData.aboutDataOs.displayName ?? "OS")
 
-    function grabScrollbar(item) {
+    function grabScrollbar(item: Item): ScrollBar {
         if (item.contentItem?.ScrollBar?.vertical)
             return item.contentItem.ScrollBar.vertical;
 
@@ -19,6 +19,7 @@ FormCard.AboutPage {
     }
 
     showLibraries: false
-
     aboutData: AppData.aboutDataOs
+
+    contentItem.Keys.onPressed: event => GP.KeyNavigator.navigateEvent(event, Window.activeFocusItem, page)
 }

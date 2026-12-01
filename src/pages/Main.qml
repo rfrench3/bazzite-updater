@@ -208,7 +208,7 @@ StatefulApp.StatefulWindow {
                 onTriggered: root.pageStack.initialPage = Qt.resolvedUrl("Settings.qml")
             },
             Kirigami.Action {
-                text: i18nc("About (user's OS)", "About %1", AppData.aboutDataOs.displayName)
+                text: i18nc("About (user's OS)", "About %1", AppData.aboutDataOs.displayName ?? "OS")
                 icon.name: "help-about-symbolic"
 
                 checkable: true
