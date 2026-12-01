@@ -122,7 +122,7 @@ AppPage {
             FC.FormCard {
                 visible: content.allFeatures.length > 0
 
-                NavGrid {
+                GridLayout {
                     Layout.fillWidth: true
                     columns: 4
 

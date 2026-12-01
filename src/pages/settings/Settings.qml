@@ -11,21 +11,10 @@ import org.kde.kirigamiaddons.formcard as FC
 import io.github.rfrench3.bazzite_updater
 import io.github.rfrench3.controllable as GP
 
-FC.FormCardPage {
+AppPage {
     id: page
 
     title: GP.Labels.east + GP.Labels.spacer_large + i18n("Settings")
-
-    function grabScrollbar(item) {
-        if (item.contentItem?.ScrollBar?.vertical)
-            return item.contentItem.ScrollBar.vertical;
-
-        if (item.parent)
-            return grabScrollbar(item.parent);
-
-        console.warn("Parent scrollbar not found, controller scrolling will not function!");
-    }
-    property ScrollBar scrollbar: page.grabScrollbar(page)
 
     FC.FormHeader {
         title: i18n("Interface Settings")

@@ -1,9 +1,5 @@
 Not Yet Started
-- Settings
-- FCOsRelease
-- FCSystemInfo
 - FormCardCollapsible
-- NavGrid
 
 Started
 - Main
@@ -24,3 +20,6 @@ Finished
 - FCLayeredPackages
 - RssPage
 - FCRssDelegate
+- Settings
+- FCOsRelease
+- FCSystemInfo

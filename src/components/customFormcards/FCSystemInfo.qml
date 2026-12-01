@@ -118,7 +118,7 @@ Loader {
             below: detailedInfo.itemBelowPrev
         }
 
-        FormDelegateCollapsible {
+        GPCollapsible {
             id: detailedInfo
 
             text: expanded ? i18n("Display less information") : i18n("Display more information")
