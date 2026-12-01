@@ -7,20 +7,20 @@ Not Yet Started
 - RebasePage
 - FCSystemImage
 - FCLayeredPackages
-- ConsoleDrawer
-- ConsoleView
 - FCOsRelease
 - FCSystemInfo
 - FormCardCollapsible
 - FormListView
-- AppDialogManager
 - NavGrid
 
 Started
 - Main
-- SystemUpdate
 
 Finished
 - OtherUtils
 - AppPage
 - AppDialog
+- ConsoleDrawer
+- ConsoleView
+- AppDialogManager
+- SystemUpdate

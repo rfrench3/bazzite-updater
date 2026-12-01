@@ -21,17 +21,42 @@ Kirigami.OverlayDrawer {
 
     property string includeAtStart: ""
 
-    edge: Qt.BottomEdge
+    onOpened: innerRow.forceActiveFocus(Qt.TabFocusReason)
 
     modal: false
     drawerOpen: UserSettings.preferConsole
 
+    edge: Qt.BottomEdge
     interactiveResizeEnabled: true
-
     maximumSize: parent.height - Kirigami.Units.gridUnit * 2.5
     preferredSize: parent.height * 0.5
 
     contentItem: RowLayout {
+        id: innerRow
+        focus: true
+
+        Keys.onPressed: event => {
+            switch (event.key) {
+            case GP.GamepadKeys.SECONDARY:
+                copy.animateClick();
+                event.accepted = true;
+                break;
+            case GP.GamepadKeys.TERTIARY:
+                closeBtn.animateClick();
+                event.accepted = true;
+                break;
+            default:
+                // Overlay drawers don't naturally bubble events up to their parent page, so do it manually
+                let target = root.parent;
+                while (target && !event.accepted) {
+                    if (target.Keys) {
+                        target.Keys.pressed(event);
+                    }
+                    target = target.parent;
+                }
+                break;
+            }
+        }
 
         ConsoleView {
             id: consoleView
