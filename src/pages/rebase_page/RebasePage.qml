@@ -195,12 +195,10 @@ AppPage {
 
         customFooterActions: [
             Kirigami.Action {
-                id: confirmExit
                 text: i18nc("Dialog confirmation", "Ok") + GP.Labels.spacer + GP.Labels.south
                 onTriggered: rebaseDialog.accept()
             },
             Kirigami.Action {
-                id: cancelExit
                 text: i18n("Cancel") + GP.Labels.spacer + GP.Labels.east
                 onTriggered: rebaseDialog.reject()
             }

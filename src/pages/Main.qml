@@ -47,7 +47,14 @@ StatefulApp.StatefulWindow {
 
     function focusCurrentPage(): void {
         root.globalDrawer.drawerOpen = false;
-        root.pageStack.currentItem.forceActiveFocus(Qt.TabFocusReason);
+        const page = root.pageStack.currentItem;
+        page.forceActiveFocus(Qt.TabFocusReason);
+
+        // Step off the page/ScrollView wrapper onto the first focusable child
+        const firstControl = root.activeFocusItem?.nextItemInFocusChain(true);
+        if (firstControl && QmlUtils.isDescendentOf(firstControl, page)) {
+            firstControl.forceActiveFocus(Qt.TabFocusReason);
+        }
     }
 
     contentItem.Keys.onPressed: event => {
@@ -98,6 +105,7 @@ StatefulApp.StatefulWindow {
 
         onClosed: root.focusCurrentPage()
 
+        // TODO: consider removing this now that navigating the drawer doesn't open pages
         // Prevent pages from forcibly stealing focus, which breaks navigation
         Connections {
             target: root.pageStack
@@ -238,9 +246,9 @@ StatefulApp.StatefulWindow {
                 shortcut: StandardKey.Quit
                 onTriggered: {
                     // A running command is always worth warning about, only the reminder is optional.
-                    if (AppState.commandRunning || (root.rebootNeeded && UserSettings.showRebootReminder)) {
+                    if (AppState.commandRunning || (root.rebootNeeded && UserSettings.showRebootReminder))
                         AppDialogManager.show(exitDialog);
-                    } else
+                    else
                         Qt.quit();
                 }
             }
@@ -291,6 +299,8 @@ StatefulApp.StatefulWindow {
         titleStart: i18n("Exit Application")
         standardButtons: Kirigami.Dialog.NoButton
 
+        acceptEnabled: AppConfig.ini.Commands?.allowEarlyExit === "true" || !AppState.commandRunning
+
         subtitle: {
             if (!AppState.commandRunning)
                 return root.rebootNeeded ? i18n("You must reboot to apply system updates.") : i18n("No command is running, you may exit safely.");
@@ -322,12 +332,19 @@ StatefulApp.StatefulWindow {
             Layout.fillWidth: true
             Layout.topMargin: Kirigami.Units.smallSpacing
         }
+        // TODO: if the emulated buttons for controllers changes, these shortcuts will not work anymore
+        Shortcut {
+            sequences: ["C"]
+            context: Qt.ApplicationShortcut
+            enabled: exitDialog.opened
+            onActivated: skipRebootReminder.animateClick()
+        }
 
         customFooterActions: [
             Kirigami.Action {
                 id: confirmExit
                 text: i18nc("dialog to exit the application", "Exit") + GP.Labels.spacer + GP.Labels.south
-                enabled: AppConfig.ini.Commands?.allowEarlyExit === "true" || !AppState.commandRunning
+                enabled: exitDialog.acceptEnabled
 
                 onTriggered: exitDialog.accept()
             },

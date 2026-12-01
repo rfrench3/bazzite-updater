@@ -11,6 +11,9 @@ Kirigami.PromptDialog {
     property string titleStart: ""
     readonly property int __pendingCount: Math.max(0, AppDialogManager.dialogs.length - 1)
 
+    property bool acceptEnabled: true
+    property bool rejectEnabled: true
+
     title: __pendingCount > 0 ? `${titleStart} (${__pendingCount})` : titleStart
 
     maximumWidth: Kirigami.Units.gridUnit * 20
@@ -19,6 +22,29 @@ Kirigami.PromptDialog {
         target: root
         function onClosed() {
             AppDialogManager.remove(root);
+        }
+    }
+
+    // TODO: if the emulated buttons for controllers changes, these shortcuts will not work anymore
+    Shortcut {
+        sequences: ["Space"]
+        context: Qt.ApplicationShortcut
+        enabled: root.opened
+        onActivated: {
+            if (root.enabled && root.acceptEnabled) {
+                root.accept();
+            }
+        }
+    }
+
+    Shortcut {
+        sequences: ["Escape"]
+        context: Qt.ApplicationShortcut
+        enabled: root.opened
+        onActivated: {
+            if (root.enabled && root.rejectEnabled) {
+                root.reject();
+            }
         }
     }
 

@@ -19,6 +19,7 @@ FC.FormCardPage {
 
     default property alias content: internalLayout.data
 
+    // Allow pages to override default behavior
     signal keyPressed(KeyEvent key)
 
     // Required to catch the Keys.onPressed event before the page's internals grab it
