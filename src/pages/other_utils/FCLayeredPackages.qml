@@ -34,8 +34,6 @@ FC.FormCard {
 
     visible: currentLayered.length !== 0 || stagedLayered.length !== 0
 
-    signal listViewFocused(Item item)
-
     signal rpmOstreeRemoveClicked(list<string> packages)
     signal rpmOstreeResetClicked
 
@@ -45,51 +43,7 @@ FC.FormCard {
     property bool resetRunning: false
     property bool resetCompleted: false
 
-    function closeActiveListView(): bool {
-        const item = Window.activeFocusItem;
-        if (!QmlUtils.isDescendentOf(item, root))
-            return false;
-
-        const collapsible = QmlUtils.getParentOfType(item.parent, FormDelegateCollapsible);
-        if (collapsible) {
-            if (collapsible.expanded !== true)
-                return false;
-            collapsible.expanded = false;
-            collapsible.button.forceActiveFocus(Qt.TabFocusReason);
-            return true;
-        }
-        return false;
-    }
-
-    function incrementListView(): bool {
-        const view = activeListView();
-        if (!view || view.currentIndex >= view.count - 1)
-            return false;
-        view.incrementCurrentIndex();
-        return true;
-    }
-
-    function decrementListView(): bool {
-        const view = activeListView();
-        if (!view || view.currentIndex <= 0)
-            return false;
-        view.decrementCurrentIndex();
-        return true;
-    }
-
-    function activeListView(): ListView {
-        const item = Window.activeFocusItem;
-
-        if (!QmlUtils.isDescendentOf(item, root))
-            return null;
-
-        if (item instanceof ListView)
-            return item as ListView;
-
-        return QmlUtils.getParentOfType(item, ListView);
-    }
-
-    FormDelegateCollapsible {
+    GPCollapsible {
         id: layeredPackagesInfo
 
         text: expanded ? i18n("Close layered packages view") : i18n("View layered packages")
@@ -140,11 +94,10 @@ FC.FormCard {
 
         FormListView {
             id: tagsView
+            maxListHeight: root.maxListHeight
 
             // first two elements are just filler items to place first two DelegateChoices
             model: ["index0", "index1"].concat(root.targetLayered)
-
-            onListViewFocused: x => root.listViewFocused(x)
 
             delegate: DelegateChooser {
 

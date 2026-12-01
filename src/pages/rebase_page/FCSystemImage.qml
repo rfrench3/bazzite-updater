@@ -155,40 +155,10 @@ FC.FormCard {
                         }
 
                         property alias listView: tagsView
-                        ListView {
+                        FormListView {
                             id: tagsView
-                            Layout.fillWidth: true
-                            Layout.preferredHeight: Math.min(contentHeight, root.maxListHeight)
-                            clip: true
+                            maxListHeight: root.maxListHeight
                             model: delegateRoot.groupList
-
-                            currentIndex: 0
-                            highlightFollowsCurrentItem: true
-                            highlightMoveDuration: 0
-                            highlightRangeMode: ListView.NoHighlightRange
-                            activeFocusOnTab: true
-
-                            // TODO: this just matches the current onHover appearance of a formcard button,
-                            //  ideally the button would just act like it's being hovered over
-                            highlight: Rectangle {
-                                color: KG.Theme.textColor
-                                opacity: tagsView.activeFocus ? 0.07 : 0
-                            }
-
-                            // Keep the current item scrolled into view whenever it changes,
-                            // regardless of what changed it (Tab, arrows, mouse).
-                            onCurrentIndexChanged: positionViewAtIndex(currentIndex, ListView.Contain)
-
-                            KG.WheelHandler {
-                                target: tagsView
-                            }
-
-                            QQC2.ScrollBar.vertical: QQC2.ScrollBar {
-                                id: vbar
-                                policy: QQC2.ScrollBar.AlwaysOn
-                            }
-                            readonly property real scrollbarWidth: vbar.visible ? vbar.width : 0
-                            readonly property var scrollbar: vbar
 
                             delegate: FC.FormButtonDelegate {
                                 required property string modelData

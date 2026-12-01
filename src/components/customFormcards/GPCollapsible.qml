@@ -6,7 +6,7 @@ import org.kde.kirigamiaddons.formcard as FC
 import io.github.rfrench3.controllable as GP
 import io.github.rfrench3.bazzite_updater
 
-FC.FormDelegateCollapsible {
+FormDelegateCollapsible {
     id: root
 
     Keys.onPressed: event => {

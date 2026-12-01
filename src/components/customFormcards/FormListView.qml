@@ -8,12 +8,9 @@ import QtQuick.Layouts
 import QtQuick.Controls as QQC2
 import org.kde.kirigami as KG
 
-// Contains code necessary for controller support to work.
-// TODO: Redo controller support and then redo/remove most/all of this
+// Contains code necessary for controller support to work. Make sure delegates do not accept focus.
 ListView {
     id: root
-
-    signal listViewFocused(ListView view)
 
     property real maxListHeight: KG.Units.gridUnit * 16
     Layout.fillWidth: true
@@ -25,8 +22,6 @@ ListView {
     highlightMoveDuration: 0
     highlightRangeMode: ListView.NoHighlightRange
     activeFocusOnTab: true
-
-    onActiveFocusChanged: activeFocus ? listViewFocused(this) : listViewFocused(null)
 
     // TODO: this just matches the current onHover appearance of a formcard button,
     //  ideally the button would just act like it's being hovered over

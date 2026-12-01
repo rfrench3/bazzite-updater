@@ -1,12 +1,8 @@
 Not Yet Started
 - Settings
-- RssPage
-- FCRssDelegate
-- FCLayeredPackages
 - FCOsRelease
 - FCSystemInfo
 - FormCardCollapsible
-- FormListView
 - NavGrid
 
 Started
@@ -24,3 +20,7 @@ Finished
 - AboutDataOS
 - RebasePage
 - FCSystemImage
+- FormListView
+- FCLayeredPackages
+- RssPage
+- FCRssDelegate
