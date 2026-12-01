@@ -45,52 +45,6 @@ FC.FormCard {
 
     signal tagClicked(string tag)
 
-    signal listViewFocused(Item item)
-
-    function closeActiveListView(): bool {
-        const item = Window.activeFocusItem;
-        if (!QmlUtils.isDescendentOf(item, root))
-            return false;
-
-        const collapsible = QmlUtils.getParentOfType(item.parent, FormDelegateCollapsible);
-        if (collapsible) {
-            if (collapsible.expanded !== true)
-                return false;
-            collapsible.expanded = false;
-            collapsible.button.forceActiveFocus(Qt.TabFocusReason);
-            return true;
-        }
-        return false;
-    }
-
-    function incrementListView(): bool {
-        const view = activeListView();
-        if (!view || view.currentIndex >= view.count - 1)
-            return false;
-        view.incrementCurrentIndex();
-        return true;
-    }
-
-    function decrementListView(): bool {
-        const view = activeListView();
-        if (!view || view.currentIndex <= 0)
-            return false;
-        view.decrementCurrentIndex();
-        return true;
-    }
-
-    function activeListView(): ListView {
-        const item = Window.activeFocusItem;
-
-        if (!QmlUtils.isDescendentOf(item, root))
-            return null;
-
-        if (item instanceof ListView)
-            return item;
-
-        return QmlUtils.getParentOfType(item, ListView);
-    }
-
     function fetchAllTags(): void {
         fetching = true;
         root.fetchTagsButtonText = i18n("Fetching tags");
@@ -139,7 +93,7 @@ FC.FormCard {
         });
     }
 
-    FormDelegateCollapsible {
+    GPCollapsible {
         id: collapsible
         text: root.features.join(", ")
         description: `${root.url}/${root.name}`
@@ -190,7 +144,8 @@ FC.FormCard {
 
                 Component {
                     id: tagsCollapsible
-                    FormDelegateCollapsible {
+                    GPCollapsible {
+                        id: formcollapsible
                         text: i18nc("List of tags classified as stable, testing, etc", "List of %1 tags", delegateRoot.groupTag)
 
                         button.leading: KG.Icon {
@@ -212,8 +167,6 @@ FC.FormCard {
                             highlightMoveDuration: 0
                             highlightRangeMode: ListView.NoHighlightRange
                             activeFocusOnTab: true
-
-                            onActiveFocusChanged: activeFocus ? root.listViewFocused(this) : root.listViewFocused(null)
 
                             // TODO: this just matches the current onHover appearance of a formcard button,
                             //  ideally the button would just act like it's being hovered over

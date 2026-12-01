@@ -2,8 +2,6 @@ Not Yet Started
 - Settings
 - RssPage
 - FCRssDelegate
-- RebasePage
-- FCSystemImage
 - FCLayeredPackages
 - FCOsRelease
 - FCSystemInfo
@@ -24,3 +22,5 @@ Finished
 - SystemUpdate
 - AboutDataApp
 - AboutDataOS
+- RebasePage
+- FCSystemImage

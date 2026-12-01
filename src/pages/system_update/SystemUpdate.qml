@@ -77,6 +77,7 @@ Kirigami.Page {
 
                 consoleDrawer.drawerOpen = !consoleDrawer.drawerOpen;
             }
+            checked: consoleDrawer.drawerOpen
         }
     ]
 

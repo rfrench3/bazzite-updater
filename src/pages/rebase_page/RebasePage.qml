@@ -36,8 +36,17 @@ AppPage {
             text: i18n("Toggle Console") + GP.Labels.spacer + GP.Labels.north
             shortcut: "F12"
             onTriggered: consoleDrawer.drawerOpen = !consoleDrawer.drawerOpen
+            checked: consoleDrawer.drawerOpen
         }
     ]
+
+    onKeyPressed: event => {
+        if (event.key === GP.GamepadKeys.TERTIARY) {
+            toggleConsole.trigger();
+            event.accepted = true;
+            return;
+        }
+    }
 
     Loader {
         asynchronous: true
