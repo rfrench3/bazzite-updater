@@ -81,11 +81,20 @@ StatefulApp.StatefulWindow {
     globalDrawer: Kirigami.GlobalDrawer {
         id: drawer
 
-        // TODO: make modality a setting instead of hardcoded,
-        // and available screen space would be better than "in gamescope"
-        modal: AppState.isGamescopeSession
-        drawerOpen: !AppState.isGamescopeSession
+        modal: {
+            switch (UserSettings.drawerModality) {
+            case SettingsEnums.Modality.Auto:
+                return AppState.isGamescopeSession;
+            case SettingsEnums.Modality.Modal:
+                return true;
+            case SettingsEnums.Modality.NonModal:
+                return false;
+            }
+        }
+        drawerOpen: !modal
         interactive: modal
+
+        onModalChanged: drawerOpen = !modal
 
         // The sidebar looks weird without a header when it is modal,
         // and it looks weird with one when it is not modal

@@ -230,7 +230,7 @@ msgctxt "@title"
 msgid "About Application"
 msgstr "À propos"
 
-#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:243
+#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:253
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "À propos de %1"
@@ -240,58 +240,58 @@ msgctxt "@title:window"
 msgid "Bazzite Updater"
 msgstr "Mises à jour"
 
-#: src/pages/Main.qml:186 src/pages/system_update/SystemUpdate.qml:20
+#: src/pages/Main.qml:196 src/pages/system_update/SystemUpdate.qml:20
 #: src/pages/system_update/SystemUpdate.qml:145
 msgid "System Update"
 msgstr "Mises à jour système"
 
-#: src/pages/Main.qml:198 src/pages/other_utils/OtherUtils.qml:18
+#: src/pages/Main.qml:208 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
 msgstr "Autres outils"
 
-#: src/pages/Main.qml:210 src/pages/rebase_page/RebasePage.qml:31
+#: src/pages/Main.qml:220 src/pages/rebase_page/RebasePage.qml:31
 msgid "Rebase Helper"
 msgstr "Aide au rebasage"
 
-#: src/pages/Main.qml:222 src/pages/rss_feed/RssPage.qml:22
+#: src/pages/Main.qml:232 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
 msgstr "Actualité"
 
-#: src/pages/Main.qml:234 src/pages/settings/Settings.qml:16
+#: src/pages/Main.qml:244 src/pages/settings/Settings.qml:17
 msgid "Settings"
 msgstr "Paramètres"
 
-#: src/pages/Main.qml:252
+#: src/pages/Main.qml:262
 msgid "About Bazzite Updater"
 msgstr "À propos de Mises à jour"
 
-#: src/pages/Main.qml:265
+#: src/pages/Main.qml:275
 msgid "Reboot System"
 msgstr "Redémarrer le système"
 
-#: src/pages/Main.qml:276
+#: src/pages/Main.qml:286
 msgid "Quit"
 msgstr "Quitter"
 
-#: src/pages/Main.qml:292
+#: src/pages/Main.qml:302
 msgctxt "@title:window"
 msgid "Reboot System"
 msgstr "Redémarrer le système"
 
-#: src/pages/Main.qml:297
+#: src/pages/Main.qml:307
 msgid "This will reboot the system."
 msgstr "Cela va redémarrer votre appareil."
 
-#: src/pages/Main.qml:302
+#: src/pages/Main.qml:312
 msgid "Reboot"
 msgstr "Redémarrer"
 
-#: src/pages/Main.qml:308 src/pages/Main.qml:385
+#: src/pages/Main.qml:318 src/pages/Main.qml:395
 #: src/pages/rebase_page/RebasePage.qml:211
 msgid "Cancel"
 msgstr "Annuler"
 
-#: src/pages/Main.qml:325
+#: src/pages/Main.qml:335
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
@@ -299,21 +299,21 @@ msgstr ""
 "Mises à jour n'a pas pu redémarrer votre système. Veuillez redémarrer avec "
 "le menu système pour appliquer les changements."
 
-#: src/pages/Main.qml:331
+#: src/pages/Main.qml:341
 msgid "Exit Application"
 msgstr "Fermer l'application"
 
-#: src/pages/Main.qml:338
+#: src/pages/Main.qml:348
 msgid "You must reboot to apply system updates."
 msgstr "Un redémarrage est nécessaire pour appliquer les changements."
 
-#: src/pages/Main.qml:338
+#: src/pages/Main.qml:348
 msgid "No command is running, you may exit safely."
 msgstr ""
 "Aucune commande n'est en cours d'exécution, vous pouvez quitter "
 "l'application."
 
-#: src/pages/Main.qml:341
+#: src/pages/Main.qml:351
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
@@ -321,7 +321,7 @@ msgstr ""
 "Quitter l'application avant que les commandes ne soient achevées pourrait "
 "casser votre système."
 
-#: src/pages/Main.qml:343
+#: src/pages/Main.qml:353
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
@@ -329,11 +329,11 @@ msgstr ""
 "Si vous quitter l'application avant que les commandes soient achevées, ses "
 "changements ne seront pas appliqués."
 
-#: src/pages/Main.qml:353
+#: src/pages/Main.qml:363
 msgid "Do not show this again"
 msgstr "Ne plus afficher ce message"
 
-#: src/pages/Main.qml:378
+#: src/pages/Main.qml:388
 msgctxt "dialog to exit the application"
 msgid "Exit"
 msgstr "Quitter"
@@ -671,15 +671,15 @@ msgid "An error has occurred loading changelogs."
 msgstr ""
 "Une erreur s'est produite lors du chargement de la liste des changements :"
 
-#: src/pages/settings/Settings.qml:19
+#: src/pages/settings/Settings.qml:20
 msgid "Interface Settings"
 msgstr "Paramètres de l'interface"
 
-#: src/pages/settings/Settings.qml:24
+#: src/pages/settings/Settings.qml:25
 msgid "Reboot on exit reminder"
 msgstr "Rappel du redémarrage à la sortie"
 
-#: src/pages/settings/Settings.qml:25
+#: src/pages/settings/Settings.qml:26
 msgid ""
 "Display a popup when exiting the app after a command completes, reminding "
 "you to reboot to apply changes."
@@ -688,59 +688,82 @@ msgstr ""
 "l'exécution d'une commande, vous rappelant de redémarrer pour appliquer les "
 "changements."
 
-#: src/pages/settings/Settings.qml:40
+#: src/pages/settings/Settings.qml:41
 msgid "Default fullscreen state"
 msgstr "État du plein écran par défaut"
 
-#: src/pages/settings/Settings.qml:41
+#: src/pages/settings/Settings.qml:42
 msgid "Should the application launch in fullscreen mode?"
 msgstr "Est-ce que l'application devrait démarrer en mode Plein Écran ?"
 
-#: src/pages/settings/Settings.qml:56
+#: src/pages/settings/Settings.qml:57
 msgid "Default console state"
 msgstr "État par défaut de la console"
 
-#: src/pages/settings/Settings.qml:57
+#: src/pages/settings/Settings.qml:58
 msgid "Should the console panels start opened?"
 msgstr "Est-ce que la console devrait démarré ouverte ? "
 
+#: src/pages/settings/Settings.qml:73
+msgid "Navigation Drawer State"
+msgstr ""
+
 #: src/pages/settings/Settings.qml:74
+msgid "Should the navigation panel remain open, or should it close?"
+msgstr ""
+
+#: src/pages/settings/Settings.qml:82
+msgctxt "@option:radio"
+msgid "Automatic"
+msgstr ""
+
+#: src/pages/settings/Settings.qml:86
+msgctxt "@option:radio"
+msgid "Always Open"
+msgstr ""
+
+#: src/pages/settings/Settings.qml:90
+msgctxt "@option:radio"
+msgid "Manually Opened"
+msgstr ""
+
+#: src/pages/settings/Settings.qml:181
 msgid "Restore Defaults"
 msgstr "Restaurer les paramètres par défaut"
 
-#: src/pages/settings/Settings.qml:83
+#: src/pages/settings/Settings.qml:190
 msgid "OS Settings (read-only)"
 msgstr "Paramètres système (lecture seule)"
 
-#: src/pages/settings/Settings.qml:88
+#: src/pages/settings/Settings.qml:195
 msgid "No system update command is defined."
 msgstr "Aucune commande de mise à jour système n'est définie."
 
-#: src/pages/settings/Settings.qml:89
+#: src/pages/settings/Settings.qml:196
 msgid "System Update Command"
 msgstr "Commande de mise à jour système"
 
-#: src/pages/settings/Settings.qml:95
+#: src/pages/settings/Settings.qml:202
 msgid "No system rollback command is defined."
 msgstr "Aucune commande de retour arrière système est définie."
 
-#: src/pages/settings/Settings.qml:96
+#: src/pages/settings/Settings.qml:203
 msgid "System Rollback Command"
 msgstr "Commande système pour le retour arrière "
 
-#: src/pages/settings/Settings.qml:103
+#: src/pages/settings/Settings.qml:210
 msgid "Allow commands to be cancelled early?"
 msgstr "Autoriser les commandes à être interrompues ?"
 
-#: src/pages/settings/Settings.qml:109
+#: src/pages/settings/Settings.qml:216
 msgid "No announcements/changelogs source is set."
 msgstr "Aucune source d'information est définie."
 
-#: src/pages/settings/Settings.qml:110
+#: src/pages/settings/Settings.qml:217
 msgid "Changelogs RSS feed"
 msgstr "Flux RSS de liste des changements "
 
-#: src/pages/settings/Settings.qml:117
+#: src/pages/settings/Settings.qml:224
 msgid "Enable the system rebase page"
 msgstr "Activer la page de rebase du système"
 

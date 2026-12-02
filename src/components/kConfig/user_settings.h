@@ -15,10 +15,26 @@
 
 using namespace Qt::Literals::StringLiterals;
 
+namespace SettingsEnums
+{
+
+Q_NAMESPACE
+QML_ELEMENT
+enum class Modality : qint8 {
+    Auto = 0,
+    Modal = 1,
+    NonModal = 2
+};
+Q_ENUM_NS(Modality)
+
+} // SettingsEnums
+using namespace SettingsEnums;
+
 struct Settings {
     bool showRebootReminder = true;
     bool preferFullscreen = false;
     bool preferConsole = false;
+    Modality drawerModality = Modality::Auto;
 
     // allow settingsObj1 == settingsObj2 comparisons
     bool operator==(const Settings &) const = default;
@@ -64,6 +80,8 @@ public:
     // Whether the console panels should start in the opened state
     Q_PROPERTY(bool preferConsole READ preferConsole WRITE setPreferConsole NOTIFY preferConsoleChanged)
 
+    Q_PROPERTY(Modality drawerModality READ drawerModality WRITE setDrawerModality NOTIFY drawerModalityChanged)
+
     // Whether any settings differ from their default setting
     Q_PROPERTY(bool isDefault READ isDefault NOTIFY isDefaultChanged)
 
@@ -88,6 +106,13 @@ public:
 
     void setPreferConsole(bool prefer);
 
+    Modality drawerModality() const
+    {
+        return settings.drawerModality;
+    }
+
+    void setDrawerModality(Modality prefer);
+
     bool isDefault() const
     {
         return settings == defaults;
@@ -100,6 +125,8 @@ public:
     Q_SIGNAL void preferFullscreenChanged();
 
     Q_SIGNAL void preferConsoleChanged();
+
+    Q_SIGNAL void drawerModalityChanged();
 
     Q_SIGNAL void isDefaultChanged();
 

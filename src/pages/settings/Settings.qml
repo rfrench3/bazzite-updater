@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 
 import QtQuick
+import QtQuick.Controls
 import QtQuick.Layouts
 
 import org.kde.kirigami as Kirigami
@@ -65,6 +66,112 @@ AppPage {
                 checked = Qt.binding(() => UserSettings.preferConsole);
             }
         }
+
+        FormDelegateSeparatorFixed {}
+
+        FC.FormTextDelegate {
+            text: i18n("Navigation Drawer State")
+            description: i18n("Should the navigation panel remain open, or should it close?")
+        }
+        RowLayout {
+            Layout.fillWidth: true
+
+            Repeater {
+                model: [
+                    {
+                        label: i18nc("@option:radio", "Automatic"),
+                        value: SettingsEnums.Modality.Auto
+                    },
+                    {
+                        label: i18nc("@option:radio", "Always Open"),
+                        value: SettingsEnums.Modality.NonModal
+                    },
+                    {
+                        label: i18nc("@option:radio", "Manually Opened"),
+                        value: SettingsEnums.Modality.Modal
+                    }
+                ]
+
+                delegate: Button {
+                    id: optionButton
+                    required property var modelData
+
+                    text: modelData.label
+                    Layout.fillWidth: true
+                    checkable: true
+                    autoExclusive: true
+                    flat: true
+
+                    Binding {
+                        target: optionButton
+                        property: "checked"
+                        value: UserSettings.drawerModality === optionButton.modelData.value
+                    }
+
+                    onClicked: UserSettings.drawerModality = modelData.value
+                }
+            }
+        }
+
+        /*
+            TODO: send patch upstream to make the RadioButton respond to keyboard focus
+                 instead of just mouse hover. Until it is sent/accepted, the proper component cannot be used.
+            FC.FormRadioSelectorDelegate {
+                id: drawerModalityDelegate
+
+                readonly property int currentModality: {
+                    switch (UserSettings.drawerModality) {
+                    case SettingsEnums.Modality.Auto:
+                        return 0;
+                    case SettingsEnums.Modality.NonModal:
+                        return 1;
+                    case SettingsEnums.Modality.Modal:
+                        return 2;
+                    }
+                }
+
+                Binding {
+                    target: drawerModalityDelegate
+                    property: "selectedIndex"
+                    value: drawerModalityDelegate.currentModality
+                }
+
+                // Radio delegates don't automatically bind based on selectedIndex, so do it manually
+                Binding {
+                    target: autoAction
+                    property: "checked"
+                    value: UserSettings.drawerModality === SettingsEnums.Modality.Modal
+                }
+                Binding {
+                    target: nonmodalAction
+                    property: "checked"
+                    value: UserSettings.drawerModality === SettingsEnums.Modality.Modal
+                }
+                Binding {
+                    target: modalAction
+                    property: "checked"
+                    value: UserSettings.drawerModality === SettingsEnums.Modality.Modal
+                }
+                selectedIndex: currentModality
+                actions: [
+                    Kirigami.Action {
+                        id: autoAction
+                        text: i18nc("@option:radio", "Automatic")
+                        onTriggered: UserSettings.drawerModality = SettingsEnums.Modality.Auto
+                    },
+                    Kirigami.Action {
+                        id: nonmodalAction
+                        text: i18nc("@option:radio", "Always Open")
+                        onTriggered: UserSettings.drawerModality = SettingsEnums.Modality.NonModal
+                    },
+                    Kirigami.Action {
+                        id: modalAction
+                        text: i18nc("@option:radio", "Manually Opened")
+                        onTriggered: UserSettings.drawerModality = SettingsEnums.Modality.Modal
+                    }
+                ]
+                }
+            */
     }
 
     FC.FormCard {
