@@ -5,6 +5,7 @@ import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
 import io.github.rfrench3.bazzite_updater
+import io.github.rfrench3.controllable as GP
 
 // Use a TextArea for theming, display text with the ListView
 TextArea {
@@ -121,6 +122,10 @@ TextArea {
         SystemPalette {
             id: palette
             colorGroup: SystemPalette.Active
+        }
+
+        GP.ScrollHandler {
+            target: root.scrollBar
         }
     }
 }

@@ -78,6 +78,26 @@ StatefulApp.StatefulWindow {
         }
     }
 
+    // Used for the global ScrollHandler. It doesn't find the ConsoleDrawer's scroll view,
+    // so that has its own scroll handler, but it works on everything else.
+    function findClosestScrollBar(startItem: Item): QQC2.ScrollBar {
+        let item = startItem;
+        while (item) {
+            if (item instanceof Flickable || item instanceof QQC2.ScrollView) {
+                const sb = item.QQC2.ScrollBar.vertical;
+                if (sb && sb.size < 1.0)
+                    return sb as QQC2.ScrollBar;
+            }
+            item = item.parent;
+        }
+        return null;
+    }
+
+    GP.ScrollHandler {
+        target: root.findClosestScrollBar(root.activeFocusItem) ?? (!drawer.activeFocus ? root.pageStack.currentItem?.flickable?.QQC2.ScrollBar.vertical : null) ?? null
+        active: target !== null
+    }
+
     globalDrawer: Kirigami.GlobalDrawer {
         id: drawer
 

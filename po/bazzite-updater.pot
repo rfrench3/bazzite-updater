@@ -81,19 +81,19 @@ msgstr ""
 msgid "Close"
 msgstr ""
 
-#: src/components/console/ConsoleView.qml:78
+#: src/components/console/ConsoleView.qml:79
 msgid "Warning: "
 msgstr ""
 
-#: src/components/console/ConsoleView.qml:82
+#: src/components/console/ConsoleView.qml:83
 msgid "Error: "
 msgstr ""
 
-#: src/components/console/ConsoleView.qml:85
+#: src/components/console/ConsoleView.qml:86
 msgid "Debug: "
 msgstr ""
 
-#: src/components/console/ConsoleView.qml:89
+#: src/components/console/ConsoleView.qml:90
 msgid "Critical Error: "
 msgstr ""
 
@@ -222,7 +222,7 @@ msgctxt "@title"
 msgid "About Application"
 msgstr ""
 
-#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:253
+#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:271
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr ""
@@ -232,92 +232,92 @@ msgctxt "@title:window"
 msgid "Bazzite Updater"
 msgstr ""
 
-#: src/pages/Main.qml:196 src/pages/system_update/SystemUpdate.qml:20
+#: src/pages/Main.qml:214 src/pages/system_update/SystemUpdate.qml:20
 #: src/pages/system_update/SystemUpdate.qml:145
 msgid "System Update"
 msgstr ""
 
-#: src/pages/Main.qml:208 src/pages/other_utils/OtherUtils.qml:18
+#: src/pages/Main.qml:226 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
 msgstr ""
 
-#: src/pages/Main.qml:220 src/pages/rebase_page/RebasePage.qml:31
+#: src/pages/Main.qml:238 src/pages/rebase_page/RebasePage.qml:31
 msgid "Rebase Helper"
 msgstr ""
 
-#: src/pages/Main.qml:232 src/pages/rss_feed/RssPage.qml:22
+#: src/pages/Main.qml:250 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
 msgstr ""
 
-#: src/pages/Main.qml:244 src/pages/settings/Settings.qml:17
+#: src/pages/Main.qml:262 src/pages/settings/Settings.qml:17
 msgid "Settings"
 msgstr ""
 
-#: src/pages/Main.qml:262
+#: src/pages/Main.qml:280
 msgid "About Bazzite Updater"
 msgstr ""
 
-#: src/pages/Main.qml:275
+#: src/pages/Main.qml:293
 msgid "Reboot System"
 msgstr ""
 
-#: src/pages/Main.qml:286
+#: src/pages/Main.qml:304
 msgid "Quit"
 msgstr ""
 
-#: src/pages/Main.qml:302
+#: src/pages/Main.qml:320
 msgctxt "@title:window"
 msgid "Reboot System"
 msgstr ""
 
-#: src/pages/Main.qml:307
+#: src/pages/Main.qml:325
 msgid "This will reboot the system."
 msgstr ""
 
-#: src/pages/Main.qml:312
+#: src/pages/Main.qml:330
 msgid "Reboot"
 msgstr ""
 
-#: src/pages/Main.qml:318 src/pages/Main.qml:395
+#: src/pages/Main.qml:336 src/pages/Main.qml:413
 #: src/pages/rebase_page/RebasePage.qml:211
 msgid "Cancel"
 msgstr ""
 
-#: src/pages/Main.qml:335
+#: src/pages/Main.qml:353
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
 msgstr ""
 
-#: src/pages/Main.qml:341
+#: src/pages/Main.qml:359
 msgid "Exit Application"
 msgstr ""
 
-#: src/pages/Main.qml:348
+#: src/pages/Main.qml:366
 msgid "You must reboot to apply system updates."
 msgstr ""
 
-#: src/pages/Main.qml:348
+#: src/pages/Main.qml:366
 msgid "No command is running, you may exit safely."
 msgstr ""
 
-#: src/pages/Main.qml:351
+#: src/pages/Main.qml:369
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
 msgstr ""
 
-#: src/pages/Main.qml:353
+#: src/pages/Main.qml:371
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
 msgstr ""
 
-#: src/pages/Main.qml:363
+#: src/pages/Main.qml:381
 msgid "Do not show this again"
 msgstr ""
 
-#: src/pages/Main.qml:388
+#: src/pages/Main.qml:406
 msgctxt "dialog to exit the application"
 msgid "Exit"
 msgstr ""

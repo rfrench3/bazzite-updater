@@ -86,19 +86,19 @@ msgstr "Texte copié"
 msgid "Close"
 msgstr "Fermer"
 
-#: src/components/console/ConsoleView.qml:78
+#: src/components/console/ConsoleView.qml:79
 msgid "Warning: "
 msgstr "Attention :"
 
-#: src/components/console/ConsoleView.qml:82
+#: src/components/console/ConsoleView.qml:83
 msgid "Error: "
 msgstr "Erreur :"
 
-#: src/components/console/ConsoleView.qml:85
+#: src/components/console/ConsoleView.qml:86
 msgid "Debug: "
 msgstr "Debogage :"
 
-#: src/components/console/ConsoleView.qml:89
+#: src/components/console/ConsoleView.qml:90
 msgid "Critical Error: "
 msgstr "Erreur critique :"
 
@@ -230,7 +230,7 @@ msgctxt "@title"
 msgid "About Application"
 msgstr "À propos"
 
-#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:253
+#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:271
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "À propos de %1"
@@ -240,58 +240,58 @@ msgctxt "@title:window"
 msgid "Bazzite Updater"
 msgstr "Mises à jour"
 
-#: src/pages/Main.qml:196 src/pages/system_update/SystemUpdate.qml:20
+#: src/pages/Main.qml:214 src/pages/system_update/SystemUpdate.qml:20
 #: src/pages/system_update/SystemUpdate.qml:145
 msgid "System Update"
 msgstr "Mises à jour système"
 
-#: src/pages/Main.qml:208 src/pages/other_utils/OtherUtils.qml:18
+#: src/pages/Main.qml:226 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
 msgstr "Autres outils"
 
-#: src/pages/Main.qml:220 src/pages/rebase_page/RebasePage.qml:31
+#: src/pages/Main.qml:238 src/pages/rebase_page/RebasePage.qml:31
 msgid "Rebase Helper"
 msgstr "Aide au rebasage"
 
-#: src/pages/Main.qml:232 src/pages/rss_feed/RssPage.qml:22
+#: src/pages/Main.qml:250 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
 msgstr "Actualité"
 
-#: src/pages/Main.qml:244 src/pages/settings/Settings.qml:17
+#: src/pages/Main.qml:262 src/pages/settings/Settings.qml:17
 msgid "Settings"
 msgstr "Paramètres"
 
-#: src/pages/Main.qml:262
+#: src/pages/Main.qml:280
 msgid "About Bazzite Updater"
 msgstr "À propos de Mises à jour"
 
-#: src/pages/Main.qml:275
+#: src/pages/Main.qml:293
 msgid "Reboot System"
 msgstr "Redémarrer le système"
 
-#: src/pages/Main.qml:286
+#: src/pages/Main.qml:304
 msgid "Quit"
 msgstr "Quitter"
 
-#: src/pages/Main.qml:302
+#: src/pages/Main.qml:320
 msgctxt "@title:window"
 msgid "Reboot System"
 msgstr "Redémarrer le système"
 
-#: src/pages/Main.qml:307
+#: src/pages/Main.qml:325
 msgid "This will reboot the system."
 msgstr "Cela va redémarrer votre appareil."
 
-#: src/pages/Main.qml:312
+#: src/pages/Main.qml:330
 msgid "Reboot"
 msgstr "Redémarrer"
 
-#: src/pages/Main.qml:318 src/pages/Main.qml:395
+#: src/pages/Main.qml:336 src/pages/Main.qml:413
 #: src/pages/rebase_page/RebasePage.qml:211
 msgid "Cancel"
 msgstr "Annuler"
 
-#: src/pages/Main.qml:335
+#: src/pages/Main.qml:353
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
@@ -299,21 +299,21 @@ msgstr ""
 "Mises à jour n'a pas pu redémarrer votre système. Veuillez redémarrer avec "
 "le menu système pour appliquer les changements."
 
-#: src/pages/Main.qml:341
+#: src/pages/Main.qml:359
 msgid "Exit Application"
 msgstr "Fermer l'application"
 
-#: src/pages/Main.qml:348
+#: src/pages/Main.qml:366
 msgid "You must reboot to apply system updates."
 msgstr "Un redémarrage est nécessaire pour appliquer les changements."
 
-#: src/pages/Main.qml:348
+#: src/pages/Main.qml:366
 msgid "No command is running, you may exit safely."
 msgstr ""
 "Aucune commande n'est en cours d'exécution, vous pouvez quitter "
 "l'application."
 
-#: src/pages/Main.qml:351
+#: src/pages/Main.qml:369
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
@@ -321,7 +321,7 @@ msgstr ""
 "Quitter l'application avant que les commandes ne soient achevées pourrait "
 "casser votre système."
 
-#: src/pages/Main.qml:353
+#: src/pages/Main.qml:371
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
@@ -329,11 +329,11 @@ msgstr ""
 "Si vous quitter l'application avant que les commandes soient achevées, ses "
 "changements ne seront pas appliqués."
 
-#: src/pages/Main.qml:363
+#: src/pages/Main.qml:381
 msgid "Do not show this again"
 msgstr "Ne plus afficher ce message"
 
-#: src/pages/Main.qml:388
+#: src/pages/Main.qml:406
 msgctxt "dialog to exit the application"
 msgid "Exit"
 msgstr "Quitter"

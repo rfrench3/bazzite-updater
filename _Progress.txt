@@ -1,26 +1,3 @@
-ToDo
-- put scroll handlers back on everything
-
-Started
-- Main
-
-Finished
-- OtherUtils
-- AppPage
-- AppDialog
-- ConsoleDrawer
-- ConsoleView
-- AppDialogManager
-- SystemUpdate
-- AboutDataApp
-- AboutDataOS
-- RebasePage
-- FCSystemImage
-- FormListView
-- FCLayeredPackages
-- RssPage
-- FCRssDelegate
-- Settings
-- FCOsRelease
-- FCSystemInfo
-- FormCardCollapsible
+Todo
+- Dynamically hide/show gamepad button labels depending on where activeFocus is
+- make it visually apparent if active focus is in the side menu or the page

@@ -85,19 +85,19 @@ msgstr "Texto copiado"
 msgid "Close"
 msgstr "Fechar"
 
-#: src/components/console/ConsoleView.qml:78
+#: src/components/console/ConsoleView.qml:79
 msgid "Warning: "
 msgstr "Aviso: "
 
-#: src/components/console/ConsoleView.qml:82
+#: src/components/console/ConsoleView.qml:83
 msgid "Error: "
 msgstr "Erro: "
 
-#: src/components/console/ConsoleView.qml:85
+#: src/components/console/ConsoleView.qml:86
 msgid "Debug: "
 msgstr "Depuração: "
 
-#: src/components/console/ConsoleView.qml:89
+#: src/components/console/ConsoleView.qml:90
 msgid "Critical Error: "
 msgstr "Erro crítico: "
 
@@ -227,7 +227,7 @@ msgctxt "@title"
 msgid "About Application"
 msgstr "Sobre o aplicativo"
 
-#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:253
+#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:271
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "Sobre %1"
@@ -237,58 +237,58 @@ msgctxt "@title:window"
 msgid "Bazzite Updater"
 msgstr "Atualizador do Bazzite"
 
-#: src/pages/Main.qml:196 src/pages/system_update/SystemUpdate.qml:20
+#: src/pages/Main.qml:214 src/pages/system_update/SystemUpdate.qml:20
 #: src/pages/system_update/SystemUpdate.qml:145
 msgid "System Update"
 msgstr "Atualização do sistema"
 
-#: src/pages/Main.qml:208 src/pages/other_utils/OtherUtils.qml:18
+#: src/pages/Main.qml:226 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
 msgstr "Outros utilitários"
 
-#: src/pages/Main.qml:220 src/pages/rebase_page/RebasePage.qml:31
+#: src/pages/Main.qml:238 src/pages/rebase_page/RebasePage.qml:31
 msgid "Rebase Helper"
 msgstr "Assistente de rebase"
 
-#: src/pages/Main.qml:232 src/pages/rss_feed/RssPage.qml:22
+#: src/pages/Main.qml:250 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
 msgstr "Avisos"
 
-#: src/pages/Main.qml:244 src/pages/settings/Settings.qml:17
+#: src/pages/Main.qml:262 src/pages/settings/Settings.qml:17
 msgid "Settings"
 msgstr "Configurações"
 
-#: src/pages/Main.qml:262
+#: src/pages/Main.qml:280
 msgid "About Bazzite Updater"
 msgstr "Sobre o Atualizador do Bazzite"
 
-#: src/pages/Main.qml:275
+#: src/pages/Main.qml:293
 msgid "Reboot System"
 msgstr "Reiniciar o sistema"
 
-#: src/pages/Main.qml:286
+#: src/pages/Main.qml:304
 msgid "Quit"
 msgstr "Sair"
 
-#: src/pages/Main.qml:302
+#: src/pages/Main.qml:320
 msgctxt "@title:window"
 msgid "Reboot System"
 msgstr "Reiniciar o sistema"
 
-#: src/pages/Main.qml:307
+#: src/pages/Main.qml:325
 msgid "This will reboot the system."
 msgstr "O sistema será reiniciado."
 
-#: src/pages/Main.qml:312
+#: src/pages/Main.qml:330
 msgid "Reboot"
 msgstr "Reiniciar"
 
-#: src/pages/Main.qml:318 src/pages/Main.qml:395
+#: src/pages/Main.qml:336 src/pages/Main.qml:413
 #: src/pages/rebase_page/RebasePage.qml:211
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: src/pages/Main.qml:335
+#: src/pages/Main.qml:353
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
@@ -296,20 +296,20 @@ msgstr ""
 "Não foi possível reiniciar o computador pelo aplicativo. Reinicie-o pelo "
 "menu do sistema para aplicar as alterações."
 
-#: src/pages/Main.qml:341
+#: src/pages/Main.qml:359
 msgid "Exit Application"
 msgstr "Sair do aplicativo"
 
-#: src/pages/Main.qml:348
+#: src/pages/Main.qml:366
 msgid "You must reboot to apply system updates."
 msgstr ""
 "Você precisa reiniciar o computador para aplicar as atualizações do sistema."
 
-#: src/pages/Main.qml:348
+#: src/pages/Main.qml:366
 msgid "No command is running, you may exit safely."
 msgstr "Nenhum comando está em execução; você pode sair com segurança."
 
-#: src/pages/Main.qml:351
+#: src/pages/Main.qml:369
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
@@ -317,7 +317,7 @@ msgstr ""
 "Não saia do aplicativo antes que o comando em execução termine. Sair antes "
 "pode danificar o sistema."
 
-#: src/pages/Main.qml:353
+#: src/pages/Main.qml:371
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
@@ -325,11 +325,11 @@ msgstr ""
 "Se você sair do aplicativo antes que o comando em execução termine, as "
 "alterações talvez não sejam aplicadas."
 
-#: src/pages/Main.qml:363
+#: src/pages/Main.qml:381
 msgid "Do not show this again"
 msgstr "Não mostrar novamente"
 
-#: src/pages/Main.qml:388
+#: src/pages/Main.qml:406
 msgctxt "dialog to exit the application"
 msgid "Exit"
 msgstr "Sair"
