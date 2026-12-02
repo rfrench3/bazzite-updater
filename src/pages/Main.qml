@@ -44,7 +44,9 @@ StatefulApp.StatefulWindow {
     }
 
     function focusCurrentPage(): void {
-        root.globalDrawer.drawerOpen = false;
+        if (drawer.modal)
+            drawer.drawerOpen = false;
+
         const page = root.pageStack.currentItem;
         page.forceActiveFocus(Qt.TabFocusReason);
 
@@ -57,7 +59,7 @@ StatefulApp.StatefulWindow {
 
     contentItem.Keys.onPressed: event => {
         if (event.key === GP.GamepadKeys.BACK) {
-            root.globalDrawer.drawerOpen = true;
+            drawer.focusCheckedAction();
             event.accepted = true;
             return;
         }
@@ -77,46 +79,69 @@ StatefulApp.StatefulWindow {
     }
 
     globalDrawer: Kirigami.GlobalDrawer {
-        id: globalDrawer
+        id: drawer
 
-        /* TODO:
-            - focus when entering the drawer is always on the first item, it should start on the current page
-            - separators can be selected by tabbing, upstream bug?
-            - resolve #62 (sidebar visibility)
-        */
+        // TODO: make modality a setting instead of hardcoded,
+        // and available screen space would be better than "in gamescope"
+        modal: AppState.isGamescopeSession
+        drawerOpen: !AppState.isGamescopeSession
+        interactive: modal
+
+        // The sidebar looks weird without a header when it is modal,
+        // and it looks weird with one when it is not modal
+        header: QQC2.ToolBar {
+            implicitHeight: root.pageStack.globalToolBar.preferredHeight
+            visible: !drawer.modal
+
+            contentItem: Kirigami.Heading {
+                text: root.title
+                elide: Text.ElideRight
+                verticalAlignment: Text.AlignVCenter
+                leftPadding: Kirigami.Units.smallSpacing
+            }
+        }
 
         function moveFocus(forward: bool): void {
-            const drawerRoot = globalDrawer.contentItem.parent; // QQuickPopupItem ("GlobalDrawer")
+            drawer.drawerOpen = true;
+
+            const drawerRoot = drawer.contentItem.parent; // QQuickPopupItem ("GlobalDrawer")
             let current = root.activeFocusItem;
             if (current !== drawerRoot && !QmlUtils.isDescendentOf(current, drawerRoot))
-                current = globalDrawer.contentItem;
+                current = drawer.contentItem;
 
             const next = current.nextItemInFocusChain(forward);
             if (next && QmlUtils.isDescendentOf(next, drawerRoot)) {
                 next.forceActiveFocus(Qt.TabFocusReason);
             } else {
-                globalDrawer.contentItem.forceActiveFocus(Qt.TabFocusReason);
+                drawer.contentItem.forceActiveFocus(Qt.TabFocusReason);
             }
         }
 
-        onOpened: Qt.callLater(() => moveFocus(true))
+        function focusCheckedAction(): void {
+            drawer.drawerOpen = true;
+
+            const drawerRoot = drawer.contentItem.parent; // QQuickPopupItem ("GlobalDrawer")
+            const visited = new Set();
+            let item = drawer.contentItem.nextItemInFocusChain(true);
+
+            while (item && !visited.has(item) && QmlUtils.isDescendentOf(item, drawerRoot)) {
+                visited.add(item);
+
+                if (item.checked) {
+                    item.forceActiveFocus(Qt.TabFocusReason);
+                    return;
+                }
+
+                item = item.nextItemInFocusChain(true);
+            }
+
+            // Fallback to the first focusable item if no checked action is visible
+            moveFocus(true);
+        }
+
+        onAboutToShow: focusCheckedAction()
 
         onClosed: root.focusCurrentPage()
-
-        // TODO: consider removing this now that navigating the drawer doesn't open pages
-        // Prevent pages from forcibly stealing focus, which breaks navigation
-        Connections {
-            target: root.pageStack
-            function onCurrentItemChanged() {
-                if (globalDrawer.drawerOpen) {
-                    Qt.callLater(() => {
-                        if (globalDrawer.drawerOpen) {
-                            globalDrawer.moveFocus(true);
-                        }
-                    });
-                }
-            }
-        }
 
         contentItem.Keys.onPressed: event => {
             switch (event.key) {
@@ -128,8 +153,17 @@ StatefulApp.StatefulWindow {
                 moveFocus(true);
                 event.accepted = true;
                 break;
+            case GP.GamepadKeys.BACK:
             case GP.GamepadKeys.PRIMARY:
-                drawerOpen = false;
+                root.focusCurrentPage();
+                event.accepted = true;
+                break;
+            case GP.GamepadKeys.SECONDARY:
+                actionQuit.trigger();
+                event.accepted = true;
+                break;
+            case GP.GamepadKeys.TERTIARY:
+                actionReboot.trigger();
                 event.accepted = true;
                 break;
             }
@@ -144,6 +178,7 @@ StatefulApp.StatefulWindow {
 
         QQC2.ActionGroup {
             id: pageSelector
+            onTriggered: Qt.callLater(root.focusCurrentPage)
         }
 
         actions: [

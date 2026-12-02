@@ -69,15 +69,15 @@ msgid ""
 "They can be removed on the Other Utilities page."
 msgstr ""
 
-#: src/components/console/ConsoleDrawer.qml:51
+#: src/components/console/ConsoleDrawer.qml:76
 msgid "Copy to Clipboard"
 msgstr ""
 
-#: src/components/console/ConsoleDrawer.qml:54
+#: src/components/console/ConsoleDrawer.qml:79
 msgid "Text Copied"
 msgstr ""
 
-#: src/components/console/ConsoleDrawer.qml:61
+#: src/components/console/ConsoleDrawer.qml:86
 msgid "Close"
 msgstr ""
 
@@ -209,11 +209,11 @@ msgstr ""
 msgid "Release Date"
 msgstr ""
 
-#: src/components/customFormcards/FormCardCollapsible.qml:39
+#: src/components/customFormcards/FormCardCollapsible.qml:40
 msgid "Read more"
 msgstr ""
 
-#: src/components/customFormcards/FormCardCollapsible.qml:47
+#: src/components/customFormcards/FormCardCollapsible.qml:48
 msgid "Read less"
 msgstr ""
 
@@ -222,7 +222,7 @@ msgctxt "@title"
 msgid "About Application"
 msgstr ""
 
-#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:203
+#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:243
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr ""
@@ -232,240 +232,240 @@ msgctxt "@title:window"
 msgid "Bazzite Updater"
 msgstr ""
 
-#: src/pages/Main.qml:146 src/pages/system_update/SystemUpdate.qml:20
-#: src/pages/system_update/SystemUpdate.qml:144
+#: src/pages/Main.qml:186 src/pages/system_update/SystemUpdate.qml:20
+#: src/pages/system_update/SystemUpdate.qml:145
 msgid "System Update"
 msgstr ""
 
-#: src/pages/Main.qml:158 src/pages/other_utils/OtherUtils.qml:19
+#: src/pages/Main.qml:198 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
 msgstr ""
 
-#: src/pages/Main.qml:170 src/pages/rebase_page/RebasePage.qml:34
+#: src/pages/Main.qml:210 src/pages/rebase_page/RebasePage.qml:31
 msgid "Rebase Helper"
 msgstr ""
 
-#: src/pages/Main.qml:182 src/pages/rss_feed/RssPage.qml:23
+#: src/pages/Main.qml:222 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
 msgstr ""
 
-#: src/pages/Main.qml:194 src/pages/settings/Settings.qml:17
+#: src/pages/Main.qml:234 src/pages/settings/Settings.qml:16
 msgid "Settings"
 msgstr ""
 
-#: src/pages/Main.qml:212
+#: src/pages/Main.qml:252
 msgid "About Bazzite Updater"
 msgstr ""
 
-#: src/pages/Main.qml:225
+#: src/pages/Main.qml:265
 msgid "Reboot System"
 msgstr ""
 
-#: src/pages/Main.qml:236
+#: src/pages/Main.qml:276
 msgid "Quit"
 msgstr ""
 
-#: src/pages/Main.qml:252
+#: src/pages/Main.qml:292
 msgctxt "@title:window"
 msgid "Reboot System"
 msgstr ""
 
-#: src/pages/Main.qml:257
+#: src/pages/Main.qml:297
 msgid "This will reboot the system."
 msgstr ""
 
-#: src/pages/Main.qml:262
+#: src/pages/Main.qml:302
 msgid "Reboot"
 msgstr ""
 
-#: src/pages/Main.qml:268 src/pages/Main.qml:336
-#: src/pages/rebase_page/RebasePage.qml:218
+#: src/pages/Main.qml:308 src/pages/Main.qml:385
+#: src/pages/rebase_page/RebasePage.qml:211
 msgid "Cancel"
 msgstr ""
 
-#: src/pages/Main.qml:285
+#: src/pages/Main.qml:325
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
 msgstr ""
 
-#: src/pages/Main.qml:291
+#: src/pages/Main.qml:331
 msgid "Exit Application"
 msgstr ""
 
-#: src/pages/Main.qml:296
+#: src/pages/Main.qml:338
 msgid "You must reboot to apply system updates."
 msgstr ""
 
-#: src/pages/Main.qml:296
+#: src/pages/Main.qml:338
 msgid "No command is running, you may exit safely."
 msgstr ""
 
-#: src/pages/Main.qml:299
+#: src/pages/Main.qml:341
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
 msgstr ""
 
-#: src/pages/Main.qml:301
+#: src/pages/Main.qml:343
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
 msgstr ""
 
-#: src/pages/Main.qml:311
+#: src/pages/Main.qml:353
 msgid "Do not show this again"
 msgstr ""
 
-#: src/pages/Main.qml:329
+#: src/pages/Main.qml:378
 msgctxt "dialog to exit the application"
 msgid "Exit"
 msgstr ""
 
-#: src/pages/other_utils/FCLayeredPackages.qml:95
+#: src/pages/other_utils/FCLayeredPackages.qml:49
 msgid "Close layered packages view"
 msgstr ""
 
-#: src/pages/other_utils/FCLayeredPackages.qml:95
+#: src/pages/other_utils/FCLayeredPackages.qml:49
 msgid "View layered packages"
 msgstr ""
 
-#: src/pages/other_utils/FCLayeredPackages.qml:99
+#: src/pages/other_utils/FCLayeredPackages.qml:53
 msgid "Active Layered Packages (%1):"
 msgstr ""
 
-#: src/pages/other_utils/FCLayeredPackages.qml:102
+#: src/pages/other_utils/FCLayeredPackages.qml:56
 msgid ""
 "Active layered packages are present on your running system, while Staged "
 "layered packages will become active only after you reboot. The controls "
 "apply to Staged layered packages."
 msgstr ""
 
-#: src/pages/other_utils/FCLayeredPackages.qml:107
-#: src/pages/other_utils/FCLayeredPackages.qml:123
+#: src/pages/other_utils/FCLayeredPackages.qml:61
+#: src/pages/other_utils/FCLayeredPackages.qml:77
 msgctxt "Displayed when a list of layered packages is empty"
 msgid "None"
 msgstr ""
 
-#: src/pages/other_utils/FCLayeredPackages.qml:114
+#: src/pages/other_utils/FCLayeredPackages.qml:68
 msgid "Staged Layered Packages (%1):"
 msgstr ""
 
-#: src/pages/other_utils/FCLayeredPackages.qml:117
+#: src/pages/other_utils/FCLayeredPackages.qml:71
 msgid ""
 "Layering packages is a last-resort for when there is no other way to install "
 "a package. Avoid layering packages whenever possible, as it can cause system "
 "updates to fail."
 msgstr ""
 
-#: src/pages/other_utils/FCLayeredPackages.qml:134
-#: src/pages/rebase_page/RebasePage.qml:70
+#: src/pages/other_utils/FCLayeredPackages.qml:88
+#: src/pages/rebase_page/RebasePage.qml:73
 msgid ""
 "Certain features, such as managing layered packages and rebasing, require "
 "your password and are only available in desktop mode. Please open Bazzite "
 "Updater in desktop mode to access these features."
 msgstr ""
 
-#: src/pages/other_utils/FCLayeredPackages.qml:159
+#: src/pages/other_utils/FCLayeredPackages.qml:112
 msgid "Remove all layered packages"
 msgstr ""
 
-#: src/pages/other_utils/FCLayeredPackages.qml:178
+#: src/pages/other_utils/FCLayeredPackages.qml:131
 msgid "Remove selected packages"
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:27
-#: src/pages/rebase_page/RebasePage.qml:40
+#: src/pages/other_utils/OtherUtils.qml:23
+#: src/pages/rebase_page/RebasePage.qml:36
 #: src/pages/system_update/SystemUpdate.qml:68
 msgid "Toggle Console"
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:44
+#: src/pages/other_utils/OtherUtils.qml:38
 msgid "Rollback Last Update"
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:54
+#: src/pages/other_utils/OtherUtils.qml:48
 msgid ""
 "This will revert the last update to your system. Your user-level files such "
 "as documents and games will not be affected."
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:62
+#: src/pages/other_utils/OtherUtils.qml:56
 msgid "Confirm"
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:70
+#: src/pages/other_utils/OtherUtils.qml:64
 msgid "Initiate Rollback"
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:74
+#: src/pages/other_utils/OtherUtils.qml:68
 msgid "Rollback Started"
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:77
+#: src/pages/other_utils/OtherUtils.qml:71
 msgid "Rollback Failed."
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:77
-#: src/pages/other_utils/OtherUtils.qml:112
-#: src/pages/other_utils/OtherUtils.qml:131
-#: src/pages/other_utils/OtherUtils.qml:167
+#: src/pages/other_utils/OtherUtils.qml:71
+#: src/pages/other_utils/OtherUtils.qml:102
+#: src/pages/other_utils/OtherUtils.qml:121
+#: src/pages/other_utils/OtherUtils.qml:157
 #: src/pages/system_update/SystemUpdate.qml:38
 msgid "Open console"
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:79
+#: src/pages/other_utils/OtherUtils.qml:73
 msgid "Rollback Succeeded!"
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:93
+#: src/pages/other_utils/OtherUtils.qml:87
 msgid "Layered Packages"
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:110
+#: src/pages/other_utils/OtherUtils.qml:100
 msgid ""
 "If those layered packages caused updates to fail, you should now be able to "
 "update successfully."
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:112
-#: src/pages/other_utils/OtherUtils.qml:131
+#: src/pages/other_utils/OtherUtils.qml:102
+#: src/pages/other_utils/OtherUtils.qml:121
 msgid "Removing layered packages failed. Check console for more details."
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:129
+#: src/pages/other_utils/OtherUtils.qml:119
 msgid ""
 "If layered packages caused updates to fail, you should now be able to update "
 "successfully."
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:140
+#: src/pages/other_utils/OtherUtils.qml:130
 msgid "System Image Information"
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:148
+#: src/pages/other_utils/OtherUtils.qml:138
 msgid "General Utilities"
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:158
+#: src/pages/other_utils/OtherUtils.qml:148
 msgid "Add Bazzite Updater to your Steam library"
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:159
+#: src/pages/other_utils/OtherUtils.qml:149
 msgid ""
 "You will need to restart Steam if it is running for Bazzite Updater to "
 "appear in your library."
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:167
+#: src/pages/other_utils/OtherUtils.qml:157
 msgid "Adding Bazzite Updater to Steam Failed."
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:169
+#: src/pages/other_utils/OtherUtils.qml:159
 msgid "Adding Bazzite Updater to Steam Succeeded!"
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:183
+#: src/pages/other_utils/OtherUtils.qml:173
 msgctxt "card to display info from os-release"
 msgid "Additional Information"
 msgstr ""
@@ -474,57 +474,57 @@ msgstr ""
 msgid "Fetch all tags"
 msgstr ""
 
-#: src/pages/rebase_page/FCSystemImage.qml:96
+#: src/pages/rebase_page/FCSystemImage.qml:50
 msgid "Fetching tags"
 msgstr ""
 
-#: src/pages/rebase_page/FCSystemImage.qml:102
+#: src/pages/rebase_page/FCSystemImage.qml:56
 msgid "Failed to fetch tags."
 msgstr ""
 
-#: src/pages/rebase_page/FCSystemImage.qml:117
+#: src/pages/rebase_page/FCSystemImage.qml:71
 msgctxt "all tags, used in 'List of {tag} tags' string."
 msgid "all"
 msgstr ""
 
-#: src/pages/rebase_page/FCSystemImage.qml:177
+#: src/pages/rebase_page/FCSystemImage.qml:131
 msgid ""
 "Tags marked with a date or version will not receive security or feature "
 "updates. You should only use them temporarily if you are waiting for a "
 "critical bug to be fixed in the latest version."
 msgstr ""
 
-#: src/pages/rebase_page/FCSystemImage.qml:185
-#: src/pages/rebase_page/FCSystemImage.qml:245
+#: src/pages/rebase_page/FCSystemImage.qml:139
+#: src/pages/rebase_page/FCSystemImage.qml:168
 msgid "%1 (Current Tag)"
 msgstr ""
 
-#: src/pages/rebase_page/FCSystemImage.qml:194
+#: src/pages/rebase_page/FCSystemImage.qml:149
 msgctxt "List of tags classified as stable, testing, etc"
 msgid "List of %1 tags"
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:76
+#: src/pages/rebase_page/RebasePage.qml:79
 msgid "Current System Image"
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:103
+#: src/pages/rebase_page/RebasePage.qml:102
 msgid "Available System Images"
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:120
+#: src/pages/rebase_page/RebasePage.qml:119
 msgid "Filter by Features"
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:160
+#: src/pages/rebase_page/RebasePage.qml:159
 msgid "Results (%1)"
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:197
+#: src/pages/rebase_page/RebasePage.qml:192
 msgid "Confirm rebase"
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:198
+#: src/pages/rebase_page/RebasePage.qml:193
 msgid ""
 "This will take a long time, and you will need to restart afterwards to apply "
 "the changes.\n"
@@ -535,15 +535,15 @@ msgid ""
 "feature updates until you return to a base tag."
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:204
+#: src/pages/rebase_page/RebasePage.qml:199
 msgid "The rebase succeeded! Restart to apply changes."
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:206
+#: src/pages/rebase_page/RebasePage.qml:201
 msgid "The rebase failed. Check the console for more information."
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:213
+#: src/pages/rebase_page/RebasePage.qml:207
 msgctxt "Dialog confirmation"
 msgid "Ok"
 msgstr ""
@@ -598,93 +598,93 @@ msgctxt "absolute date followed by relative time, e.g. 5 March (2 days ago)"
 msgid "%1 (%2)"
 msgstr ""
 
-#: src/pages/rss_feed/RssPage.qml:31
+#: src/pages/rss_feed/RssPage.qml:30
 msgctxt "@info:placeholder"
 msgid "No changelogs have been provided."
 msgstr ""
 
-#: src/pages/rss_feed/RssPage.qml:37
+#: src/pages/rss_feed/RssPage.qml:36
 msgctxt "@info:placeholder"
 msgid "Loading changelog"
 msgstr ""
 
-#: src/pages/rss_feed/RssPage.qml:57
+#: src/pages/rss_feed/RssPage.qml:56
 msgctxt "@info:placeholder"
 msgid "Error loading changelogs:"
 msgstr ""
 
-#: src/pages/rss_feed/RssPage.qml:62
+#: src/pages/rss_feed/RssPage.qml:61
 msgctxt "@info:placeholder"
 msgid "An error has occurred loading changelogs."
 msgstr ""
 
-#: src/pages/settings/Settings.qml:31
+#: src/pages/settings/Settings.qml:19
 msgid "Interface Settings"
 msgstr ""
 
-#: src/pages/settings/Settings.qml:36
+#: src/pages/settings/Settings.qml:24
 msgid "Reboot on exit reminder"
 msgstr ""
 
-#: src/pages/settings/Settings.qml:37
+#: src/pages/settings/Settings.qml:25
 msgid ""
 "Display a popup when exiting the app after a command completes, reminding "
 "you to reboot to apply changes."
 msgstr ""
 
-#: src/pages/settings/Settings.qml:52
+#: src/pages/settings/Settings.qml:40
 msgid "Default fullscreen state"
 msgstr ""
 
-#: src/pages/settings/Settings.qml:53
+#: src/pages/settings/Settings.qml:41
 msgid "Should the application launch in fullscreen mode?"
 msgstr ""
 
-#: src/pages/settings/Settings.qml:68
+#: src/pages/settings/Settings.qml:56
 msgid "Default console state"
 msgstr ""
 
-#: src/pages/settings/Settings.qml:69
+#: src/pages/settings/Settings.qml:57
 msgid "Should the console panels start opened?"
 msgstr ""
 
-#: src/pages/settings/Settings.qml:86
+#: src/pages/settings/Settings.qml:74
 msgid "Restore Defaults"
 msgstr ""
 
-#: src/pages/settings/Settings.qml:95
+#: src/pages/settings/Settings.qml:83
 msgid "OS Settings (read-only)"
 msgstr ""
 
-#: src/pages/settings/Settings.qml:100
+#: src/pages/settings/Settings.qml:88
 msgid "No system update command is defined."
 msgstr ""
 
-#: src/pages/settings/Settings.qml:101
+#: src/pages/settings/Settings.qml:89
 msgid "System Update Command"
 msgstr ""
 
-#: src/pages/settings/Settings.qml:107
+#: src/pages/settings/Settings.qml:95
 msgid "No system rollback command is defined."
 msgstr ""
 
-#: src/pages/settings/Settings.qml:108
+#: src/pages/settings/Settings.qml:96
 msgid "System Rollback Command"
 msgstr ""
 
-#: src/pages/settings/Settings.qml:115
+#: src/pages/settings/Settings.qml:103
 msgid "Allow commands to be cancelled early?"
 msgstr ""
 
-#: src/pages/settings/Settings.qml:121
+#: src/pages/settings/Settings.qml:109
 msgid "No announcements/changelogs source is set."
 msgstr ""
 
-#: src/pages/settings/Settings.qml:122
+#: src/pages/settings/Settings.qml:110
 msgid "Changelogs RSS feed"
 msgstr ""
 
-#: src/pages/settings/Settings.qml:129
+#: src/pages/settings/Settings.qml:117
 msgid "Enable the system rebase page"
 msgstr ""
 
@@ -724,41 +724,41 @@ msgstr ""
 msgid "No reboot necessary."
 msgstr ""
 
-#: src/pages/system_update/SystemUpdate.qml:101
+#: src/pages/system_update/SystemUpdate.qml:102
 msgid "Update Error"
 msgstr ""
 
-#: src/pages/system_update/SystemUpdate.qml:107
+#: src/pages/system_update/SystemUpdate.qml:108
 msgid "Ok"
 msgstr ""
 
-#: src/pages/system_update/SystemUpdate.qml:157
+#: src/pages/system_update/SystemUpdate.qml:158
 msgid "Click to update System Image and Software"
 msgstr ""
 
-#: src/pages/system_update/SystemUpdate.qml:200
+#: src/pages/system_update/SystemUpdate.qml:201
 msgctxt "label, last update to the system."
 msgid "Last Update"
 msgstr ""
 
-#: src/pages/system_update/SystemUpdate.qml:202
+#: src/pages/system_update/SystemUpdate.qml:203
 msgid "Right now!"
 msgstr ""
 
-#: src/pages/system_update/SystemUpdate.qml:243
+#: src/pages/system_update/SystemUpdate.qml:244
 msgid "The System Update command is not defined."
 msgstr ""
 
-#: src/pages/system_update/SystemUpdate.qml:244
+#: src/pages/system_update/SystemUpdate.qml:245
 msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
 msgstr ""
 
-#: src/pages/system_update/SystemUpdate.qml:262
+#: src/pages/system_update/SystemUpdate.qml:263
 msgctxt "progress bar displaying used storage space vs total available space"
 msgid "System Drive Used (%1)"
 msgstr ""
 
-#: src/pages/system_update/SystemUpdate.qml:331
+#: src/pages/system_update/SystemUpdate.qml:336
 msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] ""
