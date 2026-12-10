@@ -77,15 +77,15 @@ msgstr ""
 "\n"
 "Lze je odebrat na stránce Další nástroje."
 
-#: src/components/console/ConsoleDrawer.qml:76
+#: src/components/console/ConsoleDrawer.qml:57
 msgid "Copy to Clipboard"
 msgstr "Kopírovat do schránky"
 
-#: src/components/console/ConsoleDrawer.qml:79
+#: src/components/console/ConsoleDrawer.qml:60
 msgid "Text Copied"
 msgstr "Text zkopírován"
 
-#: src/components/console/ConsoleDrawer.qml:86
+#: src/components/console/ConsoleDrawer.qml:74
 msgid "Close"
 msgstr "Zavřít"
 
@@ -232,68 +232,68 @@ msgctxt "@title"
 msgid "About Application"
 msgstr "O aplikaci"
 
-#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:271
+#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:350
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "O systému %1"
 
-#: src/pages/Main.qml:28
+#: src/pages/Main.qml:29
 msgctxt "@title:window"
 msgid "Bazzite Updater"
 msgstr "Aktualizátor Bazzite"
 
-#: src/pages/Main.qml:214 src/pages/system_update/SystemUpdate.qml:20
+#: src/pages/Main.qml:293 src/pages/system_update/SystemUpdate.qml:20
 #: src/pages/system_update/SystemUpdate.qml:145
 msgid "System Update"
 msgstr "Aktualizace systému"
 
-#: src/pages/Main.qml:226 src/pages/other_utils/OtherUtils.qml:18
+#: src/pages/Main.qml:305 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
 msgstr "Další nástroje"
 
-#: src/pages/Main.qml:238 src/pages/rebase_page/RebasePage.qml:31
+#: src/pages/Main.qml:317 src/pages/rebase_page/RebasePage.qml:31
 msgid "Rebase Helper"
 msgstr "Pomocník pro rebase"
 
-#: src/pages/Main.qml:250 src/pages/rss_feed/RssPage.qml:22
+#: src/pages/Main.qml:329 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
 msgstr "Oznámení"
 
-#: src/pages/Main.qml:262 src/pages/settings/Settings.qml:17
+#: src/pages/Main.qml:341 src/pages/settings/Settings.qml:17
 msgid "Settings"
 msgstr "Nastavení"
 
-#: src/pages/Main.qml:280
+#: src/pages/Main.qml:359
 msgid "About Bazzite Updater"
 msgstr "O aplikaci Aktualizátor Bazzite"
 
-#: src/pages/Main.qml:293
+#: src/pages/Main.qml:372
 msgid "Reboot System"
 msgstr "Restartovat systém"
 
-#: src/pages/Main.qml:304
+#: src/pages/Main.qml:383
 msgid "Quit"
 msgstr "Ukončit"
 
-#: src/pages/Main.qml:320
+#: src/pages/Main.qml:399
 msgctxt "@title:window"
 msgid "Reboot System"
 msgstr "Restartovat systém"
 
-#: src/pages/Main.qml:325
+#: src/pages/Main.qml:404
 msgid "This will reboot the system."
 msgstr "Toto restartuje váš systém."
 
-#: src/pages/Main.qml:330
+#: src/pages/Main.qml:409
 msgid "Reboot"
 msgstr "Restartovat"
 
-#: src/pages/Main.qml:336 src/pages/Main.qml:413
+#: src/pages/Main.qml:415 src/pages/Main.qml:492
 #: src/pages/rebase_page/RebasePage.qml:211
 msgid "Cancel"
 msgstr "Zrušit"
 
-#: src/pages/Main.qml:353
+#: src/pages/Main.qml:432
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
@@ -301,19 +301,19 @@ msgstr ""
 "Aplikaci se nepodařilo restartovat systém. Pro uplatnění změn proveďte "
 "restart prostřednictvím systémové nabídky."
 
-#: src/pages/Main.qml:359
+#: src/pages/Main.qml:438
 msgid "Exit Application"
 msgstr "Ukončit aplikaci"
 
-#: src/pages/Main.qml:366
+#: src/pages/Main.qml:445
 msgid "You must reboot to apply system updates."
 msgstr "Pro uplatnění aktualizací systému je nutné provést restart."
 
-#: src/pages/Main.qml:366
+#: src/pages/Main.qml:445
 msgid "No command is running, you may exit safely."
 msgstr "Není spuštěn žádný příkaz, můžete bezpečně ukončit."
 
-#: src/pages/Main.qml:369
+#: src/pages/Main.qml:448
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
@@ -321,7 +321,7 @@ msgstr ""
 "Aplikaci byste neměli ukončovat, dokud neskončí právě probíhající příkaz. "
 "Pokud ji ukončíte předčasně, může dojít k poškození systému."
 
-#: src/pages/Main.qml:371
+#: src/pages/Main.qml:450
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
@@ -329,11 +329,11 @@ msgstr ""
 "Pokud aplikaci ukončíte před dokončením spuštěného příkazu, nemusí dojít k "
 "uplatnění jeho změn."
 
-#: src/pages/Main.qml:381
+#: src/pages/Main.qml:460
 msgid "Do not show this again"
 msgstr "Znovu nezobrazovat"
 
-#: src/pages/Main.qml:406
+#: src/pages/Main.qml:485
 msgctxt "dialog to exit the application"
 msgid "Exit"
 msgstr "Ukončit"
@@ -836,7 +836,7 @@ msgctxt "progress bar displaying used storage space vs total available space"
 msgid "System Drive Used (%1)"
 msgstr "Využití systémového disku (%1)"
 
-#: src/pages/system_update/SystemUpdate.qml:336
+#: src/pages/system_update/SystemUpdate.qml:333
 msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] "%1 vrstvený balíček"

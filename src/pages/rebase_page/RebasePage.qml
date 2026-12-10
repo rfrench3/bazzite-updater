@@ -216,6 +216,7 @@ AppPage {
 
     ConsoleDrawer {
         id: consoleDrawer
+                                pageFocus: page.activeFocus
         model: RebaseModel.consoleModel
     }
 }

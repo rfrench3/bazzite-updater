@@ -1,13 +1,14 @@
 // SPDX-FileCopyrightText: 2025 Robert French <frenchrobertm@outlook.com>
 // SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 
+pragma ComponentBehavior: Bound
+
 import QtQuick
 import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 
 import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.statefulapp as StatefulApp
-// import org.kde.kirigamiaddons.formcard as FormCard
 
 import io.github.rfrench3.bazzite_updater
 import io.github.rfrench3.controllable as GP
@@ -37,6 +38,13 @@ StatefulApp.StatefulWindow {
     onClosing: close => {
         close.accepted = false;
         actionQuit.triggered();
+    }
+
+    // If the focus item is ever the root window, make sure it returns to a place the root Keys.onPressed can see it
+    onActiveFocusItemChanged: {
+        if (!activeFocusItem || activeFocusItem.parent === null) {
+            Qt.callLater(focusCurrentPage);
+        }
     }
 
     GP.GamepadSupport {
@@ -98,8 +106,38 @@ StatefulApp.StatefulWindow {
         active: target !== null
     }
 
+    // TODO: These need to display for keyboard-only navigation,
+    // right now they're just active for controllers
+    component DimOverlay: Rectangle {
+        required property bool dimmed
+        anchors.fill: parent
+        z: 999
+        color: "black"
+        opacity: dimmed ? 0.35 : 0.0
+        visible: opacity > 0 && GP.Gamepad.gamepadActive && !drawer.modal
+
+        Behavior on opacity {
+            NumberAnimation {
+                duration: Kirigami.Units.shortDuration
+                easing.type: Easing.InOutQuad
+            }
+        }
+    }
+
+    DimOverlay {
+        id: pageOverlay
+        parent: root.pageStack
+        dimmed: drawer.activeFocus
+    }
+
     globalDrawer: Kirigami.GlobalDrawer {
         id: drawer
+
+        DimOverlay {
+            id: drawerOverlay
+            parent: drawer.contentItem
+            dimmed: root.pageStack.currentItem?.activeFocus
+        }
 
         modal: {
             switch (UserSettings.drawerModality) {
@@ -121,7 +159,46 @@ StatefulApp.StatefulWindow {
         header: QQC2.ToolBar {
             implicitHeight: root.pageStack.globalToolBar.preferredHeight
             visible: !drawer.modal
+            z: 2
 
+            // Make sure the separator elements don't look ugly because of the dim areas
+            background: Rectangle {
+                Kirigami.Theme.colorSet: Kirigami.Theme.Header
+                Kirigami.Theme.inherit: false
+                color: Kirigami.Theme.backgroundColor
+                anchors.fill: parent
+                anchors.rightMargin: -1 // Covers the default vertical separator
+        
+                // Keep the bottom horizontal divider
+                Kirigami.Separator {
+                    anchors {
+                        left: parent.left
+                        right: parent.right
+                        bottom: parent.bottom
+                    }
+                }
+
+                Kirigami.Separator {
+                    readonly property bool expand: pageOverlay.visible || drawerOverlay.visible
+                    property real vMargins: expand ? 0 : Kirigami.Units.smallSpacing
+                
+                    Behavior on vMargins {
+                        NumberAnimation {
+                            duration: Kirigami.Units.longDuration
+                            easing.type: Easing.InOutQuad
+                        }
+                    }
+                
+                    anchors {
+                        right: parent.right
+                        top: parent.top
+                        bottom: parent.bottom
+                        topMargin: vMargins
+                        bottomMargin: vMargins
+                    }
+                }
+            }
+        
             contentItem: Kirigami.Heading {
                 text: root.title
                 elide: Text.ElideRight
@@ -129,7 +206,7 @@ StatefulApp.StatefulWindow {
                 leftPadding: Kirigami.Units.smallSpacing
             }
         }
-
+        
         function moveFocus(forward: bool): void {
             drawer.drawerOpen = true;
 

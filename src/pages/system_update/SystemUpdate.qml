@@ -316,10 +316,7 @@ Kirigami.Page {
     ConsoleDrawer {
         id: consoleDrawer
         model: SystemUpdateBackend.consoleModel
-
-        onOpened: consoleDrawer.forceActiveFocus(Qt.TabFocusReason)
-
-        onClosed: page.forceActiveFocus(Qt.TabFocusReason)
+        pageFocus: page.activeFocus
 
         readonly property ostreeDeployment __img: AppData.ostree.currentDeployment
         readonly property int __layeredCount: __img.layeredPackages?.length || 0

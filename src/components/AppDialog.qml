@@ -25,7 +25,7 @@ Kirigami.PromptDialog {
         }
     }
 
-    // TODO: if the emulated buttons for controllers changes, these shortcuts will not work anymore
+    // TODO: SHORTCUT, if the emulated buttons for controllers changes, these shortcuts will not work anymore
     Shortcut {
         sequences: ["Space"]
         context: Qt.ApplicationShortcut

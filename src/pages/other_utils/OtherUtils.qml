@@ -177,5 +177,6 @@ AppPage {
     ConsoleDrawer {
         id: consoleDrawer
         model: OtherUtilsBackend.consoleModel
+        pageFocus: page.activeFocus
     }
 }
