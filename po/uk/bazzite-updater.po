@@ -217,12 +217,12 @@ msgid "Release Date"
 msgstr "Дата випуску"
 
 # Використовується у стрічці новин
-#: src/components/customFormcards/FormCardCollapsible.qml:40
+#: src/components/customFormcards/FormCardCollapsible.qml:42
 msgid "Read more"
 msgstr "Читати далі"
 
 # Використовується у стрічці новин
-#: src/components/customFormcards/FormCardCollapsible.qml:48
+#: src/components/customFormcards/FormCardCollapsible.qml:50
 msgid "Read less"
 msgstr "Згорнути"
 
@@ -231,7 +231,7 @@ msgctxt "@title"
 msgid "About Application"
 msgstr "Про застосунок"
 
-#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:350
+#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:352
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "Про %1"
@@ -241,58 +241,58 @@ msgctxt "@title:window"
 msgid "Bazzite Updater"
 msgstr "Центр оновлень Bazzite"
 
-#: src/pages/Main.qml:293 src/pages/system_update/SystemUpdate.qml:20
+#: src/pages/Main.qml:295 src/pages/system_update/SystemUpdate.qml:20
 #: src/pages/system_update/SystemUpdate.qml:145
 msgid "System Update"
 msgstr "Оновлення системи"
 
-#: src/pages/Main.qml:305 src/pages/other_utils/OtherUtils.qml:18
+#: src/pages/Main.qml:307 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
 msgstr "Інші інструменти"
 
-#: src/pages/Main.qml:317 src/pages/rebase_page/RebasePage.qml:31
+#: src/pages/Main.qml:319 src/pages/rebase_page/RebasePage.qml:31
 msgid "Rebase Helper"
 msgstr "Помічник перебазування"
 
-#: src/pages/Main.qml:329 src/pages/rss_feed/RssPage.qml:22
+#: src/pages/Main.qml:331 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
 msgstr "Оголошення"
 
-#: src/pages/Main.qml:341 src/pages/settings/Settings.qml:17
+#: src/pages/Main.qml:343 src/pages/settings/Settings.qml:17
 msgid "Settings"
 msgstr "Параметри"
 
-#: src/pages/Main.qml:359
+#: src/pages/Main.qml:361
 msgid "About Bazzite Updater"
 msgstr "Про Центр оновлень Bazzite"
 
-#: src/pages/Main.qml:372
+#: src/pages/Main.qml:374
 msgid "Reboot System"
 msgstr "Перезавантажити систему"
 
-#: src/pages/Main.qml:383
+#: src/pages/Main.qml:385
 msgid "Quit"
 msgstr "Вийти"
 
-#: src/pages/Main.qml:399
+#: src/pages/Main.qml:401
 msgctxt "@title:window"
 msgid "Reboot System"
 msgstr "Перезавантажити систему"
 
-#: src/pages/Main.qml:404
+#: src/pages/Main.qml:406
 msgid "This will reboot the system."
 msgstr "Систему буде перезавантажено."
 
-#: src/pages/Main.qml:409
+#: src/pages/Main.qml:411
 msgid "Reboot"
 msgstr "Перезавантажити"
 
-#: src/pages/Main.qml:415 src/pages/Main.qml:492
+#: src/pages/Main.qml:417 src/pages/Main.qml:494
 #: src/pages/rebase_page/RebasePage.qml:211
 msgid "Cancel"
 msgstr "Скасувати"
 
-#: src/pages/Main.qml:432
+#: src/pages/Main.qml:434
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
@@ -300,19 +300,19 @@ msgstr ""
 "Не вдалося перезавантажити систему. Щоб застосувати зміни, перезавантажте її "
 "через системне меню."
 
-#: src/pages/Main.qml:438
+#: src/pages/Main.qml:440
 msgid "Exit Application"
 msgstr "Вийти із застосунку"
 
-#: src/pages/Main.qml:445
+#: src/pages/Main.qml:447
 msgid "You must reboot to apply system updates."
 msgstr "Щоб застосувати оновлення, перезавантажте систему."
 
-#: src/pages/Main.qml:445
+#: src/pages/Main.qml:447
 msgid "No command is running, you may exit safely."
 msgstr "Жодної команди не запущено, можете безпечно вийти."
 
-#: src/pages/Main.qml:448
+#: src/pages/Main.qml:450
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
@@ -320,7 +320,7 @@ msgstr ""
 "Не варто виходити із застосунку до завершення поточної команди. Якщо вийти "
 "зарано, це може зламати вашу систему."
 
-#: src/pages/Main.qml:450
+#: src/pages/Main.qml:452
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
@@ -328,11 +328,11 @@ msgstr ""
 "Якщо вийти із застосунку до завершення поточної команди, команда може не "
 "застосувати зміни."
 
-#: src/pages/Main.qml:460
+#: src/pages/Main.qml:462
 msgid "Do not show this again"
 msgstr "Більше не показувати"
 
-#: src/pages/Main.qml:485
+#: src/pages/Main.qml:487
 msgctxt "dialog to exit the application"
 msgid "Exit"
 msgstr "Вийти"

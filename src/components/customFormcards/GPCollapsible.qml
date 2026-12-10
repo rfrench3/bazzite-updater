@@ -9,6 +9,8 @@ import io.github.rfrench3.bazzite_updater
 FormDelegateCollapsible {
     id: root
 
+    readonly property var focusReason: GP.Gamepad.gamepadActive ? Qt.TabFocusReason : Qt.OtherFocusReason
+
     Keys.onPressed: event => {
         if (event.key !== GP.GamepadKeys.BACK)
             return;
@@ -18,7 +20,7 @@ FormDelegateCollapsible {
             return;
 
         expanded = false;
-        button.forceActiveFocus(Qt.TabFocusReason);
+        button.forceActiveFocus(root.focusReason);
         event.accepted = true;
     }
 }

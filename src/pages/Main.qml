@@ -51,17 +51,19 @@ StatefulApp.StatefulWindow {
         fallbackTarget: root.pageStack
     }
 
+    readonly property var focusReason: GP.Gamepad.gamepadActive ? Qt.TabFocusReason : Qt.OtherFocusReason
+
     function focusCurrentPage(): void {
         if (drawer.modal)
             drawer.drawerOpen = false;
 
         const page = root.pageStack.currentItem;
-        page.forceActiveFocus(Qt.TabFocusReason);
+        page.forceActiveFocus(root.focusReason);
 
         // Step off the page/ScrollView wrapper onto the first focusable child
         const firstControl = root.activeFocusItem?.nextItemInFocusChain(true);
         if (firstControl && QmlUtils.isDescendentOf(firstControl, page)) {
-            firstControl.forceActiveFocus(Qt.TabFocusReason);
+            firstControl.forceActiveFocus(root.focusReason);
         }
     }
 
@@ -217,9 +219,9 @@ StatefulApp.StatefulWindow {
 
             const next = current.nextItemInFocusChain(forward);
             if (next && QmlUtils.isDescendentOf(next, drawerRoot)) {
-                next.forceActiveFocus(Qt.TabFocusReason);
+                next.forceActiveFocus(root.focusReason);
             } else {
-                drawer.contentItem.forceActiveFocus(Qt.TabFocusReason);
+                drawer.contentItem.forceActiveFocus(root.focusReason);
             }
         }
 
@@ -234,7 +236,7 @@ StatefulApp.StatefulWindow {
                 visited.add(item);
 
                 if (item.checked) {
-                    item.forceActiveFocus(Qt.TabFocusReason);
+                    item.forceActiveFocus(root.focusReason);
                     return;
                 }
 

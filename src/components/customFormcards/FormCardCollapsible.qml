@@ -12,6 +12,8 @@ import io.github.rfrench3.controllable as GP
 FC.FormCard {
     id: root
 
+    readonly property var focusReason: GP.Gamepad.gamepadActive ? Qt.TabFocusReason : Qt.OtherFocusReason
+
     property Component topComponent: null
     property bool expanded: false
 
@@ -65,7 +67,7 @@ FC.FormCard {
 
         Keys.onPressed: event => {
             if (event.key === GP.GamepadKeys.BACK) {
-                buttonDelegate.forceActiveFocus(Qt.TabFocusReason);
+                buttonDelegate.forceActiveFocus(root.focusReason);
                 root.expanded = false;
                 event.accepted = true;
             }
