@@ -351,7 +351,6 @@ msgid "Active Layered Packages (%1):"
 msgstr "Aktivní vrstvené balíčky (%1):"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:56
-#, fuzzy
 msgid ""
 "Active layered packages are present on your running system, while Staged "
 "layered packages will become active only after you reboot. The controls "
@@ -359,7 +358,7 @@ msgid ""
 msgstr ""
 "Ve vašem běžícím systému jsou přítomny aktivní vrstvené balíčky, zatímco "
 "připravené vrstvené balíčky se stanou aktivními až po restartu. Ovládací "
-"prvky se vztahují na připravené vrstvené balíčky"
+"prvky se vztahují na připravené vrstvené balíčky."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:61
 #: src/pages/other_utils/FCLayeredPackages.qml:77
@@ -703,26 +702,26 @@ msgstr "Mají se panely konzole spustit v otevřeném stavu?"
 
 #: src/pages/settings/Settings.qml:73
 msgid "Navigation Drawer State"
-msgstr ""
+msgstr "Stav navigačního panelu"
 
 #: src/pages/settings/Settings.qml:74
 msgid "Should the navigation panel remain open, or should it close?"
-msgstr ""
+msgstr "Měl by navigační panel zůstat otevřený, nebo by se měl zavřít?"
 
 #: src/pages/settings/Settings.qml:82
 msgctxt "@option:radio"
 msgid "Automatic"
-msgstr ""
+msgstr "Automaticky"
 
 #: src/pages/settings/Settings.qml:86
 msgctxt "@option:radio"
 msgid "Always Open"
-msgstr ""
+msgstr "Vždy otevřen"
 
 #: src/pages/settings/Settings.qml:90
 msgctxt "@option:radio"
 msgid "Manually Opened"
-msgstr ""
+msgstr "Otevírán ručně"
 
 #: src/pages/settings/Settings.qml:181
 msgid "Restore Defaults"
