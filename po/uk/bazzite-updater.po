@@ -73,6 +73,9 @@ msgid ""
 "\n"
 "They can be removed on the Other Utilities page."
 msgstr ""
+"Успішному оновленню системи заважають такі накладені пакунки: %1\n"
+"\n"
+"Їх можна видалити на сторінці «Інші інструменти»."
 
 #: src/components/console/ConsoleDrawer.qml:57
 msgid "Copy to Clipboard"
@@ -342,14 +345,12 @@ msgid "Close layered packages view"
 msgstr "Закрити перелік накладених пакунків"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:49
-#, fuzzy
 msgid "View layered packages"
-msgstr "Переглянути накладені пакунки (%1)"
+msgstr "Переглянути накладені пакунки"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:53
-#, fuzzy
 msgid "Active Layered Packages (%1):"
-msgstr "Накладені пакунки"
+msgstr "Активні накладені пакунки (%1):"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:56
 msgid ""
@@ -357,17 +358,19 @@ msgid ""
 "layered packages will become active only after you reboot. The controls "
 "apply to Staged layered packages."
 msgstr ""
+"Активні накладені пакунки вже встановлено в поточній системі, а "
+"заплановані стануть активними лише після перезавантаження. Елементи "
+"керування стосуються запланованих накладених пакунків."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:61
 #: src/pages/other_utils/FCLayeredPackages.qml:77
 msgctxt "Displayed when a list of layered packages is empty"
 msgid "None"
-msgstr ""
+msgstr "Немає"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:68
-#, fuzzy
 msgid "Staged Layered Packages (%1):"
-msgstr "Накладені пакунки (%1):"
+msgstr "Заплановані накладені пакунки (%1):"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:71
 msgid ""
@@ -702,26 +705,26 @@ msgstr "Чи повинна панель із консоллю бути види
 
 #: src/pages/settings/Settings.qml:73
 msgid "Navigation Drawer State"
-msgstr ""
+msgstr "Стан панелі навігації"
 
 #: src/pages/settings/Settings.qml:74
 msgid "Should the navigation panel remain open, or should it close?"
-msgstr ""
+msgstr "Чи повинна панель навігації залишатися відкритою, чи закриватися?"
 
 #: src/pages/settings/Settings.qml:82
 msgctxt "@option:radio"
 msgid "Automatic"
-msgstr ""
+msgstr "Автоматично"
 
 #: src/pages/settings/Settings.qml:86
 msgctxt "@option:radio"
 msgid "Always Open"
-msgstr ""
+msgstr "Завжди відкрита"
 
 #: src/pages/settings/Settings.qml:90
 msgctxt "@option:radio"
 msgid "Manually Opened"
-msgstr ""
+msgstr "Відкривається вручну"
 
 #: src/pages/settings/Settings.qml:181
 msgid "Restore Defaults"
