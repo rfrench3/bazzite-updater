@@ -138,7 +138,7 @@ StatefulApp.StatefulWindow {
         DimOverlay {
             id: drawerOverlay
             parent: drawer.contentItem
-            dimmed: root.pageStack.currentItem?.activeFocus
+            dimmed: root.pageStack.currentItem?.activeFocus ?? false
         }
 
         modal: {

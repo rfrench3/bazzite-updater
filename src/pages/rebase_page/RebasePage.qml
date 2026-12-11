@@ -48,129 +48,124 @@ AppPage {
         }
     }
 
-    Loader {
-        asynchronous: true
-        Layout.fillWidth: true
+    ColumnLayout {
+        id: content
+        spacing: 0
 
-        sourceComponent: ColumnLayout {
-            id: content
-            spacing: 0
+        Item {
+            visible: AppState.isGamescopeSession
+            implicitHeight: Kirigami.Units.largeSpacing * 4
+        }
 
-            Item {
+        Loader {
+            active: AppState.isGamescopeSession
+            visible: active
+            Layout.fillWidth: true
+            sourceComponent: FC.FormCard {
                 visible: AppState.isGamescopeSession
-                implicitHeight: Kirigami.Units.largeSpacing * 4
+                FC.FormTextDelegate {
+                    textItem.font.bold: true
+                    textItem.wrapMode: Text.WordWrap
+                    text: i18n("Certain features, such as managing layered packages and rebasing, require your password and are only available in desktop mode. Please open Bazzite Updater in desktop mode to access these features.")
+                }
             }
+        }
 
-            Loader {
-                active: AppState.isGamescopeSession
-                visible: active
+        FC.FormHeader {
+            title: i18n("Current System Image")
+        }
+
+        FCSystemImage {
+            id: currentImage
+
+            url: page.currentImage.url
+            name: page.currentImage.name
+            tags: page.currentImage.tags
+            features: page.currentImage.features
+
+            currentTag: page.currentImage.currentTag
+
+            onTagClicked: tag => {
+                if (tag === currentTag)
+                    return;
+                rebaseDialog.imageRef = page.currentImage.ref;
+                rebaseDialog.tag = tag;
+                AppDialogManager.show(rebaseDialog);
+            }
+        }
+
+        FC.FormHeader {
+            title: i18n("Available System Images")
+            Layout.topMargin: Kirigami.Units.gridUnit
+        }
+
+        property var allFeatures: {
+            let set = new Set();
+            let targets = AppConfig.rebaseTargets || [];
+            for (let t of targets) {
+                for (let img of (t.images || [])) {
+                    for (let f of (img.features || []))
+                        set.add(f);
+                }
+            }
+            return Array.from(set).sort();
+        }
+
+        FC.FormHeader {
+            title: i18n("Filter by Features")
+            visible: content.allFeatures.length > 0
+        }
+        FC.FormCard {
+            visible: content.allFeatures.length > 0
+
+            GridLayout {
                 Layout.fillWidth: true
-                sourceComponent: FC.FormCard {
-                    visible: AppState.isGamescopeSession
-                    FC.FormTextDelegate {
-                        textItem.font.bold: true
-                        textItem.wrapMode: Text.WordWrap
-                        text: i18n("Certain features, such as managing layered packages and rebasing, require your password and are only available in desktop mode. Please open Bazzite Updater in desktop mode to access these features.")
+                columns: 4
+
+                Repeater {
+                    readonly property var filteredModel: {
+                        if (currentImage.features.includes("kde") || currentImage.features.includes("gnome"))
+                            return content.allFeatures.filter(f => (f !== "kde" && f !== "gnome"));
+                        else
+                            return content.allFeatures;
                     }
-                }
-            }
 
-            FC.FormHeader {
-                title: i18n("Current System Image")
-            }
+                    model: filteredModel
+                    delegate: Button {
+                        required property string modelData
+                        text: modelData
+                        Layout.fillWidth: true
+                        checkable: true
+                        flat: true
+                        visible: enabled
 
-            FCSystemImage {
-                id: currentImage
-
-                url: page.currentImage.url
-                name: page.currentImage.name
-                tags: page.currentImage.tags
-                features: page.currentImage.features
-
-                currentTag: page.currentImage.currentTag
-
-                onTagClicked: tag => {
-                    if (tag === currentTag)
-                        return;
-                    rebaseDialog.imageRef = page.currentImage.ref;
-                    rebaseDialog.tag = tag;
-                    AppDialogManager.show(rebaseDialog);
-                }
-            }
-
-            FC.FormHeader {
-                title: i18n("Available System Images")
-                Layout.topMargin: Kirigami.Units.gridUnit
-            }
-
-            property var allFeatures: {
-                let set = new Set();
-                let targets = AppConfig.rebaseTargets || [];
-                for (let t of targets) {
-                    for (let img of (t.images || [])) {
-                        for (let f of (img.features || []))
-                            set.add(f);
-                    }
-                }
-                return Array.from(set).sort();
-            }
-
-            FC.FormHeader {
-                title: i18n("Filter by Features")
-                visible: content.allFeatures.length > 0
-            }
-            FC.FormCard {
-                visible: content.allFeatures.length > 0
-
-                GridLayout {
-                    Layout.fillWidth: true
-                    columns: 4
-
-                    Repeater {
-                        readonly property var filteredModel: {
-                            if (currentImage.features.includes("kde") || currentImage.features.includes("gnome"))
-                                return content.allFeatures.filter(f => (f !== "kde" && f !== "gnome"));
-                            else
-                                return content.allFeatures;
-                        }
-
-                        model: filteredModel
-                        delegate: Button {
-                            required property string modelData
-                            text: modelData
-                            Layout.fillWidth: true
-                            checkable: true
-                            flat: true
-                            visible: enabled
-
-                            onCheckedChanged: {
-                                if (checked) {
-                                    RebaseModel.features = RebaseModel.features.concat([modelData]);
-                                } else {
-                                    RebaseModel.features = RebaseModel.features.filter(f => f !== modelData);
-                                }
+                        onCheckedChanged: {
+                            if (checked) {
+                                RebaseModel.features = RebaseModel.features.concat([modelData]);
+                            } else {
+                                RebaseModel.features = RebaseModel.features.filter(f => f !== modelData);
                             }
                         }
                     }
                 }
             }
+        }
 
-            FC.FormHeader {
-                title: i18n("Results (%1)", RebaseModel.filtered.length)
-            }
+        FC.FormHeader {
+            title: i18n("Results (%1)", RebaseModel.filtered.length)
+        }
 
-            Repeater {
-                model: RebaseModel.filtered
+        Repeater {
+            model: RebaseModel.filtered
 
-                delegate: FCSystemImage {
-                    id: imageCard
-                    Layout.topMargin: Kirigami.Units.mediumSpacing
+            delegate: FCSystemImage {
+                id: imageCard
+                Layout.topMargin: Kirigami.Units.mediumSpacing
 
-                    onTagClicked: tag => {
-                        rebaseDialog.imageRef = `${imageCard.url}/${imageCard.name}`;
-                        rebaseDialog.tag = tag;
-                        AppDialogManager.show(rebaseDialog);
-                    }
+                onTagClicked: tag => {
+                    rebaseDialog.imageRef = `${imageCard.url}/${imageCard.name}`;
+                    rebaseDialog.tag = tag;
+                    AppDialogManager.show(rebaseDialog);
                 }
             }
         }

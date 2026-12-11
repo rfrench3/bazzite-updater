@@ -289,7 +289,7 @@ msgid "Reboot"
 msgstr "Restartovat"
 
 #: src/pages/Main.qml:417 src/pages/Main.qml:494
-#: src/pages/rebase_page/RebasePage.qml:211
+#: src/pages/rebase_page/RebasePage.qml:206
 msgid "Cancel"
 msgstr "Zrušit"
 
@@ -381,7 +381,7 @@ msgstr ""
 "vyhněte, protože může způsobit selhání aktualizací systému."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:88
-#: src/pages/rebase_page/RebasePage.qml:73
+#: src/pages/rebase_page/RebasePage.qml:69
 msgid ""
 "Certain features, such as managing layered packages and rebasing, require "
 "your password and are only available in desktop mode. Please open Bazzite "
@@ -541,27 +541,27 @@ msgctxt "List of tags classified as stable, testing, etc"
 msgid "List of %1 tags"
 msgstr "Seznam štítků %1"
 
-#: src/pages/rebase_page/RebasePage.qml:79
+#: src/pages/rebase_page/RebasePage.qml:75
 msgid "Current System Image"
 msgstr "Aktuální obraz systému"
 
-#: src/pages/rebase_page/RebasePage.qml:102
+#: src/pages/rebase_page/RebasePage.qml:98
 msgid "Available System Images"
 msgstr "Dostupné obrazy systému"
 
-#: src/pages/rebase_page/RebasePage.qml:119
+#: src/pages/rebase_page/RebasePage.qml:115
 msgid "Filter by Features"
 msgstr "Filtrovat podle funkcí"
 
-#: src/pages/rebase_page/RebasePage.qml:159
+#: src/pages/rebase_page/RebasePage.qml:155
 msgid "Results (%1)"
 msgstr "Výsledky (%1)"
 
-#: src/pages/rebase_page/RebasePage.qml:192
+#: src/pages/rebase_page/RebasePage.qml:187
 msgid "Confirm rebase"
 msgstr "Potvrdit rebase"
 
-#: src/pages/rebase_page/RebasePage.qml:193
+#: src/pages/rebase_page/RebasePage.qml:188
 msgid ""
 "This will take a long time, and you will need to restart afterwards to apply "
 "the changes.\n"
@@ -580,15 +580,15 @@ msgstr ""
 "aktualizace ani aktualizace funkcí systému, dokud se nevrátíte na základní "
 "štítek."
 
-#: src/pages/rebase_page/RebasePage.qml:199
+#: src/pages/rebase_page/RebasePage.qml:194
 msgid "The rebase succeeded! Restart to apply changes."
 msgstr "Rebase proběhl úspěšně! Pro uplatnění změn proveďte restart."
 
-#: src/pages/rebase_page/RebasePage.qml:201
+#: src/pages/rebase_page/RebasePage.qml:196
 msgid "The rebase failed. Check the console for more information."
 msgstr "Rebase selhal. Další informace naleznete v konzoli."
 
-#: src/pages/rebase_page/RebasePage.qml:207
+#: src/pages/rebase_page/RebasePage.qml:202
 msgctxt "Dialog confirmation"
 msgid "Ok"
 msgstr "OK"

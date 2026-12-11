@@ -1,6 +1,7 @@
 {
     "name": "Qt/KDE devcontainer",
     "image": "ghcr.io/rfrench3/qt6-kirigami-container:main",
+  "runArgs": ["--name", "bazzite-updater-devcontainer"],
     "remoteUser": "user",
 
     "containerEnv": {

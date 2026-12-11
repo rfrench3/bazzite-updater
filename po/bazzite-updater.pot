@@ -279,7 +279,7 @@ msgid "Reboot"
 msgstr ""
 
 #: src/pages/Main.qml:417 src/pages/Main.qml:494
-#: src/pages/rebase_page/RebasePage.qml:211
+#: src/pages/rebase_page/RebasePage.qml:206
 msgid "Cancel"
 msgstr ""
 
@@ -359,7 +359,7 @@ msgid ""
 msgstr ""
 
 #: src/pages/other_utils/FCLayeredPackages.qml:88
-#: src/pages/rebase_page/RebasePage.qml:73
+#: src/pages/rebase_page/RebasePage.qml:69
 msgid ""
 "Certain features, such as managing layered packages and rebasing, require "
 "your password and are only available in desktop mode. Please open Bazzite "
@@ -504,27 +504,27 @@ msgctxt "List of tags classified as stable, testing, etc"
 msgid "List of %1 tags"
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:79
+#: src/pages/rebase_page/RebasePage.qml:75
 msgid "Current System Image"
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:102
+#: src/pages/rebase_page/RebasePage.qml:98
 msgid "Available System Images"
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:119
+#: src/pages/rebase_page/RebasePage.qml:115
 msgid "Filter by Features"
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:159
+#: src/pages/rebase_page/RebasePage.qml:155
 msgid "Results (%1)"
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:192
+#: src/pages/rebase_page/RebasePage.qml:187
 msgid "Confirm rebase"
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:193
+#: src/pages/rebase_page/RebasePage.qml:188
 msgid ""
 "This will take a long time, and you will need to restart afterwards to apply "
 "the changes.\n"
@@ -535,15 +535,15 @@ msgid ""
 "feature updates until you return to a base tag."
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:199
+#: src/pages/rebase_page/RebasePage.qml:194
 msgid "The rebase succeeded! Restart to apply changes."
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:201
+#: src/pages/rebase_page/RebasePage.qml:196
 msgid "The rebase failed. Check the console for more information."
 msgstr ""
 
-#: src/pages/rebase_page/RebasePage.qml:207
+#: src/pages/rebase_page/RebasePage.qml:202
 msgctxt "Dialog confirmation"
 msgid "Ok"
 msgstr ""
