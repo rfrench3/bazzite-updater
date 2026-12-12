@@ -227,68 +227,68 @@ msgctxt "@title"
 msgid "About Application"
 msgstr "Sobre o aplicativo"
 
-#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:352
+#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:307
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "Sobre %1"
 
-#: src/pages/Main.qml:29
+#: src/pages/Main.qml:32
 msgctxt "@title:window"
 msgid "Bazzite Updater"
 msgstr "Atualizador do Bazzite"
 
-#: src/pages/Main.qml:295 src/pages/system_update/SystemUpdate.qml:20
+#: src/pages/Main.qml:250 src/pages/system_update/SystemUpdate.qml:20
 #: src/pages/system_update/SystemUpdate.qml:145
 msgid "System Update"
 msgstr "Atualização do sistema"
 
-#: src/pages/Main.qml:307 src/pages/other_utils/OtherUtils.qml:18
+#: src/pages/Main.qml:262 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
 msgstr "Outros utilitários"
 
-#: src/pages/Main.qml:319 src/pages/rebase_page/RebasePage.qml:31
+#: src/pages/Main.qml:274 src/pages/rebase_page/RebasePage.qml:31
 msgid "Rebase Helper"
 msgstr "Assistente de rebase"
 
-#: src/pages/Main.qml:331 src/pages/rss_feed/RssPage.qml:22
+#: src/pages/Main.qml:286 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
 msgstr "Avisos"
 
-#: src/pages/Main.qml:343 src/pages/settings/Settings.qml:17
+#: src/pages/Main.qml:298 src/pages/settings/Settings.qml:17
 msgid "Settings"
 msgstr "Configurações"
 
-#: src/pages/Main.qml:361
+#: src/pages/Main.qml:316
 msgid "About Bazzite Updater"
 msgstr "Sobre o Atualizador do Bazzite"
 
-#: src/pages/Main.qml:374
+#: src/pages/Main.qml:329
 msgid "Reboot System"
 msgstr "Reiniciar o sistema"
 
-#: src/pages/Main.qml:385
+#: src/pages/Main.qml:340
 msgid "Quit"
 msgstr "Sair"
 
-#: src/pages/Main.qml:401
+#: src/pages/Main.qml:356
 msgctxt "@title:window"
 msgid "Reboot System"
 msgstr "Reiniciar o sistema"
 
-#: src/pages/Main.qml:406
+#: src/pages/Main.qml:361
 msgid "This will reboot the system."
 msgstr "O sistema será reiniciado."
 
-#: src/pages/Main.qml:411
+#: src/pages/Main.qml:366
 msgid "Reboot"
 msgstr "Reiniciar"
 
-#: src/pages/Main.qml:417 src/pages/Main.qml:494
+#: src/pages/Main.qml:372 src/pages/Main.qml:449
 #: src/pages/rebase_page/RebasePage.qml:206
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: src/pages/Main.qml:434
+#: src/pages/Main.qml:389
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
@@ -296,20 +296,20 @@ msgstr ""
 "Não foi possível reiniciar o computador pelo aplicativo. Reinicie-o pelo "
 "menu do sistema para aplicar as alterações."
 
-#: src/pages/Main.qml:440
+#: src/pages/Main.qml:395
 msgid "Exit Application"
 msgstr "Sair do aplicativo"
 
-#: src/pages/Main.qml:447
+#: src/pages/Main.qml:402
 msgid "You must reboot to apply system updates."
 msgstr ""
 "Você precisa reiniciar o computador para aplicar as atualizações do sistema."
 
-#: src/pages/Main.qml:447
+#: src/pages/Main.qml:402
 msgid "No command is running, you may exit safely."
 msgstr "Nenhum comando está em execução; você pode sair com segurança."
 
-#: src/pages/Main.qml:450
+#: src/pages/Main.qml:405
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
@@ -317,7 +317,7 @@ msgstr ""
 "Não saia do aplicativo antes que o comando em execução termine. Sair antes "
 "pode danificar o sistema."
 
-#: src/pages/Main.qml:452
+#: src/pages/Main.qml:407
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
@@ -325,11 +325,11 @@ msgstr ""
 "Se você sair do aplicativo antes que o comando em execução termine, as "
 "alterações talvez não sejam aplicadas."
 
-#: src/pages/Main.qml:462
+#: src/pages/Main.qml:417
 msgid "Do not show this again"
 msgstr "Não mostrar novamente"
 
-#: src/pages/Main.qml:487
+#: src/pages/Main.qml:442
 msgctxt "dialog to exit the application"
 msgid "Exit"
 msgstr "Sair"

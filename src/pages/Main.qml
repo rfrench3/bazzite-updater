@@ -11,7 +11,7 @@ import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.statefulapp as StatefulApp
 
 import io.github.rfrench3.bazzite_updater
-import io.github.rfrench3.controllable as GP
+import io.github.rfrench3.controllable
 
 // NOTE: Gamepad.labels.* automatically show/hide themselves depending on the presence of a controller
 
@@ -25,6 +25,9 @@ StatefulApp.StatefulWindow {
 
         return AppState.commandSucceeded;
     }
+
+    readonly property bool controllableNav: Gamepad.state !== Gamepad.Inactive
+    readonly property var focusReason: root.controllableNav ? Qt.TabFocusReason : Qt.OtherFocusReason
 
     title: i18nc("@title:window", "Bazzite Updater")
 
@@ -40,18 +43,16 @@ StatefulApp.StatefulWindow {
         actionQuit.triggered();
     }
 
-    // If the focus item is ever the root window, make sure it returns to a place the root Keys.onPressed can see it
+    // If the focus item is ever the root window, make sure it returns to a place the root KeyNav can see it
     onActiveFocusItemChanged: {
         if (!activeFocusItem || activeFocusItem.parent === null) {
             Qt.callLater(focusCurrentPage);
         }
     }
 
-    GP.GamepadSupport {
+    GamepadSupport {
         fallbackTarget: root.pageStack
     }
-
-    readonly property var focusReason: GP.Gamepad.gamepadActive ? Qt.TabFocusReason : Qt.OtherFocusReason
 
     function focusCurrentPage(): void {
         if (drawer.modal)
@@ -67,13 +68,7 @@ StatefulApp.StatefulWindow {
         }
     }
 
-    contentItem.Keys.onPressed: event => {
-        if (event.key === GP.GamepadKeys.BACK) {
-            drawer.focusCheckedAction();
-            event.accepted = true;
-            return;
-        }
-    }
+    contentItem.KeyNav.onBack: drawer.focusCheckedAction()
 
     Shortcut {
         sequences: ["F11"]
@@ -103,20 +98,18 @@ StatefulApp.StatefulWindow {
         return null;
     }
 
-    GP.ScrollHandler {
+    ScrollHandler {
         target: root.findClosestScrollBar(root.activeFocusItem) ?? (!drawer.activeFocus ? root.pageStack.currentItem?.flickable?.QQC2.ScrollBar.vertical : null) ?? null
         active: target !== null
     }
 
-    // TODO: These need to display for keyboard-only navigation,
-    // right now they're just active for controllers
     component DimOverlay: Rectangle {
         required property bool dimmed
         anchors.fill: parent
         z: 999
         color: "black"
         opacity: dimmed ? 0.35 : 0.0
-        visible: opacity > 0 && GP.Gamepad.gamepadActive && !drawer.modal
+        visible: opacity > 0 && root.controllableNav && !drawer.modal
 
         Behavior on opacity {
             NumberAnimation {
@@ -208,22 +201,6 @@ StatefulApp.StatefulWindow {
                 leftPadding: Kirigami.Units.smallSpacing
             }
         }
-        
-        function moveFocus(forward: bool): void {
-            drawer.drawerOpen = true;
-
-            const drawerRoot = drawer.contentItem.parent; // QQuickPopupItem ("GlobalDrawer")
-            let current = root.activeFocusItem;
-            if (current !== drawerRoot && !QmlUtils.isDescendentOf(current, drawerRoot))
-                current = drawer.contentItem;
-
-            const next = current.nextItemInFocusChain(forward);
-            if (next && QmlUtils.isDescendentOf(next, drawerRoot)) {
-                next.forceActiveFocus(root.focusReason);
-            } else {
-                drawer.contentItem.forceActiveFocus(root.focusReason);
-            }
-        }
 
         function focusCheckedAction(): void {
             drawer.drawerOpen = true;
@@ -244,38 +221,16 @@ StatefulApp.StatefulWindow {
             }
 
             // Fallback to the first focusable item if no checked action is visible
-            moveFocus(true);
+            drawer.contentItem.nextItemInFocusChain(true).forceActiveFocus(root.focusReason);
         }
 
         onAboutToShow: focusCheckedAction()
 
         onClosed: root.focusCurrentPage()
 
-        contentItem.Keys.onPressed: event => {
-            switch (event.key) {
-            case GP.GamepadKeys.UP:
-                moveFocus(false);
-                event.accepted = true;
-                break;
-            case GP.GamepadKeys.DOWN:
-                moveFocus(true);
-                event.accepted = true;
-                break;
-            case GP.GamepadKeys.BACK:
-            case GP.GamepadKeys.PRIMARY:
-                root.focusCurrentPage();
-                event.accepted = true;
-                break;
-            case GP.GamepadKeys.SECONDARY:
-                actionQuit.trigger();
-                event.accepted = true;
-                break;
-            case GP.GamepadKeys.TERTIARY:
-                actionReboot.trigger();
-                event.accepted = true;
-                break;
-            }
-        }
+        contentItem.KeyNav.onBack: root.focusCurrentPage()
+        contentItem.KeyNav.onSecondary: actionQuit.trigger()
+        contentItem.KeyNav.onTertiary: actionReboot.trigger()
 
         Behavior on width {
             NumberAnimation {
@@ -371,7 +326,7 @@ StatefulApp.StatefulWindow {
             },
             Kirigami.Action {
                 id: actionReboot
-                text: i18n("Reboot System") + GP.Labels.spacer + GP.Labels.north
+                text: i18n("Reboot System") + Labels.spacer + Labels.north
                 icon.name: root.rebootNeeded ? "system-shutdown-update-symbolic" : "system-shutdown-symbolic"
 
                 enabled: !AppState.commandRunning
@@ -382,7 +337,7 @@ StatefulApp.StatefulWindow {
             },
             Kirigami.Action {
                 id: actionQuit
-                text: i18n("Quit") + GP.Labels.spacer + GP.Labels.west
+                text: i18n("Quit") + Labels.spacer + Labels.west
                 icon.name: "application-exit-symbolic"
                 shortcut: StandardKey.Quit
                 onTriggered: {
@@ -408,13 +363,13 @@ StatefulApp.StatefulWindow {
         customFooterActions: [
             Kirigami.Action {
                 id: confirmReboot
-                text: i18n("Reboot") + GP.Labels.spacer + GP.Labels.south
+                text: i18n("Reboot") + Labels.spacer + Labels.south
 
                 onTriggered: rebootDialog.accept()
             },
             Kirigami.Action {
                 id: cancelReboot
-                text: i18n("Cancel") + GP.Labels.spacer + GP.Labels.east
+                text: i18n("Cancel") + Labels.spacer + Labels.east
                 onTriggered: rebootDialog.reject()
             }
         ]
@@ -459,7 +414,7 @@ StatefulApp.StatefulWindow {
             visible: !AppState.commandRunning
             enabled: visible
 
-            text: i18n("Do not show this again") + GP.Labels.spacer + GP.Labels.north
+            text: i18n("Do not show this again") + Labels.spacer + Labels.north
 
             checked: !UserSettings.showRebootReminder
 
@@ -484,14 +439,14 @@ StatefulApp.StatefulWindow {
         customFooterActions: [
             Kirigami.Action {
                 id: confirmExit
-                text: i18nc("dialog to exit the application", "Exit") + GP.Labels.spacer + GP.Labels.south
+                text: i18nc("dialog to exit the application", "Exit") + Labels.spacer + Labels.south
                 enabled: exitDialog.acceptEnabled
 
                 onTriggered: exitDialog.accept()
             },
             Kirigami.Action {
                 id: cancelExit
-                text: i18n("Cancel") + GP.Labels.spacer + GP.Labels.east
+                text: i18n("Cancel") + Labels.spacer + Labels.east
                 onTriggered: exitDialog.reject()
             }
         ]
