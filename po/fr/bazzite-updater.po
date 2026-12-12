@@ -15,6 +15,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Gtranslator 51.0\n"
+"PO-Revision-Date: 2026-12-12 17:17+0100\n"
 
 #: src/main.cpp:99
 msgid "Bazzite Updater"
@@ -73,6 +74,9 @@ msgid ""
 "\n"
 "They can be removed on the Other Utilities page."
 msgstr ""
+"Les paquets superposés suivants empêchent la mise à jour du système : %1\n"
+"\n"
+"Ils peuvent être supprimés depuis la page « Autres outils »."
 
 #: src/components/console/ConsoleDrawer.qml:57
 msgid "Copy to Clipboard"
@@ -343,14 +347,12 @@ msgid "Close layered packages view"
 msgstr "Fermer la vue des paquets superposés"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:49
-#, fuzzy
 msgid "View layered packages"
-msgstr "Voir les paquets superposés (%1)"
+msgstr "Afficher les paquets superposés"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:53
-#, fuzzy
 msgid "Active Layered Packages (%1):"
-msgstr "Paquets superposés"
+msgstr "Paquets superposés actifs (%1) :"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:56
 msgid ""
@@ -358,17 +360,20 @@ msgid ""
 "layered packages will become active only after you reboot. The controls "
 "apply to Staged layered packages."
 msgstr ""
+"Les paquets superposés actifs sont présents sur le système en cours "
+"d'exécution, alors que les paquets superposés en attente vont devenir actif "
+"seulement après le redémarrage. Les contrôles appliquent aux paquets "
+"superposés en attente."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:61
 #: src/pages/other_utils/FCLayeredPackages.qml:77
 msgctxt "Displayed when a list of layered packages is empty"
 msgid "None"
-msgstr ""
+msgstr "Aucun"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:68
-#, fuzzy
 msgid "Staged Layered Packages (%1):"
-msgstr "Paquets superposés (%1):"
+msgstr "Paquets superposés en attente (%1) :"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:71
 msgid ""
@@ -456,7 +461,7 @@ msgid ""
 "update successfully."
 msgstr ""
 "Si ces paquets superposés ont causé l'échec de mises à jour, vous pourrez "
-"dorénavant mettre à jour votre système en toute tranquillité. "
+"dorénavant mettre à jour votre système en toute tranquillité."
 
 #: src/pages/other_utils/OtherUtils.qml:102
 #: src/pages/other_utils/OtherUtils.qml:121
@@ -669,7 +674,7 @@ msgstr "Erreur lors du chargement de la liste :"
 msgctxt "@info:placeholder"
 msgid "An error has occurred loading changelogs."
 msgstr ""
-"Une erreur s'est produite lors du chargement de la liste des changements :"
+"Une erreur s'est produite lors du chargement de la liste des changements."
 
 #: src/pages/settings/Settings.qml:20
 msgid "Interface Settings"
@@ -706,26 +711,28 @@ msgstr "Est-ce que la console devrait démarré ouverte ? "
 
 #: src/pages/settings/Settings.qml:73
 msgid "Navigation Drawer State"
-msgstr ""
+msgstr "État du panneau de navigation"
 
 #: src/pages/settings/Settings.qml:74
 msgid "Should the navigation panel remain open, or should it close?"
 msgstr ""
+"Est-ce que le panneau de navigation devrait rester ouvert, ou devrait-il se "
+"fermer ?"
 
 #: src/pages/settings/Settings.qml:82
 msgctxt "@option:radio"
 msgid "Automatic"
-msgstr ""
+msgstr "Automatique"
 
 #: src/pages/settings/Settings.qml:86
 msgctxt "@option:radio"
 msgid "Always Open"
-msgstr ""
+msgstr "Toujours ouvert"
 
 #: src/pages/settings/Settings.qml:90
 msgctxt "@option:radio"
 msgid "Manually Opened"
-msgstr ""
+msgstr "Ouvert manuellement"
 
 #: src/pages/settings/Settings.qml:181
 msgid "Restore Defaults"
