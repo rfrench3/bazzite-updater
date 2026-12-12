@@ -15,7 +15,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Gtranslator 51.0\n"
-"PO-Revision-Date: 2026-12-12 17:17+0100\n"
 
 #: src/main.cpp:99
 msgid "Bazzite Updater"
