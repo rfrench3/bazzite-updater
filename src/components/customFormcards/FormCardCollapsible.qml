@@ -12,7 +12,7 @@ import io.github.rfrench3.controllable as GP
 FC.FormCard {
     id: root
 
-    readonly property var focusReason: GP.Gamepad.gamepadActive ? Qt.TabFocusReason : Qt.OtherFocusReason
+    readonly property var focusReason: GP.Gamepad.state !== GP.Gamepad.Inactive ? Qt.TabFocusReason : Qt.OtherFocusReason
 
     property Component topComponent: null
     property bool expanded: false
