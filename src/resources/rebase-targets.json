@@ -55,22 +55,22 @@
             {
                 "name": "bazzite-dx",
                 "features": ["kde", "gamemode", "devtools"],
-                "tags": ["stable"]
+                "tags": ["stable", "testing"]
             },
             {
                 "name": "bazzite-dx-gnome",
                 "features": ["gnome", "gamemode", "devtools"],
-                "tags": ["stable"]
+                "tags": ["stable", "testing"]
             },
             {
                 "name": "bazzite-dx-nvidia",
                 "features": ["kde", "gamemode", "nvidia", "devtools"],
-                "tags": ["stable"]
+                "tags": ["stable", "testing"]
             },
             {
                 "name": "bazzite-dx-nvidia-gnome",
                 "features": ["gnome", "gamemode", "nvidia", "devtools"],
-                "tags": ["stable"]
+                "tags": ["stable", "testing"]
             }
         ]
     }
