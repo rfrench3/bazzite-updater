@@ -2,28 +2,10 @@ import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
 import org.kde.kirigamiaddons.formcard as FC
-import io.github.rfrench3.controllable as GP
+import io.github.rfrench3.controllable
 
 FC.FormCardPage {
     id: root
-    function grabScrollbar(item: Item): ScrollBar {
-        if (item.contentItem?.ScrollBar?.vertical)
-            return item.contentItem.ScrollBar.vertical;
 
-        if (item.parent)
-            return grabScrollbar(item.parent);
-
-        console.warn("Parent scrollbar not found, controller scrolling will not function!");
-    }
-    readonly property ScrollBar scrollBar: grabScrollbar(root)
-
-    // Allow pages to override default behavior
-    signal keyPressed(KeyEvent key)
-
-    contentItem.Keys.onPressed: event => {
-        root.keyPressed(event);
-        if (event.accepted)
-            return;
-        GP.KeyNavigator.navigateEvent(event, Window.activeFocusItem, root);
-    }
+    contentItem.KeyNav.navigator: true
 }

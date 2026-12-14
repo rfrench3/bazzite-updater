@@ -28,25 +28,19 @@ AppPage {
             ref: `${RebaseModel.currentImage.url}/${RebaseModel.currentImage.name}`
         })
 
-    title: GP.Labels.east + GP.Labels.spacer_large + i18n("Rebase Helper")
+    title: GP.Labels.back + GP.Labels.spacer_large + i18n("Rebase Helper")
 
     actions: [
         Kirigami.Action {
             id: toggleConsole
-            text: i18n("Toggle Console") + GP.Labels.spacer + GP.Labels.north
+            text: i18n("Toggle Console") + GP.Labels.spacer + GP.Labels.tertiary
             shortcut: "F12"
             onTriggered: consoleDrawer.drawerOpen = !consoleDrawer.drawerOpen
             checked: consoleDrawer.drawerOpen
         }
     ]
 
-    onKeyPressed: event => {
-        if (event.key === GP.GamepadKeys.TERTIARY) {
-            toggleConsole.trigger();
-            event.accepted = true;
-            return;
-        }
-    }
+    GP.KeyNav.onTertiary: toggleConsole.trigger()
 
     ColumnLayout {
         id: content
@@ -199,11 +193,11 @@ AppPage {
 
         customFooterActions: [
             Kirigami.Action {
-                text: i18nc("Dialog confirmation", "Ok") + GP.Labels.spacer + GP.Labels.south
+                text: i18nc("Dialog confirmation", "Ok") + GP.Labels.spacer + GP.Labels.primary
                 onTriggered: rebaseDialog.accept()
             },
             Kirigami.Action {
-                text: i18n("Cancel") + GP.Labels.spacer + GP.Labels.east
+                text: i18n("Cancel") + GP.Labels.spacer + GP.Labels.back
                 onTriggered: rebaseDialog.reject()
             }
         ]

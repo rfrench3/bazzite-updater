@@ -14,7 +14,7 @@ import io.github.rfrench3.controllable as GP
 AppPage {
     id: page
 
-    title: GP.Labels.east + GP.Labels.spacer_large + i18n("Settings")
+    title: GP.Labels.back + GP.Labels.spacer_large + i18n("Settings")
 
     FC.FormHeader {
         title: i18n("Interface Settings")

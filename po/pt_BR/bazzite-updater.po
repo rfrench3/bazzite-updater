@@ -222,12 +222,12 @@ msgstr "Ler mais"
 msgid "Read less"
 msgstr "Ler menos"
 
-#: src/pages/AboutDataApp.qml:8
+#: src/pages/AboutDataApp.qml:7
 msgctxt "@title"
 msgid "About Application"
 msgstr "Sobre o aplicativo"
 
-#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:307
+#: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:307
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "Sobre %1"
@@ -238,7 +238,7 @@ msgid "Bazzite Updater"
 msgstr "Atualizador do Bazzite"
 
 #: src/pages/Main.qml:250 src/pages/system_update/SystemUpdate.qml:20
-#: src/pages/system_update/SystemUpdate.qml:145
+#: src/pages/system_update/SystemUpdate.qml:134
 msgid "System Update"
 msgstr "Atualização do sistema"
 
@@ -284,7 +284,7 @@ msgid "Reboot"
 msgstr "Reiniciar"
 
 #: src/pages/Main.qml:372 src/pages/Main.qml:449
-#: src/pages/rebase_page/RebasePage.qml:206
+#: src/pages/rebase_page/RebasePage.qml:200
 msgid "Cancel"
 msgstr "Cancelar"
 
@@ -377,7 +377,7 @@ msgstr ""
 "fazer com que as atualizações do sistema falhem."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:88
-#: src/pages/rebase_page/RebasePage.qml:69
+#: src/pages/rebase_page/RebasePage.qml:63
 msgid ""
 "Certain features, such as managing layered packages and rebasing, require "
 "your password and are only available in desktop mode. Please open Bazzite "
@@ -400,11 +400,11 @@ msgstr "Fechar a visualização dos pacotes em camadas"
 msgid "Toggle Console"
 msgstr "Mostrar/ocultar o console"
 
-#: src/pages/other_utils/OtherUtils.qml:38
+#: src/pages/other_utils/OtherUtils.qml:32
 msgid "Rollback Last Update"
 msgstr "Reverter a última atualização"
 
-#: src/pages/other_utils/OtherUtils.qml:48
+#: src/pages/other_utils/OtherUtils.qml:42
 msgid ""
 "This will revert the last update to your system. Your user-level files such "
 "as documents and games will not be affected."
@@ -412,70 +412,70 @@ msgstr ""
 "Isso reverterá a última atualização do sistema. Seus arquivos pessoais, como "
 "documentos e jogos, não serão afetados."
 
-#: src/pages/other_utils/OtherUtils.qml:56
+#: src/pages/other_utils/OtherUtils.qml:50
 msgid "Confirm"
 msgstr "Confirmar"
 
-#: src/pages/other_utils/OtherUtils.qml:64
+#: src/pages/other_utils/OtherUtils.qml:58
 msgid "Initiate Rollback"
 msgstr "Iniciar reversão"
 
-#: src/pages/other_utils/OtherUtils.qml:68
+#: src/pages/other_utils/OtherUtils.qml:62
 msgid "Rollback Started"
 msgstr "Reversão iniciada"
 
-#: src/pages/other_utils/OtherUtils.qml:71
+#: src/pages/other_utils/OtherUtils.qml:65
 msgid "Rollback Failed."
 msgstr "Falha na reversão."
 
-#: src/pages/other_utils/OtherUtils.qml:71
-#: src/pages/other_utils/OtherUtils.qml:102
-#: src/pages/other_utils/OtherUtils.qml:121
-#: src/pages/other_utils/OtherUtils.qml:157
+#: src/pages/other_utils/OtherUtils.qml:65
+#: src/pages/other_utils/OtherUtils.qml:96
+#: src/pages/other_utils/OtherUtils.qml:115
+#: src/pages/other_utils/OtherUtils.qml:151
 #: src/pages/system_update/SystemUpdate.qml:38
 msgid "Open console"
 msgstr "Abrir console"
 
-#: src/pages/other_utils/OtherUtils.qml:73
+#: src/pages/other_utils/OtherUtils.qml:67
 msgid "Rollback Succeeded!"
 msgstr "Reversão concluída!"
 
-#: src/pages/other_utils/OtherUtils.qml:87
+#: src/pages/other_utils/OtherUtils.qml:81
 #, fuzzy
 msgid "Layered Packages"
 msgstr "Pacotes em camadas (%1):"
 
-#: src/pages/other_utils/OtherUtils.qml:100
+#: src/pages/other_utils/OtherUtils.qml:94
 msgid ""
 "If those layered packages caused updates to fail, you should now be able to "
 "update successfully."
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:102
-#: src/pages/other_utils/OtherUtils.qml:121
+#: src/pages/other_utils/OtherUtils.qml:96
+#: src/pages/other_utils/OtherUtils.qml:115
 #, fuzzy
 msgid "Removing layered packages failed. Check console for more details."
 msgstr "Falha na atualização. Consulte o console para mais detalhes."
 
-#: src/pages/other_utils/OtherUtils.qml:119
+#: src/pages/other_utils/OtherUtils.qml:113
 msgid ""
 "If layered packages caused updates to fail, you should now be able to update "
 "successfully."
 msgstr ""
 
-#: src/pages/other_utils/OtherUtils.qml:130
+#: src/pages/other_utils/OtherUtils.qml:124
 msgid "System Image Information"
 msgstr "Informações da imagem do sistema"
 
-#: src/pages/other_utils/OtherUtils.qml:138
+#: src/pages/other_utils/OtherUtils.qml:132
 msgid "General Utilities"
 msgstr "Utilitários gerais"
 
-#: src/pages/other_utils/OtherUtils.qml:148
+#: src/pages/other_utils/OtherUtils.qml:142
 msgid "Add Bazzite Updater to your Steam library"
 msgstr "Adicionar o Atualizador do Bazzite à sua biblioteca Steam"
 
-#: src/pages/other_utils/OtherUtils.qml:149
+#: src/pages/other_utils/OtherUtils.qml:143
 msgid ""
 "You will need to restart Steam if it is running for Bazzite Updater to "
 "appear in your library."
@@ -483,15 +483,15 @@ msgstr ""
 "Se o Steam estiver em execução, será necessário reiniciá-lo para que o "
 "Atualizador do Bazzite apareça na sua biblioteca."
 
-#: src/pages/other_utils/OtherUtils.qml:157
+#: src/pages/other_utils/OtherUtils.qml:151
 msgid "Adding Bazzite Updater to Steam Failed."
 msgstr "Falha ao adicionar o Atualizador do Bazzite ao Steam."
 
-#: src/pages/other_utils/OtherUtils.qml:159
+#: src/pages/other_utils/OtherUtils.qml:153
 msgid "Adding Bazzite Updater to Steam Succeeded!"
 msgstr "Atualizador do Bazzite adicionado ao Steam!"
 
-#: src/pages/other_utils/OtherUtils.qml:173
+#: src/pages/other_utils/OtherUtils.qml:167
 msgctxt "card to display info from os-release"
 msgid "Additional Information"
 msgstr "Informações adicionais"
@@ -533,27 +533,27 @@ msgctxt "List of tags classified as stable, testing, etc"
 msgid "List of %1 tags"
 msgstr "Lista de tags %1"
 
-#: src/pages/rebase_page/RebasePage.qml:75
+#: src/pages/rebase_page/RebasePage.qml:69
 msgid "Current System Image"
 msgstr "Imagem atual do sistema"
 
-#: src/pages/rebase_page/RebasePage.qml:98
+#: src/pages/rebase_page/RebasePage.qml:92
 msgid "Available System Images"
 msgstr "Imagens de sistema disponíveis"
 
-#: src/pages/rebase_page/RebasePage.qml:115
+#: src/pages/rebase_page/RebasePage.qml:109
 msgid "Filter by Features"
 msgstr "Filtrar por recursos"
 
-#: src/pages/rebase_page/RebasePage.qml:155
+#: src/pages/rebase_page/RebasePage.qml:149
 msgid "Results (%1)"
 msgstr "Resultados (%1)"
 
-#: src/pages/rebase_page/RebasePage.qml:187
+#: src/pages/rebase_page/RebasePage.qml:181
 msgid "Confirm rebase"
 msgstr "Confirmar rebase"
 
-#: src/pages/rebase_page/RebasePage.qml:188
+#: src/pages/rebase_page/RebasePage.qml:182
 msgid ""
 "This will take a long time, and you will need to restart afterwards to apply "
 "the changes.\n"
@@ -571,15 +571,15 @@ msgstr ""
 "tag com data ou versão, não receberá atualizações de segurança nem de "
 "recursos do sistema até voltar para uma tag base."
 
-#: src/pages/rebase_page/RebasePage.qml:194
+#: src/pages/rebase_page/RebasePage.qml:188
 msgid "The rebase succeeded! Restart to apply changes."
 msgstr "Rebase concluído! Reinicie para aplicar as alterações."
 
-#: src/pages/rebase_page/RebasePage.qml:196
+#: src/pages/rebase_page/RebasePage.qml:190
 msgid "The rebase failed. Check the console for more information."
 msgstr "Falha no rebase. Consulte o console para mais informações."
 
-#: src/pages/rebase_page/RebasePage.qml:202
+#: src/pages/rebase_page/RebasePage.qml:196
 msgctxt "Dialog confirmation"
 msgid "Ok"
 msgstr "OK"
@@ -785,43 +785,43 @@ msgstr "Você precisa reiniciar para aplicar as alterações."
 msgid "No reboot necessary."
 msgstr "Não é necessário reiniciar."
 
-#: src/pages/system_update/SystemUpdate.qml:102
+#: src/pages/system_update/SystemUpdate.qml:91
 msgid "Update Error"
 msgstr "Erro de atualização"
 
-#: src/pages/system_update/SystemUpdate.qml:108
+#: src/pages/system_update/SystemUpdate.qml:97
 msgid "Ok"
 msgstr "OK"
 
-#: src/pages/system_update/SystemUpdate.qml:158
+#: src/pages/system_update/SystemUpdate.qml:147
 msgid "Click to update System Image and Software"
 msgstr "Clique para atualizar a imagem do sistema e os programas"
 
-#: src/pages/system_update/SystemUpdate.qml:201
+#: src/pages/system_update/SystemUpdate.qml:190
 msgctxt "label, last update to the system."
 msgid "Last Update"
 msgstr "Última atualização"
 
-#: src/pages/system_update/SystemUpdate.qml:203
+#: src/pages/system_update/SystemUpdate.qml:192
 msgid "Right now!"
 msgstr "Agora mesmo!"
 
-#: src/pages/system_update/SystemUpdate.qml:244
+#: src/pages/system_update/SystemUpdate.qml:233
 msgid "The System Update command is not defined."
 msgstr "O comando de atualização do sistema não foi definido."
 
-#: src/pages/system_update/SystemUpdate.qml:245
+#: src/pages/system_update/SystemUpdate.qml:234
 msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
 msgstr ""
 "Verifique se o arquivo de configuração (/etc/bazzite-updater/config.ini) "
 "existe."
 
-#: src/pages/system_update/SystemUpdate.qml:263
+#: src/pages/system_update/SystemUpdate.qml:252
 msgctxt "progress bar displaying used storage space vs total available space"
 msgid "System Drive Used (%1)"
 msgstr "Espaço usado no disco do sistema (%1)"
 
-#: src/pages/system_update/SystemUpdate.qml:333
+#: src/pages/system_update/SystemUpdate.qml:322
 msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] "%1 pacote em camadas"

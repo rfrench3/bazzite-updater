@@ -45,8 +45,8 @@ Kirigami.OverlayDrawer {
         ColumnLayout {
             Layout.alignment: Qt.AlignTop
 
-            Shortcut { // TODO: SHORTCUT
-                sequences: [StandardKey.Copy, "X"]
+            Shortcut {
+                sequences: [StandardKey.Copy, GP.GamepadKeys.toString(GP.GamepadKeys.SECONDARY)]
                 enabled: root.drawerOpen && root.pageFocus
                 onActivated: copy.animateClick()
             }
@@ -54,7 +54,7 @@ Kirigami.OverlayDrawer {
                 id: copy
 
                 Layout.fillWidth: true
-                text: i18n("Copy to Clipboard") + GP.Labels.spacer + GP.Labels.west
+                text: i18n("Copy to Clipboard") + GP.Labels.spacer + GP.Labels.secondary
                 onClicked: {
                     root.model.copyToClipboard(root.includeAtStart + "\n");
                     showPassiveNotification(i18n("Text Copied"), Kirigami.short);
@@ -63,15 +63,15 @@ Kirigami.OverlayDrawer {
                 focusPolicy: Qt.NoFocus
             }
 
-            Shortcut { // TODO: SHORTCUT
-                sequences: ["C"]
+            Shortcut {
+                sequences: [GP.GamepadKeys.toString(GP.GamepadKeys.TERTIARY)]
                 enabled: root.drawerOpen && root.pageFocus
                 onActivated: closeBtn.animateClick()
             }
             Button {
                 id: closeBtn
                 Layout.fillWidth: true
-                text: i18n("Close") + GP.Labels.spacer + GP.Labels.north
+                text: i18n("Close") + GP.Labels.spacer + GP.Labels.tertiary
                 onClicked: root.close()
 
                 focusPolicy: Qt.NoFocus

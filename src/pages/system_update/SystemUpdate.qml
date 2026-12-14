@@ -17,12 +17,12 @@ Kirigami.Page {
     id: page
 
     // Global drawer gamepad labels are placed in the page titles
-    title: GP.Labels.east + GP.Labels.spacer_large + i18n("System Update")
+    title: GP.Labels.back + GP.Labels.spacer_large + i18n("System Update")
 
     actions: [
         Kirigami.Action {
             id: updateAction
-            text: i18n("Start update") + GP.Labels.spacer + GP.Labels.south
+            text: i18n("Start update") + GP.Labels.spacer + GP.Labels.primary
             shortcut: "Return"
             enabled: AppState.allowCommands && !SystemUpdateBackend.blockUpdate && (AppConfig.ini.Commands?.systemUpdateCommand || "")
 
@@ -35,7 +35,7 @@ Kirigami.Page {
                         if (consoleDrawer.drawerOpen) {
                             showPassiveNotification(i18n("Update Failed."), Kirigami.short);
                         } else {
-                            showPassiveNotification(i18n("Update Failed. Check console for more details."), Kirigami.long, i18n("Open console") + GP.Labels.spacer + GP.Labels.north, () => {
+                            showPassiveNotification(i18n("Update Failed. Check console for more details."), Kirigami.long, i18n("Open console") + GP.Labels.spacer + GP.Labels.tertiary, () => {
                                 toggleConsole.trigger();
                             });
                         }
@@ -65,7 +65,7 @@ Kirigami.Page {
         },
         Kirigami.Action {
             id: toggleConsole
-            text: i18n("Toggle Console") + GP.Labels.spacer + GP.Labels.north
+            text: i18n("Toggle Console") + GP.Labels.spacer + GP.Labels.tertiary
             shortcut: "F12"
             onTriggered: {
                 // hide notifications when opening the drawer
@@ -80,19 +80,8 @@ Kirigami.Page {
             checked: consoleDrawer.drawerOpen
         }
     ]
-
-    Keys.onPressed: event => {
-        switch (event.key) {
-        case GP.GamepadKeys.PRIMARY:
-            updateAction.trigger();
-            event.accepted = true;
-            break;
-        case GP.GamepadKeys.TERTIARY:
-            toggleConsole.trigger();
-            event.accepted = true;
-            break;
-        }
-    }
+    GP.KeyNav.onPrimary: updateAction.trigger()
+    GP.KeyNav.onTertiary: toggleConsole.trigger()
 
     Component {
         id: errorDialogComponent
@@ -105,7 +94,7 @@ Kirigami.Page {
             customFooterActions: [
                 Kirigami.Action {
                     id: errorDialogConfirm
-                    text: i18n("Ok") + GP.Labels.spacer + GP.Labels.south
+                    text: i18n("Ok") + GP.Labels.spacer + GP.Labels.primary
 
                     onTriggered: errorDialog.accept()
                 }
@@ -190,7 +179,7 @@ Kirigami.Page {
                     Component {
                         id: labelComponent
                         Kirigami.Heading {
-                            text: GP.Labels.south
+                            text: GP.Labels.primary
                         }
                     }
                 }

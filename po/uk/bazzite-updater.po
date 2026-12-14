@@ -229,12 +229,12 @@ msgstr "Читати далі"
 msgid "Read less"
 msgstr "Згорнути"
 
-#: src/pages/AboutDataApp.qml:8
+#: src/pages/AboutDataApp.qml:7
 msgctxt "@title"
 msgid "About Application"
 msgstr "Про застосунок"
 
-#: src/pages/AboutDataOS.qml:9 src/pages/Main.qml:307
+#: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:307
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "Про %1"
@@ -245,7 +245,7 @@ msgid "Bazzite Updater"
 msgstr "Центр оновлень Bazzite"
 
 #: src/pages/Main.qml:250 src/pages/system_update/SystemUpdate.qml:20
-#: src/pages/system_update/SystemUpdate.qml:145
+#: src/pages/system_update/SystemUpdate.qml:134
 msgid "System Update"
 msgstr "Оновлення системи"
 
@@ -291,7 +291,7 @@ msgid "Reboot"
 msgstr "Перезавантажити"
 
 #: src/pages/Main.qml:372 src/pages/Main.qml:449
-#: src/pages/rebase_page/RebasePage.qml:206
+#: src/pages/rebase_page/RebasePage.qml:200
 msgid "Cancel"
 msgstr "Скасувати"
 
@@ -383,7 +383,7 @@ msgstr ""
 "можуть завершуватися помилкою."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:88
-#: src/pages/rebase_page/RebasePage.qml:69
+#: src/pages/rebase_page/RebasePage.qml:63
 msgid ""
 "Certain features, such as managing layered packages and rebasing, require "
 "your password and are only available in desktop mode. Please open Bazzite "
@@ -407,11 +407,11 @@ msgstr "Видалити вибрані пакунки"
 msgid "Toggle Console"
 msgstr "Перемкнути консоль"
 
-#: src/pages/other_utils/OtherUtils.qml:38
+#: src/pages/other_utils/OtherUtils.qml:32
 msgid "Rollback Last Update"
 msgstr "Відкотити останнє оновлення"
 
-#: src/pages/other_utils/OtherUtils.qml:48
+#: src/pages/other_utils/OtherUtils.qml:42
 msgid ""
 "This will revert the last update to your system. Your user-level files such "
 "as documents and games will not be affected."
@@ -419,39 +419,39 @@ msgstr ""
 "Це відновить попередній стан системи. Ваші користувацькі файли, як-от "
 "документи та ігри, зачеплені не будуть."
 
-#: src/pages/other_utils/OtherUtils.qml:56
+#: src/pages/other_utils/OtherUtils.qml:50
 msgid "Confirm"
 msgstr "Підтвердити"
 
-#: src/pages/other_utils/OtherUtils.qml:64
+#: src/pages/other_utils/OtherUtils.qml:58
 msgid "Initiate Rollback"
 msgstr "Розпочати відкат"
 
-#: src/pages/other_utils/OtherUtils.qml:68
+#: src/pages/other_utils/OtherUtils.qml:62
 msgid "Rollback Started"
 msgstr "Відкат розпочато"
 
-#: src/pages/other_utils/OtherUtils.qml:71
+#: src/pages/other_utils/OtherUtils.qml:65
 msgid "Rollback Failed."
 msgstr "Не вдалося відкотити."
 
-#: src/pages/other_utils/OtherUtils.qml:71
-#: src/pages/other_utils/OtherUtils.qml:102
-#: src/pages/other_utils/OtherUtils.qml:121
-#: src/pages/other_utils/OtherUtils.qml:157
+#: src/pages/other_utils/OtherUtils.qml:65
+#: src/pages/other_utils/OtherUtils.qml:96
+#: src/pages/other_utils/OtherUtils.qml:115
+#: src/pages/other_utils/OtherUtils.qml:151
 #: src/pages/system_update/SystemUpdate.qml:38
 msgid "Open console"
 msgstr "Відкрити консоль"
 
-#: src/pages/other_utils/OtherUtils.qml:73
+#: src/pages/other_utils/OtherUtils.qml:67
 msgid "Rollback Succeeded!"
 msgstr "Відкат завершено!"
 
-#: src/pages/other_utils/OtherUtils.qml:87
+#: src/pages/other_utils/OtherUtils.qml:81
 msgid "Layered Packages"
 msgstr "Накладені пакунки"
 
-#: src/pages/other_utils/OtherUtils.qml:100
+#: src/pages/other_utils/OtherUtils.qml:94
 msgid ""
 "If those layered packages caused updates to fail, you should now be able to "
 "update successfully."
@@ -459,14 +459,14 @@ msgstr ""
 "Якщо оновлення не вдавалися через ці накладені пакунки, тепер вони мають "
 "проходити успішно."
 
-#: src/pages/other_utils/OtherUtils.qml:102
-#: src/pages/other_utils/OtherUtils.qml:121
+#: src/pages/other_utils/OtherUtils.qml:96
+#: src/pages/other_utils/OtherUtils.qml:115
 msgid "Removing layered packages failed. Check console for more details."
 msgstr ""
 "Не вдалося видалити накладені пакунки. Докладнішу інформацію можна знайти в "
 "консолі."
 
-#: src/pages/other_utils/OtherUtils.qml:119
+#: src/pages/other_utils/OtherUtils.qml:113
 msgid ""
 "If layered packages caused updates to fail, you should now be able to update "
 "successfully."
@@ -474,19 +474,19 @@ msgstr ""
 "Якщо оновлення не вдавалися через накладені пакунки, тепер вони мають "
 "проходити успішно."
 
-#: src/pages/other_utils/OtherUtils.qml:130
+#: src/pages/other_utils/OtherUtils.qml:124
 msgid "System Image Information"
 msgstr "Відомості про образ системи"
 
-#: src/pages/other_utils/OtherUtils.qml:138
+#: src/pages/other_utils/OtherUtils.qml:132
 msgid "General Utilities"
 msgstr "Загальні інструменти"
 
-#: src/pages/other_utils/OtherUtils.qml:148
+#: src/pages/other_utils/OtherUtils.qml:142
 msgid "Add Bazzite Updater to your Steam library"
 msgstr "Додати Центр оновлень Bazzite до бібліотеки Steam"
 
-#: src/pages/other_utils/OtherUtils.qml:149
+#: src/pages/other_utils/OtherUtils.qml:143
 msgid ""
 "You will need to restart Steam if it is running for Bazzite Updater to "
 "appear in your library."
@@ -494,15 +494,15 @@ msgstr ""
 "Якщо Steam запущено, його потрібно буде перезапустити, щоб Центр оновлень "
 "Bazzite з'явився у вашій бібліотеці."
 
-#: src/pages/other_utils/OtherUtils.qml:157
+#: src/pages/other_utils/OtherUtils.qml:151
 msgid "Adding Bazzite Updater to Steam Failed."
 msgstr "Не вдалося додати Центр оновлень Bazzite до Steam."
 
-#: src/pages/other_utils/OtherUtils.qml:159
+#: src/pages/other_utils/OtherUtils.qml:153
 msgid "Adding Bazzite Updater to Steam Succeeded!"
 msgstr "Центр оновлень Bazzite успішно додано до Steam!"
 
-#: src/pages/other_utils/OtherUtils.qml:173
+#: src/pages/other_utils/OtherUtils.qml:167
 msgctxt "card to display info from os-release"
 msgid "Additional Information"
 msgstr "Додаткові відомості"
@@ -544,27 +544,27 @@ msgctxt "List of tags classified as stable, testing, etc"
 msgid "List of %1 tags"
 msgstr "Список тегів: %1"
 
-#: src/pages/rebase_page/RebasePage.qml:75
+#: src/pages/rebase_page/RebasePage.qml:69
 msgid "Current System Image"
 msgstr "Поточний образ системи"
 
-#: src/pages/rebase_page/RebasePage.qml:98
+#: src/pages/rebase_page/RebasePage.qml:92
 msgid "Available System Images"
 msgstr "Доступні образи системи"
 
-#: src/pages/rebase_page/RebasePage.qml:115
+#: src/pages/rebase_page/RebasePage.qml:109
 msgid "Filter by Features"
 msgstr "Фільтрувати за можливостями"
 
-#: src/pages/rebase_page/RebasePage.qml:155
+#: src/pages/rebase_page/RebasePage.qml:149
 msgid "Results (%1)"
 msgstr "Результати (%1)"
 
-#: src/pages/rebase_page/RebasePage.qml:187
+#: src/pages/rebase_page/RebasePage.qml:181
 msgid "Confirm rebase"
 msgstr "Підтвердити перебазування"
 
-#: src/pages/rebase_page/RebasePage.qml:188
+#: src/pages/rebase_page/RebasePage.qml:182
 msgid ""
 "This will take a long time, and you will need to restart afterwards to apply "
 "the changes.\n"
@@ -582,16 +582,16 @@ msgstr ""
 "датою або версією, Ви не отримуватимете оновлень безпеки й нових функцій "
 "системи, доки не повернетеся на основний тег."
 
-#: src/pages/rebase_page/RebasePage.qml:194
+#: src/pages/rebase_page/RebasePage.qml:188
 msgid "The rebase succeeded! Restart to apply changes."
 msgstr ""
 "Перебазування завершено! Щоб застосувати зміни, перезавантажте систему."
 
-#: src/pages/rebase_page/RebasePage.qml:196
+#: src/pages/rebase_page/RebasePage.qml:190
 msgid "The rebase failed. Check the console for more information."
 msgstr "Не вдалося перебазувати. Докладнішу інформацію можна знайти в консолі."
 
-#: src/pages/rebase_page/RebasePage.qml:202
+#: src/pages/rebase_page/RebasePage.qml:196
 msgctxt "Dialog confirmation"
 msgid "Ok"
 msgstr "Гаразд"
@@ -802,42 +802,42 @@ msgstr "Щоб застосувати зміни, перезавантажте �
 msgid "No reboot necessary."
 msgstr "Перезавантаження не потрібне."
 
-#: src/pages/system_update/SystemUpdate.qml:102
+#: src/pages/system_update/SystemUpdate.qml:91
 msgid "Update Error"
 msgstr "Помилка оновлення"
 
-#: src/pages/system_update/SystemUpdate.qml:108
+#: src/pages/system_update/SystemUpdate.qml:97
 msgid "Ok"
 msgstr "Гаразд"
 
-#: src/pages/system_update/SystemUpdate.qml:158
+#: src/pages/system_update/SystemUpdate.qml:147
 msgid "Click to update System Image and Software"
 msgstr "Натисніть, щоб оновити образ системи та застосунки"
 
-#: src/pages/system_update/SystemUpdate.qml:201
+#: src/pages/system_update/SystemUpdate.qml:190
 msgctxt "label, last update to the system."
 msgid "Last Update"
 msgstr "Останнє оновлення"
 
-#: src/pages/system_update/SystemUpdate.qml:203
+#: src/pages/system_update/SystemUpdate.qml:192
 msgid "Right now!"
 msgstr "Щойно!"
 
-#: src/pages/system_update/SystemUpdate.qml:244
+#: src/pages/system_update/SystemUpdate.qml:233
 msgid "The System Update command is not defined."
 msgstr "Команду оновлення системи не визначено."
 
-#: src/pages/system_update/SystemUpdate.qml:245
+#: src/pages/system_update/SystemUpdate.qml:234
 msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
 msgstr ""
 "Переконайтеся, що файл налаштувань (/etc/bazzite-updater/config.ini) існує."
 
-#: src/pages/system_update/SystemUpdate.qml:263
+#: src/pages/system_update/SystemUpdate.qml:252
 msgctxt "progress bar displaying used storage space vs total available space"
 msgid "System Drive Used (%1)"
 msgstr "Використано системного диска (%1)"
 
-#: src/pages/system_update/SystemUpdate.qml:333
+#: src/pages/system_update/SystemUpdate.qml:322
 msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] "%1 накладений пакунок"

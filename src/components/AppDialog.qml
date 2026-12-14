@@ -4,6 +4,7 @@
 import QtQuick
 import org.kde.kirigami as Kirigami
 import io.github.rfrench3.bazzite_updater
+import io.github.rfrench3.controllable as GP
 
 Kirigami.PromptDialog {
     id: root
@@ -25,9 +26,8 @@ Kirigami.PromptDialog {
         }
     }
 
-    // TODO: SHORTCUT, if the emulated buttons for controllers changes, these shortcuts will not work anymore
     Shortcut {
-        sequences: ["Space"]
+        sequences: [GP.GamepadKeys.toString(GP.GamepadKeys.PRIMARY)]
         context: Qt.ApplicationShortcut
         enabled: root.opened
         onActivated: {
@@ -38,7 +38,7 @@ Kirigami.PromptDialog {
     }
 
     Shortcut {
-        sequences: ["Escape"]
+        sequences: [GP.GamepadKeys.toString(GP.GamepadKeys.BACK)]
         context: Qt.ApplicationShortcut
         enabled: root.opened
         onActivated: {

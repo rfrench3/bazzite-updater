@@ -15,24 +15,18 @@ import io.github.rfrench3.controllable as GP
 AppPage {
     id: page
 
-    title: GP.Labels.east + GP.Labels.spacer_large + i18n("Other Utilities")
+    title: GP.Labels.back + GP.Labels.spacer_large + i18n("Other Utilities")
 
     actions: [
         Kirigami.Action {
             id: toggleConsole
-            text: i18n("Toggle Console") + GP.Labels.spacer + GP.Labels.north
+            text: i18n("Toggle Console") + GP.Labels.spacer + GP.Labels.tertiary
             shortcut: "F12"
             onTriggered: consoleDrawer.drawerOpen = !consoleDrawer.drawerOpen
             checked: consoleDrawer.drawerOpen
         }
     ]
-    onKeyPressed: event => {
-        if (event.key === GP.GamepadKeys.TERTIARY) {
-            toggleConsole.trigger();
-            event.accepted = true;
-            return;
-        }
-    }
+    GP.KeyNav.onTertiary: toggleConsole.trigger()
 
     FC.FormHeader {
         title: i18n("Rollback Last Update")
@@ -68,7 +62,7 @@ AppPage {
                 showPassiveNotification(i18n("Rollback Started"), Kirigami.short);
                 OtherUtilsBackend.rollbackImage(function (callback) {
                     if (callback != 0) {
-                        showPassiveNotification(i18n("Rollback Failed."), Kirigami.long, i18n("Open console") + GP.Labels.spacer + GP.Labels.north, consoleDrawer.open);
+                        showPassiveNotification(i18n("Rollback Failed."), Kirigami.long, i18n("Open console") + GP.Labels.spacer + GP.Labels.tertiary, consoleDrawer.open);
                     } else {
                         showPassiveNotification(i18n("Rollback Succeeded!"), Kirigami.short);
                     }
@@ -99,7 +93,7 @@ AppPage {
                     removeCompleted = true;
                     showPassiveNotification(i18n("If those layered packages caused updates to fail, you should now be able to update successfully."), Kirigami.short);
                 } else {
-                    showPassiveNotification(i18n("Removing layered packages failed. Check console for more details."), Kirigami.long, i18n("Open console") + GP.Labels.spacer + GP.Labels.north, () => {
+                    showPassiveNotification(i18n("Removing layered packages failed. Check console for more details."), Kirigami.long, i18n("Open console") + GP.Labels.spacer + GP.Labels.tertiary, () => {
                         toggleConsole.trigger();
                     });
                 }
@@ -118,7 +112,7 @@ AppPage {
                     removeCompleted = true;
                     showPassiveNotification(i18n("If layered packages caused updates to fail, you should now be able to update successfully."), Kirigami.short);
                 } else {
-                    showPassiveNotification(i18n("Removing layered packages failed. Check console for more details."), Kirigami.long, i18n("Open console") + GP.Labels.spacer + GP.Labels.north, () => {
+                    showPassiveNotification(i18n("Removing layered packages failed. Check console for more details."), Kirigami.long, i18n("Open console") + GP.Labels.spacer + GP.Labels.tertiary, () => {
                         toggleConsole.trigger();
                     });
                 }
@@ -154,7 +148,7 @@ AppPage {
                 OtherUtilsBackend.addToSteam(function (callback) {
                     __ran = true;
                     if (callback != 0) {
-                        showPassiveNotification(i18n("Adding Bazzite Updater to Steam Failed."), Kirigami.long, i18n("Open console") + GP.Labels.spacer + GP.Labels.north, consoleDrawer.open);
+                        showPassiveNotification(i18n("Adding Bazzite Updater to Steam Failed."), Kirigami.long, i18n("Open console") + GP.Labels.spacer + GP.Labels.tertiary, consoleDrawer.open);
                     } else {
                         showPassiveNotification(i18n("Adding Bazzite Updater to Steam Succeeded!"), Kirigami.short);
                     }

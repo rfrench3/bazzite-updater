@@ -326,7 +326,7 @@ StatefulApp.StatefulWindow {
             },
             Kirigami.Action {
                 id: actionReboot
-                text: i18n("Reboot System") + Labels.spacer + Labels.north
+                text: i18n("Reboot System") + Labels.spacer + Labels.tertiary
                 icon.name: root.rebootNeeded ? "system-shutdown-update-symbolic" : "system-shutdown-symbolic"
 
                 enabled: !AppState.commandRunning
@@ -337,7 +337,7 @@ StatefulApp.StatefulWindow {
             },
             Kirigami.Action {
                 id: actionQuit
-                text: i18n("Quit") + Labels.spacer + Labels.west
+                text: i18n("Quit") + Labels.spacer + Labels.secondary
                 icon.name: "application-exit-symbolic"
                 shortcut: StandardKey.Quit
                 onTriggered: {
@@ -363,13 +363,13 @@ StatefulApp.StatefulWindow {
         customFooterActions: [
             Kirigami.Action {
                 id: confirmReboot
-                text: i18n("Reboot") + Labels.spacer + Labels.south
+                text: i18n("Reboot") + Labels.spacer + Labels.primary
 
                 onTriggered: rebootDialog.accept()
             },
             Kirigami.Action {
                 id: cancelReboot
-                text: i18n("Cancel") + Labels.spacer + Labels.east
+                text: i18n("Cancel") + Labels.spacer + Labels.back
                 onTriggered: rebootDialog.reject()
             }
         ]
@@ -414,7 +414,7 @@ StatefulApp.StatefulWindow {
             visible: !AppState.commandRunning
             enabled: visible
 
-            text: i18n("Do not show this again") + Labels.spacer + Labels.north
+            text: i18n("Do not show this again") + Labels.spacer + Labels.tertiary
 
             checked: !UserSettings.showRebootReminder
 
@@ -428,9 +428,9 @@ StatefulApp.StatefulWindow {
             Layout.fillWidth: true
             Layout.topMargin: Kirigami.Units.smallSpacing
         }
-        // TODO: if the emulated buttons for controllers changes, these shortcuts will not work anymore
+
         Shortcut {
-            sequences: ["C"]
+            sequences: [GamepadKeys.toString(GamepadKeys.TERTIARY)]
             context: Qt.ApplicationShortcut
             enabled: exitDialog.opened
             onActivated: skipRebootReminder.animateClick()
@@ -439,14 +439,14 @@ StatefulApp.StatefulWindow {
         customFooterActions: [
             Kirigami.Action {
                 id: confirmExit
-                text: i18nc("dialog to exit the application", "Exit") + Labels.spacer + Labels.south
+                text: i18nc("dialog to exit the application", "Exit") + Labels.spacer + Labels.primary
                 enabled: exitDialog.acceptEnabled
 
                 onTriggered: exitDialog.accept()
             },
             Kirigami.Action {
                 id: cancelExit
-                text: i18n("Cancel") + Labels.spacer + Labels.east
+                text: i18n("Cancel") + Labels.spacer + Labels.back
                 onTriggered: exitDialog.reject()
             }
         ]

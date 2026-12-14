@@ -19,7 +19,7 @@ AppPage {
 
     topPadding: Kirigami.Units.largeSpacing * 4
 
-    title: GP.Labels.east + GP.Labels.spacer_large + i18n("Announcements")
+    title: GP.Labels.back + GP.Labels.spacer_large + i18n("Announcements")
 
     FC.FormCard {
 
