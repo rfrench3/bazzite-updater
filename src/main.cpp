@@ -106,6 +106,7 @@ int main(int argc, char *argv[])
                          u"https://github.com/rfrench3/bazzite_updater/issues"_s);
     aboutData.setLicense(KAboutLicense::GPL_V2, KAboutLicense::OrLaterVersions);
     aboutData.addCredit(u"Gareth Widlansky"_s, u"Uupd integration"_s, u""_s, u"https://github.com/gerblesh"_s);
+    aboutData.addCredit(u"And many more!"_s, u"Contributors"_s, u""_s, u"https://github.com/rfrench3/bazzite-updater/graphs/contributors"_s);
     aboutData.setDesktopFileName(FULL_APP_DOMAIN);
     KAboutData::setApplicationData(aboutData);
 
