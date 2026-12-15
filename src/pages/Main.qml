@@ -121,7 +121,8 @@ StatefulApp.StatefulWindow {
 
     DimOverlay {
         id: pageOverlay
-        parent: root.pageStack
+        parent: QQC2.Overlay.overlay
+        anchors.leftMargin: drawer.width + 1 // + 1 to avoid layering above the globalDrawer's border
         dimmed: drawer.activeFocus
     }
 

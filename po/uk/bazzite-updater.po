@@ -234,7 +234,7 @@ msgctxt "@title"
 msgid "About Application"
 msgstr "Про застосунок"
 
-#: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:307
+#: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:308
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "Про %1"
@@ -244,58 +244,58 @@ msgctxt "@title:window"
 msgid "Bazzite Updater"
 msgstr "Центр оновлень Bazzite"
 
-#: src/pages/Main.qml:250 src/pages/system_update/SystemUpdate.qml:20
+#: src/pages/Main.qml:251 src/pages/system_update/SystemUpdate.qml:20
 #: src/pages/system_update/SystemUpdate.qml:134
 msgid "System Update"
 msgstr "Оновлення системи"
 
-#: src/pages/Main.qml:262 src/pages/other_utils/OtherUtils.qml:18
+#: src/pages/Main.qml:263 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
 msgstr "Інші інструменти"
 
-#: src/pages/Main.qml:274 src/pages/rebase_page/RebasePage.qml:31
+#: src/pages/Main.qml:275 src/pages/rebase_page/RebasePage.qml:31
 msgid "Rebase Helper"
 msgstr "Помічник перебазування"
 
-#: src/pages/Main.qml:286 src/pages/rss_feed/RssPage.qml:22
+#: src/pages/Main.qml:287 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
 msgstr "Оголошення"
 
-#: src/pages/Main.qml:298 src/pages/settings/Settings.qml:17
+#: src/pages/Main.qml:299 src/pages/settings/Settings.qml:17
 msgid "Settings"
 msgstr "Параметри"
 
-#: src/pages/Main.qml:316
+#: src/pages/Main.qml:317
 msgid "About Bazzite Updater"
 msgstr "Про Центр оновлень Bazzite"
 
-#: src/pages/Main.qml:329
+#: src/pages/Main.qml:330
 msgid "Reboot System"
 msgstr "Перезавантажити систему"
 
-#: src/pages/Main.qml:340
+#: src/pages/Main.qml:341
 msgid "Quit"
 msgstr "Вийти"
 
-#: src/pages/Main.qml:356
+#: src/pages/Main.qml:357
 msgctxt "@title:window"
 msgid "Reboot System"
 msgstr "Перезавантажити систему"
 
-#: src/pages/Main.qml:361
+#: src/pages/Main.qml:362
 msgid "This will reboot the system."
 msgstr "Систему буде перезавантажено."
 
-#: src/pages/Main.qml:366
+#: src/pages/Main.qml:367
 msgid "Reboot"
 msgstr "Перезавантажити"
 
-#: src/pages/Main.qml:372 src/pages/Main.qml:449
+#: src/pages/Main.qml:373 src/pages/Main.qml:450
 #: src/pages/rebase_page/RebasePage.qml:200
 msgid "Cancel"
 msgstr "Скасувати"
 
-#: src/pages/Main.qml:389
+#: src/pages/Main.qml:390
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
@@ -303,19 +303,19 @@ msgstr ""
 "Не вдалося перезавантажити систему. Щоб застосувати зміни, перезавантажте її "
 "через системне меню."
 
-#: src/pages/Main.qml:395
+#: src/pages/Main.qml:396
 msgid "Exit Application"
 msgstr "Вийти із застосунку"
 
-#: src/pages/Main.qml:402
+#: src/pages/Main.qml:403
 msgid "You must reboot to apply system updates."
 msgstr "Щоб застосувати оновлення, перезавантажте систему."
 
-#: src/pages/Main.qml:402
+#: src/pages/Main.qml:403
 msgid "No command is running, you may exit safely."
 msgstr "Жодної команди не запущено, можете безпечно вийти."
 
-#: src/pages/Main.qml:405
+#: src/pages/Main.qml:406
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
@@ -323,7 +323,7 @@ msgstr ""
 "Не варто виходити із застосунку до завершення поточної команди. Якщо вийти "
 "зарано, це може зламати вашу систему."
 
-#: src/pages/Main.qml:407
+#: src/pages/Main.qml:408
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
@@ -331,11 +331,11 @@ msgstr ""
 "Якщо вийти із застосунку до завершення поточної команди, команда може не "
 "застосувати зміни."
 
-#: src/pages/Main.qml:417
+#: src/pages/Main.qml:418
 msgid "Do not show this again"
 msgstr "Більше не показувати"
 
-#: src/pages/Main.qml:442
+#: src/pages/Main.qml:443
 msgctxt "dialog to exit the application"
 msgid "Exit"
 msgstr "Вийти"
