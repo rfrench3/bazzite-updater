@@ -111,7 +111,7 @@ void OtherUtilsBackend::rollbackImage(QJSValue callback)
 
     appState.setRollbackRunning(true);
 
-    auto cmd = configIni.getValue(u"Commands"_s, u"systemRollbackCommand"_s).split(u' ');
+    auto cmd = appConfig()->systemRollbackCommand().split(u' ');
 
     auto onFinish = [=](int exit_code) {
         appState.setRollbackRunning(false);
@@ -148,7 +148,9 @@ void OtherUtilsBackend::addToSteam(QJSValue callback)
 
     auto onFinish = [=, this](int exit_code) {
         if (exit_code == 0)
-            m_console->newLine(i18n("If steam is open, you must restart it before Bazzite Updater will appear in your library."), Console::LogLevel::Info);
+            m_console->newLine( //
+                i18n("If steam is open, you must restart it before %1 will appear in your library.", appConfig()->appName()),
+                Console::LogLevel::Info);
 
         callback.call({exit_code});
     };

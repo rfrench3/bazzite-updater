@@ -15,13 +15,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: src/main.cpp:99
-msgid "Bazzite Updater"
-msgstr "Atualizador do Bazzite"
-
 #: src/main.cpp:101
-msgid "Updating and rebasing utility for Bazzite"
-msgstr "Utilitário de atualização e rebase do Bazzite"
+msgid "Application for updating and managing your system"
+msgstr ""
 
 #: src/main.cpp:103
 msgid "© 2025-2026 Robert French"
@@ -39,24 +35,24 @@ msgstr ""
 msgid "Rollback program was not found or failed to start."
 msgstr "O programa de reversão não foi encontrado ou não pôde ser iniciado."
 
-#: src/pages/other_utils/other_utils.cpp:151
+#: src/pages/other_utils/other_utils.cpp:152
+#, fuzzy
 msgid ""
-"If steam is open, you must restart it before Bazzite Updater will appear in "
-"your library."
+"If steam is open, you must restart it before %1 will appear in your library."
 msgstr ""
 "Se o Steam estiver aberto, reinicie-o para que o Atualizador do Bazzite "
 "apareça na sua biblioteca."
 
-#: src/pages/other_utils/other_utils.cpp:158
+#: src/pages/other_utils/other_utils.cpp:160
 msgid "steamos-add-to-steam program was not found or failed to start."
 msgstr ""
 "O programa steamos-add-to-steam não foi encontrado ou não pôde ser iniciado."
 
-#: src/pages/other_utils/other_utils.cpp:190
+#: src/pages/other_utils/other_utils.cpp:192
 msgid "rpm-ostree failed to start or was not found."
 msgstr ""
 
-#: src/pages/other_utils/other_utils.cpp:223
+#: src/pages/other_utils/other_utils.cpp:225
 #, fuzzy
 msgid "rpm-ostree was not found or failed to start."
 msgstr "O programa de reversão não foi encontrado ou não pôde ser iniciado."
@@ -227,68 +223,65 @@ msgctxt "@title"
 msgid "About Application"
 msgstr "Sobre o aplicativo"
 
-#: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:308
+#: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:307
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "Sobre %1"
 
-#: src/pages/Main.qml:32
-msgctxt "@title:window"
-msgid "Bazzite Updater"
-msgstr "Atualizador do Bazzite"
-
-#: src/pages/Main.qml:251 src/pages/system_update/SystemUpdate.qml:20
+#: src/pages/Main.qml:250 src/pages/system_update/SystemUpdate.qml:20
 #: src/pages/system_update/SystemUpdate.qml:134
 msgid "System Update"
 msgstr "Atualização do sistema"
 
-#: src/pages/Main.qml:263 src/pages/other_utils/OtherUtils.qml:18
+#: src/pages/Main.qml:262 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
 msgstr "Outros utilitários"
 
-#: src/pages/Main.qml:275 src/pages/rebase_page/RebasePage.qml:31
+#: src/pages/Main.qml:274 src/pages/rebase_page/RebasePage.qml:31
 msgid "Rebase Helper"
 msgstr "Assistente de rebase"
 
-#: src/pages/Main.qml:287 src/pages/rss_feed/RssPage.qml:22
+#: src/pages/Main.qml:286 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
 msgstr "Avisos"
 
-#: src/pages/Main.qml:299 src/pages/settings/Settings.qml:17
+#: src/pages/Main.qml:298 src/pages/settings/Settings.qml:17
 msgid "Settings"
 msgstr "Configurações"
 
-#: src/pages/Main.qml:317
-msgid "About Bazzite Updater"
-msgstr "Sobre o Atualizador do Bazzite"
+#: src/pages/Main.qml:316
+#, fuzzy
+msgctxt "About <configured name for this application>"
+msgid "About %1"
+msgstr "Sobre %1"
 
-#: src/pages/Main.qml:330
+#: src/pages/Main.qml:329
 msgid "Reboot System"
 msgstr "Reiniciar o sistema"
 
-#: src/pages/Main.qml:341
+#: src/pages/Main.qml:340
 msgid "Quit"
 msgstr "Sair"
 
-#: src/pages/Main.qml:357
+#: src/pages/Main.qml:356
 msgctxt "@title:window"
 msgid "Reboot System"
 msgstr "Reiniciar o sistema"
 
-#: src/pages/Main.qml:362
+#: src/pages/Main.qml:361
 msgid "This will reboot the system."
 msgstr "O sistema será reiniciado."
 
-#: src/pages/Main.qml:367
+#: src/pages/Main.qml:366
 msgid "Reboot"
 msgstr "Reiniciar"
 
-#: src/pages/Main.qml:373 src/pages/Main.qml:450
+#: src/pages/Main.qml:372 src/pages/Main.qml:449
 #: src/pages/rebase_page/RebasePage.qml:200
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: src/pages/Main.qml:390
+#: src/pages/Main.qml:389
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
@@ -296,20 +289,20 @@ msgstr ""
 "Não foi possível reiniciar o computador pelo aplicativo. Reinicie-o pelo "
 "menu do sistema para aplicar as alterações."
 
-#: src/pages/Main.qml:396
+#: src/pages/Main.qml:395
 msgid "Exit Application"
 msgstr "Sair do aplicativo"
 
-#: src/pages/Main.qml:403
+#: src/pages/Main.qml:402
 msgid "You must reboot to apply system updates."
 msgstr ""
 "Você precisa reiniciar o computador para aplicar as atualizações do sistema."
 
-#: src/pages/Main.qml:403
+#: src/pages/Main.qml:402
 msgid "No command is running, you may exit safely."
 msgstr "Nenhum comando está em execução; você pode sair com segurança."
 
-#: src/pages/Main.qml:406
+#: src/pages/Main.qml:405
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
@@ -317,7 +310,7 @@ msgstr ""
 "Não saia do aplicativo antes que o comando em execução termine. Sair antes "
 "pode danificar o sistema."
 
-#: src/pages/Main.qml:408
+#: src/pages/Main.qml:407
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
@@ -325,11 +318,11 @@ msgstr ""
 "Se você sair do aplicativo antes que o comando em execução termine, as "
 "alterações talvez não sejam aplicadas."
 
-#: src/pages/Main.qml:418
+#: src/pages/Main.qml:417
 msgid "Do not show this again"
 msgstr "Não mostrar novamente"
 
-#: src/pages/Main.qml:443
+#: src/pages/Main.qml:442
 msgctxt "dialog to exit the application"
 msgid "Exit"
 msgstr "Sair"
@@ -380,8 +373,8 @@ msgstr ""
 #: src/pages/rebase_page/RebasePage.qml:63
 msgid ""
 "Certain features, such as managing layered packages and rebasing, require "
-"your password and are only available in desktop mode. Please open Bazzite "
-"Updater in desktop mode to access these features."
+"your password and are only available in desktop mode. Please open %1 in "
+"desktop mode to access these features."
 msgstr ""
 
 #: src/pages/other_utils/FCLayeredPackages.qml:112
@@ -472,23 +465,27 @@ msgid "General Utilities"
 msgstr "Utilitários gerais"
 
 #: src/pages/other_utils/OtherUtils.qml:142
-msgid "Add Bazzite Updater to your Steam library"
+#, fuzzy
+msgid "Add %1 to your Steam library"
 msgstr "Adicionar o Atualizador do Bazzite à sua biblioteca Steam"
 
 #: src/pages/other_utils/OtherUtils.qml:143
+#, fuzzy
 msgid ""
-"You will need to restart Steam if it is running for Bazzite Updater to "
-"appear in your library."
+"You will need to restart Steam if it is running for %1 to appear in your "
+"library."
 msgstr ""
 "Se o Steam estiver em execução, será necessário reiniciá-lo para que o "
 "Atualizador do Bazzite apareça na sua biblioteca."
 
 #: src/pages/other_utils/OtherUtils.qml:151
-msgid "Adding Bazzite Updater to Steam Failed."
+#, fuzzy
+msgid "Adding %1 to Steam Failed."
 msgstr "Falha ao adicionar o Atualizador do Bazzite ao Steam."
 
 #: src/pages/other_utils/OtherUtils.qml:153
-msgid "Adding Bazzite Updater to Steam Succeeded!"
+#, fuzzy
+msgid "Adding %1 to Steam Succeeded!"
 msgstr "Atualizador do Bazzite adicionado ao Steam!"
 
 #: src/pages/other_utils/OtherUtils.qml:167
@@ -826,3 +823,21 @@ msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] "%1 pacote em camadas"
 msgstr[1] "%1 pacotes em camadas"
+
+#, fuzzy
+#~ msgctxt "About <configured name for Bazzite Updater>"
+#~ msgid "About %1"
+#~ msgstr "Sobre %1"
+
+#~ msgid "Bazzite Updater"
+#~ msgstr "Atualizador do Bazzite"
+
+#~ msgctxt "@title:window"
+#~ msgid "Bazzite Updater"
+#~ msgstr "Atualizador do Bazzite"
+
+#~ msgid "About Bazzite Updater"
+#~ msgstr "Sobre o Atualizador do Bazzite"
+
+#~ msgid "Updating and rebasing utility for Bazzite"
+#~ msgstr "Utilitário de atualização e rebase do Bazzite"

@@ -192,35 +192,35 @@ AppPage {
 
     FC.FormCard {
         FC.FormTextDelegate {
-            text: AppConfig.ini.Commands?.systemUpdateCommand || i18n("No system update command is defined.")
+            text: AppConfig.systemUpdateCommand || i18n("No system update command is defined.")
             description: i18n("System Update Command")
         }
 
         FormDelegateSeparatorFixed {}
 
         FC.FormTextDelegate {
-            text: AppConfig.ini.Commands?.systemRollbackCommand || i18n("No system rollback command is defined.")
+            text: AppConfig.systemRollbackCommand || i18n("No system rollback command is defined.")
             description: i18n("System Rollback Command")
         }
 
         FormDelegateSeparatorFixed {}
 
         FC.FormTextDelegate {
-            text: AppConfig.ini.Commands?.allowEarlyExit || "true"
+            text: AppConfig.allowEarlyExit
             description: i18n("Allow commands to be cancelled early?")
         }
 
         FormDelegateSeparatorFixed {}
 
         FC.FormTextDelegate {
-            text: AppConfig.ini.General?.rssFeed || i18n("No announcements/changelogs source is set.")
+            text: AppConfig.rssFeed || i18n("No announcements/changelogs source is set.")
             description: i18n("Changelogs RSS feed")
         }
 
         FormDelegateSeparatorFixed {}
 
         FC.FormTextDelegate {
-            text: AppConfig.ini.Rebase?.enabled || "false"
+            text: AppConfig.rebaseEnabled
             description: i18n("Enable the system rebase page")
         }
     }

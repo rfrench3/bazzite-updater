@@ -191,7 +191,7 @@ void SystemUpdateBackend::runUpdate(QJSValue callback = QJSValue(), QJSValue mes
     };
 
     appState.setUpdateRunning(true);
-    m_console->runProcess(configIni.getValue(u"Commands"_s, u"systemUpdateCommand"_s).split(u' '), onFinish, onError, parser);
+    m_console->runProcess(appConfig()->systemUpdateCommand().split(u' '), onFinish, onError, parser);
 }
 
 void SystemUpdateBackend::setBlockUpdate(bool updateError)

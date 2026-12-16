@@ -96,9 +96,9 @@ int main(int argc, char *argv[])
     QCoreApplication::setOrganizationName(u"UniversalBlue"_s);
 
     KAboutData aboutData(u"bazzite-updater"_s,
-                         i18n("Bazzite Updater"),
+                         appConfig()->appName(),
                          QStringLiteral(BAZZITE_UPDATER_VERSION_STRING),
-                         i18n("Updating and rebasing utility for Bazzite"),
+                         i18n("Application for updating and managing your system"),
                          KAboutLicense::Unknown, // Can't directly set v2-or-later here
                          i18n("© 2025-2026 Robert French"),
                          i18n("This application can be used through a controller or keyboard to perform various update-related system tasks!"),
@@ -162,10 +162,10 @@ void commandLine(char *argv[], QCoreApplication &app)
     auto cmd = QString();
 
     if (parser.isSet(update))
-        cmd = configIni.getValue(u"Commands"_s, u"systemUpdateCommand"_s);
+        cmd = appConfig()->systemUpdateCommand();
 
     if (parser.isSet(rollback))
-        cmd = configIni.getValue(u"Commands"_s, u"systemRollbackCommand"_s);
+        cmd = appConfig()->systemRollbackCommand();
 
     if (cmd.isEmpty()) {
         std::cerr << "Command not defined." << std::endl;

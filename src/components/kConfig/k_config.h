@@ -35,7 +35,6 @@ public:
     }
 
     Q_PROPERTY(QVariantList rebaseTargets MEMBER rebaseTargets CONSTANT)
-    Q_PROPERTY(QVariantMap ini READ config CONSTANT) // prefer the below properties directly
 
     Q_PROPERTY(QString rssFeedType READ rssFeedType CONSTANT)
     Q_PROPERTY(QString rssFeed READ rssFeed CONSTANT)
@@ -46,11 +45,6 @@ public:
     Q_PROPERTY(bool rebaseEnabled READ rebaseEnabled CONSTANT)
 
     QVariantList rebaseTargets;
-
-    QVariantMap config() const
-    {
-        return m_ini;
-    }
 
     QString getValue(const QString &group, const QString &key, const QString &fallback = QString()) const;
 
@@ -68,7 +62,7 @@ public:
     }
     bool allowEarlyExit() const
     {
-        return QVariant(getValue(u"Commands"_s, u"allowEarlyExit"_s, u"false"_s)).toBool();
+        return getValue(u"Commands"_s, u"allowEarlyExit"_s, u"false"_s).trimmed().compare(u"true"_s, Qt::CaseInsensitive) == 0;
     }
     QString systemUpdateCommand() const
     {
@@ -80,7 +74,7 @@ public:
     }
     bool rebaseEnabled() const
     {
-        return QVariant(getValue(u"Rebase"_s, u"enabled"_s, u"false"_s)).toBool();
+        return getValue(u"Rebase"_s, u"enabled"_s, u"false"_s).trimmed().compare(u"true"_s, Qt::CaseInsensitive) == 0;
     }
 
 private:

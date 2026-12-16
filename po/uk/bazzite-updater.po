@@ -18,13 +18,9 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Lokalize 26.04.3\n"
 
-#: src/main.cpp:99
-msgid "Bazzite Updater"
-msgstr "Центр оновлень Bazzite"
-
 #: src/main.cpp:101
-msgid "Updating and rebasing utility for Bazzite"
-msgstr "Інструмент оновлення та перебазування для Bazzite"
+msgid "Application for updating and managing your system"
+msgstr ""
 
 #: src/main.cpp:103
 msgid "© 2025-2026 Robert French"
@@ -42,23 +38,23 @@ msgstr ""
 msgid "Rollback program was not found or failed to start."
 msgstr "Програму для відкату не знайдено або не вдалося запустити."
 
-#: src/pages/other_utils/other_utils.cpp:151
+#: src/pages/other_utils/other_utils.cpp:152
+#, fuzzy
 msgid ""
-"If steam is open, you must restart it before Bazzite Updater will appear in "
-"your library."
+"If steam is open, you must restart it before %1 will appear in your library."
 msgstr ""
 "Якщо Steam відкрито, перезапустіть його, щоб Центр оновлень Bazzite з'явився "
 "у вашій бібліотеці."
 
-#: src/pages/other_utils/other_utils.cpp:158
+#: src/pages/other_utils/other_utils.cpp:160
 msgid "steamos-add-to-steam program was not found or failed to start."
 msgstr "Програму steamos-add-to-steam не знайдено або не вдалося запустити."
 
-#: src/pages/other_utils/other_utils.cpp:190
+#: src/pages/other_utils/other_utils.cpp:192
 msgid "rpm-ostree failed to start or was not found."
 msgstr "Не вдалося запустити програму rpm-ostree або її не знайдено."
 
-#: src/pages/other_utils/other_utils.cpp:223
+#: src/pages/other_utils/other_utils.cpp:225
 msgid "rpm-ostree was not found or failed to start."
 msgstr "Програму rpm-ostree не знайдено або не вдалося запустити."
 
@@ -234,68 +230,65 @@ msgctxt "@title"
 msgid "About Application"
 msgstr "Про застосунок"
 
-#: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:308
+#: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:307
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "Про %1"
 
-#: src/pages/Main.qml:32
-msgctxt "@title:window"
-msgid "Bazzite Updater"
-msgstr "Центр оновлень Bazzite"
-
-#: src/pages/Main.qml:251 src/pages/system_update/SystemUpdate.qml:20
+#: src/pages/Main.qml:250 src/pages/system_update/SystemUpdate.qml:20
 #: src/pages/system_update/SystemUpdate.qml:134
 msgid "System Update"
 msgstr "Оновлення системи"
 
-#: src/pages/Main.qml:263 src/pages/other_utils/OtherUtils.qml:18
+#: src/pages/Main.qml:262 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
 msgstr "Інші інструменти"
 
-#: src/pages/Main.qml:275 src/pages/rebase_page/RebasePage.qml:31
+#: src/pages/Main.qml:274 src/pages/rebase_page/RebasePage.qml:31
 msgid "Rebase Helper"
 msgstr "Помічник перебазування"
 
-#: src/pages/Main.qml:287 src/pages/rss_feed/RssPage.qml:22
+#: src/pages/Main.qml:286 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
 msgstr "Оголошення"
 
-#: src/pages/Main.qml:299 src/pages/settings/Settings.qml:17
+#: src/pages/Main.qml:298 src/pages/settings/Settings.qml:17
 msgid "Settings"
 msgstr "Параметри"
 
-#: src/pages/Main.qml:317
-msgid "About Bazzite Updater"
-msgstr "Про Центр оновлень Bazzite"
+#: src/pages/Main.qml:316
+#, fuzzy
+msgctxt "About <configured name for this application>"
+msgid "About %1"
+msgstr "Про %1"
 
-#: src/pages/Main.qml:330
+#: src/pages/Main.qml:329
 msgid "Reboot System"
 msgstr "Перезавантажити систему"
 
-#: src/pages/Main.qml:341
+#: src/pages/Main.qml:340
 msgid "Quit"
 msgstr "Вийти"
 
-#: src/pages/Main.qml:357
+#: src/pages/Main.qml:356
 msgctxt "@title:window"
 msgid "Reboot System"
 msgstr "Перезавантажити систему"
 
-#: src/pages/Main.qml:362
+#: src/pages/Main.qml:361
 msgid "This will reboot the system."
 msgstr "Систему буде перезавантажено."
 
-#: src/pages/Main.qml:367
+#: src/pages/Main.qml:366
 msgid "Reboot"
 msgstr "Перезавантажити"
 
-#: src/pages/Main.qml:373 src/pages/Main.qml:450
+#: src/pages/Main.qml:372 src/pages/Main.qml:449
 #: src/pages/rebase_page/RebasePage.qml:200
 msgid "Cancel"
 msgstr "Скасувати"
 
-#: src/pages/Main.qml:390
+#: src/pages/Main.qml:389
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
@@ -303,19 +296,19 @@ msgstr ""
 "Не вдалося перезавантажити систему. Щоб застосувати зміни, перезавантажте її "
 "через системне меню."
 
-#: src/pages/Main.qml:396
+#: src/pages/Main.qml:395
 msgid "Exit Application"
 msgstr "Вийти із застосунку"
 
-#: src/pages/Main.qml:403
+#: src/pages/Main.qml:402
 msgid "You must reboot to apply system updates."
 msgstr "Щоб застосувати оновлення, перезавантажте систему."
 
-#: src/pages/Main.qml:403
+#: src/pages/Main.qml:402
 msgid "No command is running, you may exit safely."
 msgstr "Жодної команди не запущено, можете безпечно вийти."
 
-#: src/pages/Main.qml:406
+#: src/pages/Main.qml:405
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
@@ -323,7 +316,7 @@ msgstr ""
 "Не варто виходити із застосунку до завершення поточної команди. Якщо вийти "
 "зарано, це може зламати вашу систему."
 
-#: src/pages/Main.qml:408
+#: src/pages/Main.qml:407
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
@@ -331,11 +324,11 @@ msgstr ""
 "Якщо вийти із застосунку до завершення поточної команди, команда може не "
 "застосувати зміни."
 
-#: src/pages/Main.qml:418
+#: src/pages/Main.qml:417
 msgid "Do not show this again"
 msgstr "Більше не показувати"
 
-#: src/pages/Main.qml:443
+#: src/pages/Main.qml:442
 msgctxt "dialog to exit the application"
 msgid "Exit"
 msgstr "Вийти"
@@ -384,10 +377,11 @@ msgstr ""
 
 #: src/pages/other_utils/FCLayeredPackages.qml:88
 #: src/pages/rebase_page/RebasePage.qml:63
+#, fuzzy
 msgid ""
 "Certain features, such as managing layered packages and rebasing, require "
-"your password and are only available in desktop mode. Please open Bazzite "
-"Updater in desktop mode to access these features."
+"your password and are only available in desktop mode. Please open %1 in "
+"desktop mode to access these features."
 msgstr ""
 "Деякі функції, як-от керування накладеними пакунками й перебазування, "
 "потребують пароля й доступні лише в режимі робочого столу. Відкрийте Центр "
@@ -483,23 +477,27 @@ msgid "General Utilities"
 msgstr "Загальні інструменти"
 
 #: src/pages/other_utils/OtherUtils.qml:142
-msgid "Add Bazzite Updater to your Steam library"
+#, fuzzy
+msgid "Add %1 to your Steam library"
 msgstr "Додати Центр оновлень Bazzite до бібліотеки Steam"
 
 #: src/pages/other_utils/OtherUtils.qml:143
+#, fuzzy
 msgid ""
-"You will need to restart Steam if it is running for Bazzite Updater to "
-"appear in your library."
+"You will need to restart Steam if it is running for %1 to appear in your "
+"library."
 msgstr ""
 "Якщо Steam запущено, його потрібно буде перезапустити, щоб Центр оновлень "
 "Bazzite з'явився у вашій бібліотеці."
 
 #: src/pages/other_utils/OtherUtils.qml:151
-msgid "Adding Bazzite Updater to Steam Failed."
+#, fuzzy
+msgid "Adding %1 to Steam Failed."
 msgstr "Не вдалося додати Центр оновлень Bazzite до Steam."
 
 #: src/pages/other_utils/OtherUtils.qml:153
-msgid "Adding Bazzite Updater to Steam Succeeded!"
+#, fuzzy
+msgid "Adding %1 to Steam Succeeded!"
 msgstr "Центр оновлень Bazzite успішно додано до Steam!"
 
 #: src/pages/other_utils/OtherUtils.qml:167
@@ -843,6 +841,24 @@ msgid_plural "%1 Layered packages"
 msgstr[0] "%1 накладений пакунок"
 msgstr[1] "%1 накладені пакунки"
 msgstr[2] "%1 накладених пакунків"
+
+#, fuzzy
+#~ msgctxt "About <configured name for Bazzite Updater>"
+#~ msgid "About %1"
+#~ msgstr "Про %1"
+
+#~ msgid "Bazzite Updater"
+#~ msgstr "Центр оновлень Bazzite"
+
+#~ msgctxt "@title:window"
+#~ msgid "Bazzite Updater"
+#~ msgstr "Центр оновлень Bazzite"
+
+#~ msgid "About Bazzite Updater"
+#~ msgstr "Про Центр оновлень Bazzite"
+
+#~ msgid "Updating and rebasing utility for Bazzite"
+#~ msgstr "Інструмент оновлення та перебазування для Bazzite"
 
 #~ msgid "January"
 #~ msgstr "Січень"

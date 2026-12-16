@@ -17,7 +17,7 @@ ListModel {
 
     // Input a list of [atom, rss1, rss2], output the correct option
     function chooseType(options: list<string>): string {
-        const feedType = AppConfig.ini.General?.rssFeedType;
+        const feedType = AppConfig.rssFeedType;
         if (feedType === "atom")
             return options[0];
         if (feedType === "rss1")
@@ -29,7 +29,7 @@ ListModel {
     property XmlListModel _xmlModel: XmlListModel {
         id: xmlModel
 
-        source: AppConfig.ini.General?.rssFeed
+        source: AppConfig.rssFeed
         query: root.chooseType(["/feed/entry", "/RDF/item", "/rss/channel/item"])
 
         XmlListModelRole {

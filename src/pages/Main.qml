@@ -29,9 +29,8 @@ StatefulApp.StatefulWindow {
     readonly property bool controllableNav: Gamepad.state !== Gamepad.Inactive
     readonly property var focusReason: root.controllableNav ? Qt.TabFocusReason : Qt.OtherFocusReason
 
-    title: i18nc("@title:window", "Bazzite Updater")
-
-    windowName: "Bazzite Updater"
+    title: AppConfig.appName
+    windowName: title
 
     minimumWidth: Kirigami.Units.gridUnit * 20
     minimumHeight: Kirigami.Units.gridUnit * 20
@@ -269,7 +268,7 @@ StatefulApp.StatefulWindow {
                 onTriggered: root.pageStack.initialPage = Qt.resolvedUrl("OtherUtils.qml")
             },
             Kirigami.Action {
-                enabled: AppConfig.ini.Rebase?.enabled === "true"
+                enabled: AppConfig.rebaseEnabled
                 visible: enabled
 
                 text: i18n("Rebase Helper")
@@ -281,7 +280,7 @@ StatefulApp.StatefulWindow {
                 onTriggered: root.pageStack.initialPage = Qt.resolvedUrl("RebasePage.qml")
             },
             Kirigami.Action {
-                enabled: (AppConfig.ini.General?.rssFeed ?? "") !== ""
+                enabled: AppConfig.rssFeed !== ""
                 visible: enabled
 
                 text: i18n("Announcements")
@@ -314,7 +313,7 @@ StatefulApp.StatefulWindow {
                 onTriggered: root.pageStack.initialPage = Qt.resolvedUrl("AboutDataOS.qml")
             },
             Kirigami.Action {
-                text: i18n("About Bazzite Updater")
+                text: i18nc("About <configured name for this application>", "About %1", root.title)
                 icon.name: "help-about-symbolic"
 
                 checkable: true
@@ -396,13 +395,13 @@ StatefulApp.StatefulWindow {
         titleStart: i18n("Exit Application")
         standardButtons: Kirigami.Dialog.NoButton
 
-        acceptEnabled: AppConfig.ini.Commands?.allowEarlyExit === "true" || !AppState.commandRunning
+        acceptEnabled: AppConfig.allowEarlyExit || !AppState.commandRunning
 
         subtitle: {
             if (!AppState.commandRunning)
                 return root.rebootNeeded ? i18n("You must reboot to apply system updates.") : i18n("No command is running, you may exit safely.");
 
-            if (AppConfig.ini.Commands?.allowEarlyExit !== "true")
+            if (!AppConfig.allowEarlyExit)
                 return i18n("You should not exit the application until the running command completes. If you exit early, it may break your system.");
             else
                 return i18n("If you exit the application before the running command completes, it may not apply its changes.");

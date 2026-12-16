@@ -24,7 +24,7 @@ Kirigami.Page {
             id: updateAction
             text: i18n("Start update") + GP.Labels.spacer + GP.Labels.primary
             shortcut: "Return"
-            enabled: AppState.allowCommands && !SystemUpdateBackend.blockUpdate && (AppConfig.ini.Commands?.systemUpdateCommand || "")
+            enabled: AppState.allowCommands && !SystemUpdateBackend.blockUpdate && AppConfig.systemUpdateCommand
 
             onTriggered: {
                 sessionStorage.mainText = i18n("System Updating");
@@ -228,7 +228,7 @@ Kirigami.Page {
 
             FC.FormTextDelegate {
                 id: errorUpdateNotFound
-                visible: !(AppConfig.ini.Commands?.systemUpdateCommand || "")
+                visible: !AppConfig.systemUpdateCommand
                 enabled: visible
                 text: i18n("The System Update command is not defined.")
                 description: i18n("Make sure the config file (/etc/bazzite-updater/config.ini) is present.")
@@ -311,7 +311,7 @@ Kirigami.Page {
         readonly property int __layeredCount: __img.layeredPackages?.length || 0
 
         includeAtStart: {
-            const list = ["Bazzite Updater %1".arg(ApplicationVersion)];
+            const list = ["%1 %2".arg(AppConfig.appName).arg(ApplicationVersion)];
 
             if (RebaseModel.currentImage.name && RebaseModel.currentImage.currentTag)
                 list.push(`${RebaseModel.currentImage.name}:${RebaseModel.currentImage.currentTag}`);
