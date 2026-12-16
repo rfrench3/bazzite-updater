@@ -1,5 +1,5 @@
 <RCC version="1.0">
     <qresource prefix="/">
-        <file alias="fallbackLogo">resources/Tux.png</file>
+        <file alias="fallbackLogo">../io.github.rfrench3.bazzite-updater.svg</file>
     </qresource>
 </RCC>
