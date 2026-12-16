@@ -1,4 +1,8 @@
+// SPDX-FileCopyrightText: 2026 Robert French <frenchrobertm@outlook.com>
+// SPDX-License-Identifier: GPL-2.0-or-later
+
 #include "data.h"
+#include <KAboutData>
 #include <qchar.h>
 #include <qcontainerfwd.h>
 #include <qjsonobject.h>
@@ -308,9 +312,25 @@ void AppData::loadAboutDataOs(const QJsonObject &osRelease)
                 aboutDataOs.insert(u"version"_s, u"Unknown version"_s);
         }
 
-        if (aboutDataOs[u"license"_s].toString() == u"@Apache-2.0@"_s) {
-            // TODO: insert the entire apache 2.0 license
-            aboutDataOs[u"license"_s] = u"https://www.apache.org/licenses/LICENSE-2.0.txt"_s;
+        // fill licenses
+        if (aboutDataOs.contains(u"licenses"_s) && aboutDataOs[u"licenses"_s].isArray()) {
+            QJsonArray licenses = aboutDataOs[u"licenses"_s].toArray();
+            for (QJsonValueRef license : licenses) {
+                QJsonObject licenseObj = license.toObject();
+
+                const QString spdx = licenseObj[u"spdx"_s].toString();
+                if (spdx.isEmpty())
+                    continue;
+
+                const KAboutLicense kLicense = KAboutLicense::byKeyword(spdx);
+                if (kLicense.key() == KAboutLicense::Unknown || kLicense.key() == KAboutLicense::Custom)
+                    continue;
+
+                licenseObj[u"name"_s] = kLicense.name(KAboutLicense::FullName);
+                licenseObj[u"text"_s] = kLicense.text();
+                license = licenseObj;
+            }
+            aboutDataOs.insert(u"licenses"_s, licenses);
         }
 
         // If the desired icon does not exist, allow QML to fallback to qrc:/fallbackIcon
