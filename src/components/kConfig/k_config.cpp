@@ -4,17 +4,21 @@
 #include "k_config.h"
 #include "data.h"
 #include <KConfigGroup>
+#include <KDesktopFile>
 #include <KSharedConfig>
 #include <QFile>
 #include <QFileInfo>
+#include <QGuiApplication>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QLoggingCategory>
+#include <QStandardPaths>
 
 AppConfig::AppConfig()
 {
     loadIni();
     loadRebaseTargets();
+    loadAppName();
 }
 
 void AppConfig::loadIni()
@@ -50,6 +54,27 @@ void AppConfig::loadRebaseTargets()
 
     QJsonDocument doc = QJsonDocument::fromJson(rebaseFile.readAll());
     rebaseTargets = doc.array().toVariantList();
+}
+
+void AppConfig::loadAppName()
+{
+    m_appName = u"System Updater"_s;
+
+    QString desktopFile = QGuiApplication::desktopFileName();
+    if (desktopFile.isEmpty())
+        return;
+
+    if (!desktopFile.endsWith(u".desktop"_s))
+        desktopFile += u".desktop"_s;
+
+    const QString path = QStandardPaths::locate(QStandardPaths::ApplicationsLocation, desktopFile);
+    if (path.isEmpty())
+        return;
+
+    KDesktopFile file(path);
+    const QString name = file.readName();
+    if (!name.isEmpty())
+        m_appName = name;
 }
 
 QString AppConfig::getValue(const QString &group, const QString &key, const QString &fallback) const

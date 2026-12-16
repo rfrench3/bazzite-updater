@@ -16,15 +16,15 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Gtranslator 51.0\n"
 
-#: src/main.cpp:101
+#: src/main.cpp:102
 msgid "Application for updating and managing your system"
 msgstr ""
 
-#: src/main.cpp:103
+#: src/main.cpp:104
 msgid "© 2025-2026 Robert French"
 msgstr "© 2025-2026 Robert French"
 
-#: src/main.cpp:104
+#: src/main.cpp:105
 msgid ""
 "This application can be used through a controller or keyboard to perform "
 "various update-related system tasks!"

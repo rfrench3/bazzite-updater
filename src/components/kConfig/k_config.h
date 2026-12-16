@@ -36,9 +36,10 @@ public:
 
     Q_PROPERTY(QVariantList rebaseTargets MEMBER rebaseTargets CONSTANT)
 
+    Q_PROPERTY(QString appName READ appName CONSTANT)
+
     Q_PROPERTY(QString rssFeedType READ rssFeedType CONSTANT)
     Q_PROPERTY(QString rssFeed READ rssFeed CONSTANT)
-    Q_PROPERTY(QString appName READ appName CONSTANT)
     Q_PROPERTY(bool allowEarlyExit READ allowEarlyExit CONSTANT)
     Q_PROPERTY(QString systemUpdateCommand READ systemUpdateCommand CONSTANT)
     Q_PROPERTY(QString systemRollbackCommand READ systemRollbackCommand CONSTANT)
@@ -46,7 +47,10 @@ public:
 
     QVariantList rebaseTargets;
 
-    QString getValue(const QString &group, const QString &key, const QString &fallback = QString()) const;
+    QString appName() const
+    { // sourced from the .desktop file
+        return m_appName;
+    }
 
     QString rssFeedType() const
     {
@@ -55,10 +59,6 @@ public:
     QString rssFeed() const
     {
         return getValue(u"General"_s, u"rssFeed"_s);
-    }
-    QString appName() const
-    {
-        return getValue(u"General"_s, u"appName"_s, u"System Updater"_s);
     }
     bool allowEarlyExit() const
     {
@@ -78,10 +78,13 @@ public:
     }
 
 private:
+    QString getValue(const QString &group, const QString &key, const QString &fallback = QString()) const;
     void loadIni();
     void loadRebaseTargets();
+    void loadAppName();
 
     QVariantMap m_ini;
+    QString m_appName;
 };
 
 inline AppConfig *appConfig()

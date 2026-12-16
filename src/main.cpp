@@ -92,6 +92,7 @@ int main(int argc, char *argv[])
     setup_theming();
 
     const QString FULL_APP_DOMAIN = u"io.github.rfrench3.bazzite-updater"_s;
+    QGuiApplication::setDesktopFileName(FULL_APP_DOMAIN); // must be set before appConfig() is called
     KLocalizedString::setApplicationDomain("bazzite-updater");
     QCoreApplication::setOrganizationName(u"UniversalBlue"_s);
 
