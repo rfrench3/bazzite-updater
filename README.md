@@ -60,6 +60,25 @@ systemUpdateCommand=pkexec pacman -Syu --noconfirm
 ; systemRollbackCommand=
 ```
 
+Note that a lot of the handling to present errors to users expects the command's
+output in the following json format, though without it only these features will stop working.
+Until issue #92 is resolved, I recommend the following format:
+```json
+level = enum (INFO, DEBUG, WARN, ERROR)
+msg = string
+module = string
+status = enum (starting, running, finished)
+exit_code = int
+output = string
+
+
+
+module starting:  {"level":"INFO","msg":"","module":"<system/brew/flatpak/etc>","status":"starting","output":"Starting <system/brew/flatpak/etc> module."}
+module running:   {"level":"INFO","msg":"","module":"<system/brew/flatpak/etc>","status":"running","output":"<the normal command output>"}
+module finished:  {"level":"INFO","msg":"","module":"<system/brew/flatpak/etc>","status":"finished","exit_code":<exit code integer>,"output":"<system/brew/flatpak/etc> module has completed/failed/etc."}
+```
+
+
 If you remove a line from the config, it will hide relevant sections of the UI or properly show that the feature is not available.
 
 <p>Preferences that only affect the interface, like the reboot reminder shown on exit, are in the app's <b>Settings</b> page and get stored in <code>~/.config/bazzite-updaterrc</code>. Commands are never read from the home directory.</p>
