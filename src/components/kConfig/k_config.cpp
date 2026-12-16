@@ -3,76 +3,63 @@
 
 #include "k_config.h"
 #include "data.h"
-#include <cassert>
-#include <kconfiggroup.h>
-#include <ksharedconfig.h>
-#include <qcontainerfwd.h>
-#include <qdir.h>
-#include <qevent.h>
-#include <qjsonarray.h>
-#include <qjsondocument.h>
-#include <qjsonobject.h>
-#include <qjsonvalue.h>
-#include <qlogging.h>
-#include <qobject.h>
-#include <qstringview.h>
-#include <qtenvironmentvariables.h>
-#include <qvariant.h>
+#include <KConfigGroup>
+#include <KSharedConfig>
+#include <QFile>
+#include <QFileInfo>
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <QLoggingCategory>
 
 AppConfig::AppConfig()
 {
-    QFile rebaseFile(findConfigFile(u"bazzite-updater/rebase-targets.json"_s));
-    if (!rebaseFile.open(QIODevice::ReadOnly | QIODevice::Text)) {
-        qWarning() << "Failed to open rebase-targets.json";
-    } else {
-        auto file = rebaseFile.readAll();
-        QJsonDocument doc = QJsonDocument::fromJson(file);
-        rebaseTargets = doc.array().toVariantList();
-        rebaseFile.close();
-    }
+    loadIni();
+    loadRebaseTargets();
 }
 
-namespace SingletonInternals
+void AppConfig::loadIni()
 {
-
-ConfigIni::ConfigIni()
-{
-    auto filepath = findConfigFile(u"bazzite-updater/config.ini"_s);
-    auto base_path = QFileInfo(filepath).absolutePath();
+    const QString filepath = findConfigFile(u"bazzite-updater/config.ini"_s);
+    const QString basePath = QFileInfo(filepath).absolutePath();
 
     KSharedConfigPtr config = KSharedConfig::openConfig(filepath, KConfig::SimpleConfig);
 
     for (const QString &group : config->groupList()) {
-        auto map = config->entryMap(group);
-
+        const auto map = config->entryMap(group);
         QVariantMap groupMap;
 
         for (auto it = map.constBegin(); it != map.constEnd(); ++it) {
-            const QString key = it.key();
             QString val = it.value();
-
-            // convert relative paths to absolute form
-            if (val.startsWith(u"./"_s))
-                val = base_path + val.mid(1);
-
-            groupMap.insert(key, val);
+            if (val.startsWith(u"./"_s)) {
+                val = basePath + val.mid(1);
+            }
+            groupMap.insert(it.key(), val);
         }
 
-        ini.insert(group, groupMap);
+        m_ini.insert(group, groupMap);
     }
 }
 
-QString VarMapPlus::getValue(const QString &group, const QString &key, const QString &fallback)
+void AppConfig::loadRebaseTargets()
 {
-    if (!configIni.contains(group))
-        return fallback;
+    QFile rebaseFile(findConfigFile(u"bazzite-updater/rebase-targets.json"_s));
+    if (!rebaseFile.open(QIODevice::ReadOnly | QIODevice::Text)) {
+        qWarning() << "Failed to open rebase-targets.json";
+        return;
+    }
 
-    auto groupMap = configIni.value(group).toMap();
-
-    if (!groupMap.contains(key))
-        return fallback;
-
-    return groupMap.value(key).toString();
+    QJsonDocument doc = QJsonDocument::fromJson(rebaseFile.readAll());
+    rebaseTargets = doc.array().toVariantList();
 }
 
+QString AppConfig::getValue(const QString &group, const QString &key, const QString &fallback) const
+{
+    const auto groupIt = m_ini.constFind(group);
+    if (groupIt == m_ini.constEnd()) {
+        return fallback;
+    }
+
+    const QVariantMap groupMap = groupIt.value().toMap();
+    const auto keyIt = groupMap.constFind(key);
+    return keyIt != groupMap.constEnd() ? keyIt.value().toString() : fallback;
 }

@@ -3,59 +3,13 @@
 
 #pragma once
 
-#include <KConfig>
-#include <kaboutdata.h>
-#include <kconfig.h>
-#include <ksharedconfig.h>
-#include <qcontainerfwd.h>
-#include <qfile.h>
-#include <qjsengine.h>
-#include <qjsonobject.h>
-#include <qobject.h>
-#include <qqmlengine.h>
-#include <qqmlintegration.h>
-#include <qstringview.h>
-#include <qtclasshelpermacros.h>
-#include <qtmetamacros.h>
-#include <qtpreprocessorsupport.h>
+#include <QObject>
+#include <QQmlEngine>
+#include <QVariantList>
+#include <QVariantMap>
 
 using namespace Qt::Literals::StringLiterals;
 
-namespace SingletonInternals
-{
-
-class VarMapPlus : public QVariantMap
-{
-public:
-    // much more convenient for C++
-    static QString getValue(const QString &group, const QString &key, const QString &fallback = QString());
-};
-
-struct ConfigIni {
-    static ConfigIni &instance()
-    {
-        static ConfigIni s;
-        return s;
-    } // instance
-
-    ConfigIni(const ConfigIni &) = delete;
-    ConfigIni &operator=(const ConfigIni &) = delete;
-
-private:
-    ConfigIni();
-    ~ConfigIni()
-    {
-    }
-
-public:
-    VarMapPlus ini;
-};
-
-}
-
-inline SingletonInternals::VarMapPlus configIni = SingletonInternals::ConfigIni::instance().ini;
-
-// TODO: Instead of using QVariantMap and QVariantList, enforce the present data and default values with strict types
 class AppConfig : public QObject
 {
     Q_OBJECT
@@ -65,7 +19,7 @@ class AppConfig : public QObject
     Q_DISABLE_COPY_MOVE(AppConfig)
     AppConfig();
 
-public: // singleton methods
+public:
     static AppConfig *instance()
     {
         static AppConfig *s_instance = new AppConfig();
@@ -80,16 +34,60 @@ public: // singleton methods
         return instancePtr;
     }
 
-public:
     Q_PROPERTY(QVariantList rebaseTargets MEMBER rebaseTargets CONSTANT)
-    Q_PROPERTY(QVariantMap ini READ config CONSTANT)
+    Q_PROPERTY(QVariantMap ini READ config CONSTANT) // prefer the below properties directly
+
+    Q_PROPERTY(QString rssFeedType READ rssFeedType CONSTANT)
+    Q_PROPERTY(QString rssFeed READ rssFeed CONSTANT)
+    Q_PROPERTY(QString appName READ appName CONSTANT)
+    Q_PROPERTY(bool allowEarlyExit READ allowEarlyExit CONSTANT)
+    Q_PROPERTY(QString systemUpdateCommand READ systemUpdateCommand CONSTANT)
+    Q_PROPERTY(QString systemRollbackCommand READ systemRollbackCommand CONSTANT)
+    Q_PROPERTY(bool rebaseEnabled READ rebaseEnabled CONSTANT)
 
     QVariantList rebaseTargets;
 
     QVariantMap config() const
     {
-        return configIni;
+        return m_ini;
     }
+
+    QString getValue(const QString &group, const QString &key, const QString &fallback = QString()) const;
+
+    QString rssFeedType() const
+    {
+        return getValue(u"General"_s, u"rssFeedType"_s, u"atom"_s);
+    }
+    QString rssFeed() const
+    {
+        return getValue(u"General"_s, u"rssFeed"_s);
+    }
+    QString appName() const
+    {
+        return getValue(u"General"_s, u"appName"_s, u"System Updater"_s);
+    }
+    bool allowEarlyExit() const
+    {
+        return QVariant(getValue(u"Commands"_s, u"allowEarlyExit"_s, u"false"_s)).toBool();
+    }
+    QString systemUpdateCommand() const
+    {
+        return getValue(u"Commands"_s, u"systemUpdateCommand"_s);
+    }
+    QString systemRollbackCommand() const
+    {
+        return getValue(u"Commands"_s, u"systemRollbackCommand"_s);
+    }
+    bool rebaseEnabled() const
+    {
+        return QVariant(getValue(u"Rebase"_s, u"enabled"_s, u"false"_s)).toBool();
+    }
+
+private:
+    void loadIni();
+    void loadRebaseTargets();
+
+    QVariantMap m_ini;
 };
 
 inline AppConfig *appConfig()
