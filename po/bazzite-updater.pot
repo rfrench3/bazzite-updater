@@ -222,8 +222,8 @@ msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr ""
 
-#: src/pages/Main.qml:250 src/pages/system_update/SystemUpdate.qml:20
-#: src/pages/system_update/SystemUpdate.qml:134
+#: src/pages/Main.qml:250 src/pages/system_update/SystemUpdate.qml:21
+#: src/pages/system_update/SystemUpdate.qml:122
 msgid "System Update"
 msgstr ""
 
@@ -367,7 +367,7 @@ msgstr ""
 
 #: src/pages/other_utils/OtherUtils.qml:23
 #: src/pages/rebase_page/RebasePage.qml:36
-#: src/pages/system_update/SystemUpdate.qml:68
+#: src/pages/system_update/SystemUpdate.qml:69
 msgid "Toggle Console"
 msgstr ""
 
@@ -401,7 +401,7 @@ msgstr ""
 #: src/pages/other_utils/OtherUtils.qml:96
 #: src/pages/other_utils/OtherUtils.qml:115
 #: src/pages/other_utils/OtherUtils.qml:151
-#: src/pages/system_update/SystemUpdate.qml:38
+#: src/pages/system_update/SystemUpdate.qml:39
 msgid "Open console"
 msgstr ""
 
@@ -702,77 +702,77 @@ msgstr ""
 msgid "Enable the system rebase page"
 msgstr ""
 
-#: src/pages/system_update/SystemUpdate.qml:25
-msgid "Start update"
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:30
-msgid "System Updating"
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:32
-msgid "Update Started"
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:36
-msgid "Update Failed."
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:38
-msgid "Update Failed. Check console for more details."
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:46
-msgid "Update Succeeded!"
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:48
-msgid "System Updated!"
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:54
-msgid "You must reboot to apply changes."
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:56
-msgid "No reboot necessary."
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:91
-msgid "Update Error"
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:97
-msgid "Ok"
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:147
-msgid "Click to update System Image and Software"
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:190
-msgctxt "label, last update to the system."
-msgid "Last Update"
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:192
-msgid "Right now!"
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:233
-msgid "The System Update command is not defined."
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:234
-msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
-msgstr ""
-
-#: src/pages/system_update/SystemUpdate.qml:252
+#: src/pages/system_update/StorageFooter.qml:28
 msgctxt "progress bar displaying used storage space vs total available space"
 msgid "System Drive Used (%1)"
 msgstr ""
 
-#: src/pages/system_update/SystemUpdate.qml:322
+#: src/pages/system_update/SystemUpdate.qml:26
+msgid "Start update"
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:31
+msgid "System Updating"
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:33
+msgid "Update Started"
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:37
+msgid "Update Failed."
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:39
+msgid "Update Failed. Check console for more details."
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:47
+msgid "Update Succeeded!"
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:49
+msgid "System Updated!"
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:55
+msgid "You must reboot to apply changes."
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:57
+msgid "No reboot necessary."
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:92
+msgid "Update Error"
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:98
+msgid "Ok"
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:163
+msgid "Click to update System Image and Software"
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:172
+msgctxt "label, last update to the system."
+msgid "Last Update"
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:174
+msgid "Right now!"
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:211
+msgid "The System Update command is not defined."
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:212
+msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
+msgstr ""
+
+#: src/pages/system_update/SystemUpdate.qml:362
 msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] ""

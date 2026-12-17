@@ -234,8 +234,8 @@ msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "À propos de %1"
 
-#: src/pages/Main.qml:250 src/pages/system_update/SystemUpdate.qml:20
-#: src/pages/system_update/SystemUpdate.qml:134
+#: src/pages/Main.qml:250 src/pages/system_update/SystemUpdate.qml:21
+#: src/pages/system_update/SystemUpdate.qml:122
 msgid "System Update"
 msgstr "Mises à jour système"
 
@@ -400,7 +400,7 @@ msgstr "Enlever les paquets sélectionnés"
 
 #: src/pages/other_utils/OtherUtils.qml:23
 #: src/pages/rebase_page/RebasePage.qml:36
-#: src/pages/system_update/SystemUpdate.qml:68
+#: src/pages/system_update/SystemUpdate.qml:69
 msgid "Toggle Console"
 msgstr "Afficher/masquer la console"
 
@@ -436,7 +436,7 @@ msgstr "Échec du retour arrière."
 #: src/pages/other_utils/OtherUtils.qml:96
 #: src/pages/other_utils/OtherUtils.qml:115
 #: src/pages/other_utils/OtherUtils.qml:151
-#: src/pages/system_update/SystemUpdate.qml:38
+#: src/pages/system_update/SystemUpdate.qml:39
 msgid "Open console"
 msgstr "Ouvrir la console"
 
@@ -771,79 +771,79 @@ msgstr "Flux RSS de liste des changements "
 msgid "Enable the system rebase page"
 msgstr "Activer la page de rebase du système"
 
-#: src/pages/system_update/SystemUpdate.qml:25
+#: src/pages/system_update/StorageFooter.qml:28
+msgctxt "progress bar displaying used storage space vs total available space"
+msgid "System Drive Used (%1)"
+msgstr "Lecteur système utilisé (%1)"
+
+#: src/pages/system_update/SystemUpdate.qml:26
 msgid "Start update"
 msgstr "Démarrer la mise à jour"
 
-#: src/pages/system_update/SystemUpdate.qml:30
+#: src/pages/system_update/SystemUpdate.qml:31
 msgid "System Updating"
 msgstr "Mise à jour en cours"
 
-#: src/pages/system_update/SystemUpdate.qml:32
+#: src/pages/system_update/SystemUpdate.qml:33
 msgid "Update Started"
 msgstr "Début de la mise à jour"
 
-#: src/pages/system_update/SystemUpdate.qml:36
+#: src/pages/system_update/SystemUpdate.qml:37
 msgid "Update Failed."
 msgstr "La mise à jour a échouée."
 
-#: src/pages/system_update/SystemUpdate.qml:38
+#: src/pages/system_update/SystemUpdate.qml:39
 msgid "Update Failed. Check console for more details."
 msgstr "Échec de la mise à jour. Consultez la console pour plus de détails."
 
-#: src/pages/system_update/SystemUpdate.qml:46
+#: src/pages/system_update/SystemUpdate.qml:47
 msgid "Update Succeeded!"
 msgstr "Mise à jour réussie !"
 
-#: src/pages/system_update/SystemUpdate.qml:48
+#: src/pages/system_update/SystemUpdate.qml:49
 msgid "System Updated!"
 msgstr "Système mis à jour !"
 
-#: src/pages/system_update/SystemUpdate.qml:54
+#: src/pages/system_update/SystemUpdate.qml:55
 msgid "You must reboot to apply changes."
 msgstr "Un redémarrage est nécessaire pour appliquer les changements."
 
-#: src/pages/system_update/SystemUpdate.qml:56
+#: src/pages/system_update/SystemUpdate.qml:57
 msgid "No reboot necessary."
 msgstr "Aucun redémarrage nécessaire."
 
-#: src/pages/system_update/SystemUpdate.qml:91
+#: src/pages/system_update/SystemUpdate.qml:92
 msgid "Update Error"
 msgstr "Erreur de mise à jour"
 
-#: src/pages/system_update/SystemUpdate.qml:97
+#: src/pages/system_update/SystemUpdate.qml:98
 msgid "Ok"
 msgstr "Ok"
 
-#: src/pages/system_update/SystemUpdate.qml:147
+#: src/pages/system_update/SystemUpdate.qml:163
 msgid "Click to update System Image and Software"
 msgstr "Mettre à jour l'image système et les logiciels"
 
-#: src/pages/system_update/SystemUpdate.qml:190
+#: src/pages/system_update/SystemUpdate.qml:172
 msgctxt "label, last update to the system."
 msgid "Last Update"
 msgstr "Dernière mise à jour"
 
-#: src/pages/system_update/SystemUpdate.qml:192
+#: src/pages/system_update/SystemUpdate.qml:174
 msgid "Right now!"
 msgstr "Maintenant !"
 
-#: src/pages/system_update/SystemUpdate.qml:233
+#: src/pages/system_update/SystemUpdate.qml:211
 msgid "The System Update command is not defined."
 msgstr "La commande de mise à jour système n'est pas définie."
 
-#: src/pages/system_update/SystemUpdate.qml:234
+#: src/pages/system_update/SystemUpdate.qml:212
 msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
 msgstr ""
 "Veuillez vérifier que le fichier de configuration (/etc/bazzite-updater/"
 "config.ini) est présent."
 
-#: src/pages/system_update/SystemUpdate.qml:252
-msgctxt "progress bar displaying used storage space vs total available space"
-msgid "System Drive Used (%1)"
-msgstr "Lecteur système utilisé (%1)"
-
-#: src/pages/system_update/SystemUpdate.qml:322
+#: src/pages/system_update/SystemUpdate.qml:362
 msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] "%1 paquet superposé"
