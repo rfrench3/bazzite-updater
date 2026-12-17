@@ -56,6 +56,7 @@ ecm_target_qml_sources(bazzite-updater
     ${PG_DIR}/Main.qml
     ${PG_DIR}/system_update/SystemUpdate.qml
     ${PG_DIR}/system_update/UpdateSteps.qml
+    ${PG_DIR}/system_update/StorageFooter.qml
     ${PG_DIR}/other_utils/OtherUtils.qml
     ${PG_DIR}/rss_feed/RssPage.qml
     ${PG_DIR}/rss_feed/FCRssDelegate.qml
