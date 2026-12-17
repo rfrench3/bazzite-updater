@@ -154,66 +154,13 @@ msgstr "Встановлено драйвер nvidia."
 msgid "You currently have nvidia-open installed."
 msgstr "Встановлено драйвер nvidia-open."
 
-#: src/components/customFormcards/FCSystemInfo.qml:124
+#: src/components/customFormcards/FCSystemInfo.qml:129
 msgid "Display less information"
 msgstr "Показати менше інформації"
 
-#: src/components/customFormcards/FCSystemInfo.qml:124
+#: src/components/customFormcards/FCSystemInfo.qml:129
 msgid "Display more information"
 msgstr "Показати більше інформації"
-
-#: src/components/customFormcards/FCSystemInfo.qml:127
-#: src/components/customFormcards/FCSystemInfo.qml:134
-#: src/components/customFormcards/FCSystemInfo.qml:141
-#: src/components/customFormcards/FCSystemInfo.qml:148
-#: src/components/customFormcards/FCSystemInfo.qml:155
-#: src/components/customFormcards/FCSystemInfo.qml:162
-#: src/components/customFormcards/FCSystemInfo.qml:169
-#: src/components/customFormcards/FCSystemInfo.qml:176
-#: src/components/customFormcards/FCSystemInfo.qml:183
-#: src/components/customFormcards/FCSystemInfo.qml:190
-msgid "loading..."
-msgstr "завантаження…"
-
-#: src/components/customFormcards/FCSystemInfo.qml:128
-msgid "Image"
-msgstr "Образ"
-
-#: src/components/customFormcards/FCSystemInfo.qml:135
-msgid "Vendor"
-msgstr "Постачальник"
-
-#: src/components/customFormcards/FCSystemInfo.qml:142
-msgid "Ref"
-msgstr "Джерело"
-
-#: src/components/customFormcards/FCSystemInfo.qml:149
-msgid "Tag"
-msgstr "Тег"
-
-#: src/components/customFormcards/FCSystemInfo.qml:156
-msgid "Branch"
-msgstr "Гілка"
-
-#: src/components/customFormcards/FCSystemInfo.qml:163
-msgid "Base Name"
-msgstr "Назва основи"
-
-#: src/components/customFormcards/FCSystemInfo.qml:170
-msgid "Fedora Version"
-msgstr "Версія Fedora"
-
-#: src/components/customFormcards/FCSystemInfo.qml:177
-msgid "Version"
-msgstr "Версія"
-
-#: src/components/customFormcards/FCSystemInfo.qml:184
-msgid "Version (Pretty)"
-msgstr "Версія (повна)"
-
-#: src/components/customFormcards/FCSystemInfo.qml:191
-msgid "Release Date"
-msgstr "Дата випуску"
 
 # Використовується у стрічці новин
 #: src/components/customFormcards/FormCardCollapsible.qml:42
@@ -841,6 +788,39 @@ msgid_plural "%1 Layered packages"
 msgstr[0] "%1 накладений пакунок"
 msgstr[1] "%1 накладені пакунки"
 msgstr[2] "%1 накладених пакунків"
+
+#~ msgid "loading..."
+#~ msgstr "завантаження…"
+
+#~ msgid "Image"
+#~ msgstr "Образ"
+
+#~ msgid "Vendor"
+#~ msgstr "Постачальник"
+
+#~ msgid "Ref"
+#~ msgstr "Джерело"
+
+#~ msgid "Tag"
+#~ msgstr "Тег"
+
+#~ msgid "Branch"
+#~ msgstr "Гілка"
+
+#~ msgid "Base Name"
+#~ msgstr "Назва основи"
+
+#~ msgid "Fedora Version"
+#~ msgstr "Версія Fedora"
+
+#~ msgid "Version"
+#~ msgstr "Версія"
+
+#~ msgid "Version (Pretty)"
+#~ msgstr "Версія (повна)"
+
+#~ msgid "Release Date"
+#~ msgstr "Дата випуску"
 
 #, fuzzy
 #~ msgctxt "About <configured name for Bazzite Updater>"

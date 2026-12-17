@@ -198,6 +198,17 @@ public:
     Q_SIGNAL void osReleaseChanged();
     void loadOsRelease();
 
+    // /usr/share/ublue-os/image-info.json
+    Q_PROPERTY(QJsonObject ublueImageInfo READ getUblueImageInfo NOTIFY ublueImageInfoChanged)
+    QJsonObject ublueImageInfo;
+    dataStatus ublueImageInfoStatus{};
+    const QJsonObject &getUblueImageInfo() const
+    {
+        return ublueImageInfo;
+    }
+    Q_SIGNAL void ublueImageInfoChanged();
+    void loadUblueImageInfo();
+
     // partially depends on os-release, so it runs in that same thread
     Q_PROPERTY(QJsonObject aboutDataOs READ getAboutDataOs NOTIFY aboutDataOsChanged)
     QJsonObject aboutDataOs;

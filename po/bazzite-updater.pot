@@ -143,65 +143,12 @@ msgstr ""
 msgid "You currently have nvidia-open installed."
 msgstr ""
 
-#: src/components/customFormcards/FCSystemInfo.qml:124
+#: src/components/customFormcards/FCSystemInfo.qml:129
 msgid "Display less information"
 msgstr ""
 
-#: src/components/customFormcards/FCSystemInfo.qml:124
+#: src/components/customFormcards/FCSystemInfo.qml:129
 msgid "Display more information"
-msgstr ""
-
-#: src/components/customFormcards/FCSystemInfo.qml:127
-#: src/components/customFormcards/FCSystemInfo.qml:134
-#: src/components/customFormcards/FCSystemInfo.qml:141
-#: src/components/customFormcards/FCSystemInfo.qml:148
-#: src/components/customFormcards/FCSystemInfo.qml:155
-#: src/components/customFormcards/FCSystemInfo.qml:162
-#: src/components/customFormcards/FCSystemInfo.qml:169
-#: src/components/customFormcards/FCSystemInfo.qml:176
-#: src/components/customFormcards/FCSystemInfo.qml:183
-#: src/components/customFormcards/FCSystemInfo.qml:190
-msgid "loading..."
-msgstr ""
-
-#: src/components/customFormcards/FCSystemInfo.qml:128
-msgid "Image"
-msgstr ""
-
-#: src/components/customFormcards/FCSystemInfo.qml:135
-msgid "Vendor"
-msgstr ""
-
-#: src/components/customFormcards/FCSystemInfo.qml:142
-msgid "Ref"
-msgstr ""
-
-#: src/components/customFormcards/FCSystemInfo.qml:149
-msgid "Tag"
-msgstr ""
-
-#: src/components/customFormcards/FCSystemInfo.qml:156
-msgid "Branch"
-msgstr ""
-
-#: src/components/customFormcards/FCSystemInfo.qml:163
-msgid "Base Name"
-msgstr ""
-
-#: src/components/customFormcards/FCSystemInfo.qml:170
-msgid "Fedora Version"
-msgstr ""
-
-#: src/components/customFormcards/FCSystemInfo.qml:177
-msgid "Version"
-msgstr ""
-
-#: src/components/customFormcards/FCSystemInfo.qml:184
-msgid "Version (Pretty)"
-msgstr ""
-
-#: src/components/customFormcards/FCSystemInfo.qml:191
-msgid "Release Date"
 msgstr ""
 
 #: src/components/customFormcards/FormCardCollapsible.qml:42

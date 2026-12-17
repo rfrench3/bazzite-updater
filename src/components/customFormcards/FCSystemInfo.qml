@@ -114,81 +114,58 @@ Loader {
         }
 
         FormDelegateSeparatorFixed {
-            visible: detailedInfo.visible
-            below: detailedInfo.itemBelowPrev
+            visible: detailedInfoLoader.active
+            below: detailedInfoLoader.item.itemBelowPrev ?? null
         }
 
-        GPCollapsible {
-            id: detailedInfo
+        Loader {
+            id: detailedInfoLoader
+            active: AppData.ublueImageInfo.valid
+            Layout.fillWidth: true
+            
+            sourceComponent: GPCollapsible {
+                id: detailedInfo
 
-            text: expanded ? i18n("Display less information") : i18n("Display more information")
+                text: expanded ? i18n("Display less information") : i18n("Display more information")
 
-            FC.FormTextDelegate {
-                text: OtherUtilsBackend.currentImage.name || i18n("loading...")
-                description: i18n("Image")
-            }
+                Component {
+                    id: textDelegateComponent
+                    FC.FormTextDelegate {
+                        // Use a property to pass the dynamic key
+                        property string key
+                        text: AppData.ublueImageInfo[key]
+                        description: key
+                    }
+                }
 
-            FormDelegateSeparatorFixed {}
+                Component {
+                    id: separatorComponent
+                    FormDelegateSeparatorFixed {}
+                }
 
-            FC.FormTextDelegate {
-                text: OtherUtilsBackend.currentImage.vendor || i18n("loading...")
-                description: i18n("Vendor")
-            }
+                Component.onCompleted: {
+                    let keys = Object.keys(AppData.ublueImageInfo);
 
-            FormDelegateSeparatorFixed {}
+                    for (let i = 0; i < keys.length; i++) {
+                        let key = keys[i];
 
-            FC.FormTextDelegate {
-                text: OtherUtilsBackend.currentImage.ref || i18n("loading...")
-                description: i18n("Ref")
-            }
+                        if (key == "valid") continue;
 
-            FormDelegateSeparatorFixed {}
+                        // Create the delegate and parent it directly to root
+                        let textcomp = textDelegateComponent.createObject(null, {
+                            "key": key
+                        });
 
-            FC.FormTextDelegate {
-                text: OtherUtilsBackend.currentImage.tag || i18n("loading...")
-                description: i18n("Tag")
-            }
+                        detailedInfo.content = [...detailedInfo.content, textcomp];
 
-            FormDelegateSeparatorFixed {}
-
-            FC.FormTextDelegate {
-                text: OtherUtilsBackend.currentImage.branch || i18n("loading...")
-                description: i18n("Branch")
-            }
-
-            FormDelegateSeparatorFixed {}
-
-            FC.FormTextDelegate {
-                text: OtherUtilsBackend.currentImage.baseName || i18n("loading...")
-                description: i18n("Base Name")
-            }
-
-            FormDelegateSeparatorFixed {}
-
-            FC.FormTextDelegate {
-                text: OtherUtilsBackend.currentImage.fedoraVersion || i18n("loading...")
-                description: i18n("Fedora Version")
-            }
-
-            FormDelegateSeparatorFixed {}
-
-            FC.FormTextDelegate {
-                text: OtherUtilsBackend.currentImage.version || i18n("loading...")
-                description: i18n("Version")
-            }
-
-            FormDelegateSeparatorFixed {}
-
-            FC.FormTextDelegate {
-                text: OtherUtilsBackend.currentImage.versionPretty || i18n("loading...")
-                description: i18n("Version (Pretty)")
-            }
-
-            FormDelegateSeparatorFixed {}
-
-            FC.FormTextDelegate {
-                text: OtherUtilsBackend.currentImage.datePretty["day"] + " " + OtherUtilsBackend.currentImage.datePretty["month"] + ", " + OtherUtilsBackend.currentImage.datePretty["year"] || i18n("loading...")
-                description: i18n("Release Date")
+                        // Create the separator and parent it directly to root
+                        // (Adding a check here prevents a trailing separator at the very end)
+                        if (i < keys.length - 1) {
+                            let sepcomp = separatorComponent.createObject(null);
+                            detailedInfo.content = [...detailedInfo.content, sepcomp];
+                        }
+                    }
+                }
             }
         }
     }

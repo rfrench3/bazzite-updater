@@ -149,66 +149,13 @@ msgstr "No momento, você tem o driver NVIDIA instalado."
 msgid "You currently have nvidia-open installed."
 msgstr "No momento, você tem o driver NVIDIA Open instalado."
 
-#: src/components/customFormcards/FCSystemInfo.qml:124
+#: src/components/customFormcards/FCSystemInfo.qml:129
 msgid "Display less information"
 msgstr "Exibir menos informações"
 
-#: src/components/customFormcards/FCSystemInfo.qml:124
+#: src/components/customFormcards/FCSystemInfo.qml:129
 msgid "Display more information"
 msgstr "Exibir mais informações"
-
-#: src/components/customFormcards/FCSystemInfo.qml:127
-#: src/components/customFormcards/FCSystemInfo.qml:134
-#: src/components/customFormcards/FCSystemInfo.qml:141
-#: src/components/customFormcards/FCSystemInfo.qml:148
-#: src/components/customFormcards/FCSystemInfo.qml:155
-#: src/components/customFormcards/FCSystemInfo.qml:162
-#: src/components/customFormcards/FCSystemInfo.qml:169
-#: src/components/customFormcards/FCSystemInfo.qml:176
-#: src/components/customFormcards/FCSystemInfo.qml:183
-#: src/components/customFormcards/FCSystemInfo.qml:190
-msgid "loading..."
-msgstr "carregando..."
-
-#: src/components/customFormcards/FCSystemInfo.qml:128
-msgid "Image"
-msgstr "Imagem"
-
-#: src/components/customFormcards/FCSystemInfo.qml:135
-msgid "Vendor"
-msgstr "Fornecedor"
-
-#: src/components/customFormcards/FCSystemInfo.qml:142
-msgid "Ref"
-msgstr "Referência"
-
-#: src/components/customFormcards/FCSystemInfo.qml:149
-msgid "Tag"
-msgstr "Tag"
-
-#: src/components/customFormcards/FCSystemInfo.qml:156
-msgid "Branch"
-msgstr "Ramo"
-
-#: src/components/customFormcards/FCSystemInfo.qml:163
-msgid "Base Name"
-msgstr "Nome da base"
-
-#: src/components/customFormcards/FCSystemInfo.qml:170
-msgid "Fedora Version"
-msgstr "Versão do Fedora"
-
-#: src/components/customFormcards/FCSystemInfo.qml:177
-msgid "Version"
-msgstr "Versão"
-
-#: src/components/customFormcards/FCSystemInfo.qml:184
-msgid "Version (Pretty)"
-msgstr "Versão (formatada)"
-
-#: src/components/customFormcards/FCSystemInfo.qml:191
-msgid "Release Date"
-msgstr "Data de lançamento"
 
 #: src/components/customFormcards/FormCardCollapsible.qml:42
 msgid "Read more"
@@ -823,6 +770,39 @@ msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] "%1 pacote em camadas"
 msgstr[1] "%1 pacotes em camadas"
+
+#~ msgid "loading..."
+#~ msgstr "carregando..."
+
+#~ msgid "Image"
+#~ msgstr "Imagem"
+
+#~ msgid "Vendor"
+#~ msgstr "Fornecedor"
+
+#~ msgid "Ref"
+#~ msgstr "Referência"
+
+#~ msgid "Tag"
+#~ msgstr "Tag"
+
+#~ msgid "Branch"
+#~ msgstr "Ramo"
+
+#~ msgid "Base Name"
+#~ msgstr "Nome da base"
+
+#~ msgid "Fedora Version"
+#~ msgstr "Versão do Fedora"
+
+#~ msgid "Version"
+#~ msgstr "Versão"
+
+#~ msgid "Version (Pretty)"
+#~ msgstr "Versão (formatada)"
+
+#~ msgid "Release Date"
+#~ msgstr "Data de lançamento"
 
 #, fuzzy
 #~ msgctxt "About <configured name for Bazzite Updater>"

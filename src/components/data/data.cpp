@@ -16,6 +16,7 @@ AppData::AppData(QObject *parent)
     loadBestDrivers();
     loadOsRelease();
     loadStorageSpace();
+    loadUblueImageInfo();
 };
 
 StorageSpace StorageSpace::load()
@@ -349,4 +350,40 @@ void AppData::loadAboutDataOs(const QJsonObject &osRelease)
     }
 
     aboutDataOsStatus.loading = false;
+}
+
+void AppData::loadUblueImageInfo()
+{
+    if (ublueImageInfoStatus.loading)
+        return;
+
+    ublueImageInfoStatus.loading = true;
+    QtConcurrent::run([]() {
+        QJsonObject data = {};
+        auto file = QFile(u"/usr/share/ublue-os/image-info.json"_s);
+
+        if (file.open(QIODevice::ReadOnly | QIODevice::Text)) {
+            QJsonParseError parseError;
+            const auto doc = QJsonDocument::fromJson(file.readAll(), &parseError);
+            if (parseError.error == QJsonParseError::NoError && doc.isObject()) {
+                data = doc.object();
+                data.insert(u"valid"_s, true);
+            }
+        }
+
+        return data;
+    })
+        .then(this,
+              [this](QJsonObject data) {
+                  if (!data.isEmpty()) {
+                      this->ublueImageInfo = std::move(data);
+                      this->ublueImageInfoStatus.succeeded = true;
+                  }
+                  this->ublueImageInfoStatus.loading = false;
+                  Q_EMIT ublueImageInfoChanged();
+              })
+        .onCanceled(this, [this]() {
+            this->ublueImageInfoStatus.loading = false;
+            Q_EMIT ublueImageInfoChanged();
+        });
 }

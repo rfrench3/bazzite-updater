@@ -154,66 +154,13 @@ msgstr "Momentálně máte nainstalovány ovladače nvidia."
 msgid "You currently have nvidia-open installed."
 msgstr "Momentálně máte nainstalovány ovladače nvidia-open."
 
-#: src/components/customFormcards/FCSystemInfo.qml:124
+#: src/components/customFormcards/FCSystemInfo.qml:129
 msgid "Display less information"
 msgstr "Zobrazit méně informací"
 
-#: src/components/customFormcards/FCSystemInfo.qml:124
+#: src/components/customFormcards/FCSystemInfo.qml:129
 msgid "Display more information"
 msgstr "Zobrazit více informací"
-
-#: src/components/customFormcards/FCSystemInfo.qml:127
-#: src/components/customFormcards/FCSystemInfo.qml:134
-#: src/components/customFormcards/FCSystemInfo.qml:141
-#: src/components/customFormcards/FCSystemInfo.qml:148
-#: src/components/customFormcards/FCSystemInfo.qml:155
-#: src/components/customFormcards/FCSystemInfo.qml:162
-#: src/components/customFormcards/FCSystemInfo.qml:169
-#: src/components/customFormcards/FCSystemInfo.qml:176
-#: src/components/customFormcards/FCSystemInfo.qml:183
-#: src/components/customFormcards/FCSystemInfo.qml:190
-msgid "loading..."
-msgstr "načítání..."
-
-#: src/components/customFormcards/FCSystemInfo.qml:128
-msgid "Image"
-msgstr "Obraz"
-
-#: src/components/customFormcards/FCSystemInfo.qml:135
-msgid "Vendor"
-msgstr "Výrobce"
-
-#: src/components/customFormcards/FCSystemInfo.qml:142
-msgid "Ref"
-msgstr "Ref"
-
-#: src/components/customFormcards/FCSystemInfo.qml:149
-msgid "Tag"
-msgstr "Štítek"
-
-#: src/components/customFormcards/FCSystemInfo.qml:156
-msgid "Branch"
-msgstr "Větev"
-
-#: src/components/customFormcards/FCSystemInfo.qml:163
-msgid "Base Name"
-msgstr "Název základu"
-
-#: src/components/customFormcards/FCSystemInfo.qml:170
-msgid "Fedora Version"
-msgstr "Verze Fedory"
-
-#: src/components/customFormcards/FCSystemInfo.qml:177
-msgid "Version"
-msgstr "Verze"
-
-#: src/components/customFormcards/FCSystemInfo.qml:184
-msgid "Version (Pretty)"
-msgstr "Verze (hezčí)"
-
-#: src/components/customFormcards/FCSystemInfo.qml:191
-msgid "Release Date"
-msgstr "Datum vydání"
 
 #: src/components/customFormcards/FormCardCollapsible.qml:42
 msgid "Read more"
@@ -839,6 +786,39 @@ msgid_plural "%1 Layered packages"
 msgstr[0] "%1 vrstvený balíček"
 msgstr[1] "%1 vrstvené balíčky"
 msgstr[2] "%1 vrstvených balíčků"
+
+#~ msgid "loading..."
+#~ msgstr "načítání..."
+
+#~ msgid "Image"
+#~ msgstr "Obraz"
+
+#~ msgid "Vendor"
+#~ msgstr "Výrobce"
+
+#~ msgid "Ref"
+#~ msgstr "Ref"
+
+#~ msgid "Tag"
+#~ msgstr "Štítek"
+
+#~ msgid "Branch"
+#~ msgstr "Větev"
+
+#~ msgid "Base Name"
+#~ msgstr "Název základu"
+
+#~ msgid "Fedora Version"
+#~ msgstr "Verze Fedory"
+
+#~ msgid "Version"
+#~ msgstr "Verze"
+
+#~ msgid "Version (Pretty)"
+#~ msgstr "Verze (hezčí)"
+
+#~ msgid "Release Date"
+#~ msgstr "Datum vydání"
 
 #, fuzzy
 #~ msgctxt "About <configured name for Bazzite Updater>"
