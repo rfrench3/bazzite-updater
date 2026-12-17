@@ -124,7 +124,7 @@ AppPage {
         title: i18n("System Image Information")
         visible: imageCard.visible
     }
-    FCSystemInfo {
+    FCOstreeInfo {
         id: imageCard
     }
 

@@ -268,7 +268,7 @@ StatefulApp.StatefulWindow {
                 onTriggered: root.pageStack.initialPage = Qt.resolvedUrl("OtherUtils.qml")
             },
             Kirigami.Action {
-                enabled: AppConfig.rebaseEnabled
+                enabled: AppConfig.rebaseEnabled && AppData.ostree.valid
                 visible: enabled
 
                 text: i18n("Rebase Helper")

@@ -3,11 +3,22 @@
 
 #include "data.h"
 #include <KAboutData>
+#include <algorithm>
 #include <qchar.h>
 #include <qcontainerfwd.h>
 #include <qjsonobject.h>
+#include <qlogging.h>
 #include <qtconcurrentrun.h>
 #include <qtmetamacros.h>
+
+// mimic basic jq json pathing
+QJsonValue jq(const QJsonValue &root, QStringView path)
+{
+    QJsonValue cur = root;
+    for (const QStringView key : path.tokenize(u'.', Qt::SkipEmptyParts))
+        cur = cur.toObject().value(key);
+    return cur;
+}
 
 AppData::AppData(QObject *parent)
     : QObject(parent)
@@ -173,6 +184,21 @@ QJsonObject runJson(const QString &program, const QStringList &args)
     return QJsonDocument::fromJson(proc.readAllStandardOutput()).object();
 }
 
+// ostree-image-signed:docker://ghcr.io/ublue-os/bazzite-dx:testing
+//   => transport=ostree-image-signed:docker://, image=ghcr.io/ublue-os/bazzite-dx, imageName=bazzite-dx, tag=testing
+void parseImageReference(OstreeDeployment &dep, const QString &ref)
+{
+    static const QRegularExpression regex(uR"(^(?:.*://|ostree-[^:]+:)?(?<image>(?:.*/)?(?<name>[^/:@]+))(?::(?<tag>[^/@]+))?(?:@.*)?$)"_s);
+
+    dep.containerImageReference = ref;
+    if (const QRegularExpressionMatch match = regex.match(ref); match.hasMatch()) {
+        dep.transport = match.captured(u"transport"_s);
+        dep.image = match.captured(u"image"_s);
+        dep.imageName = match.captured(u"name"_s);
+        dep.tag = match.captured(u"tag"_s);
+    }
+}
+
 Ostree loadRpmOstree()
 {
     const QJsonObject root = runJson(u"rpm-ostree"_s, {u"status"_s, u"--json"_s});
@@ -189,6 +215,10 @@ Ostree loadRpmOstree()
         dep.isValid = true;
         dep.isCurrent = d.value(u"booted"_s).toBool();
         dep.isStaged = d.value(u"staged"_s).toBool();
+        dep.version = d.value(u"version"_s).toString();
+
+        parseImageReference(dep, d.value(u"container-image-reference"_s).toString());
+
         for (const QJsonValue &p : d.value(u"requested-packages"_s).toArray())
             dep.layeredPackages << p.toString();
         for (const QJsonValue &p : d.value(u"requested-local-packages"_s).toArray())
@@ -204,25 +234,37 @@ Ostree loadBootc()
 
     // TODO: bootc status needs root
     //       Also review the aurora update script for handling this
-    //       bootc has a compatibility value which can be used to determine if bootc or rpm-ostree should be used
     // https://github.com/get-aurora-dev/common/blob/f813004dd14804a674ea22f45dd538f0d4b56f08/system_files/shared/usr/share/ublue-os/just/update.just#L54
-    //
-    // also TODO: Recommend/enforce removing layered packages before a rebase
     const QJsonObject status = runJson(u"bootc"_s, {u"status"_s, u"--json"_s}).value(u"status"_s).toObject();
 
     // bootc reports up to three slots, each an object or null.
     // Same order as rpm-ostree: staged, booted, rollback.
     auto add = [&](const QString &key, bool current, bool staged) {
-        if (!status.value(key).isObject())
+        const QJsonValue val = status.value(key);
+        if (!val.isObject())
             return;
+
+        const QJsonObject obj = val.toObject();
+        const QString ref = jq(obj, u".image.image.image"_s).toString();
+
         OstreeDeployment dep;
         dep.isCurrent = current;
         dep.isStaged = staged;
+        dep.version = jq(obj, u".image.version"_s).toString();
+        dep.isValid = !obj.value(u"incompatible"_s).toBool() && !ref.isEmpty();
+        if (!ref.isEmpty()) {
+            parseImageReference(dep, ref);
+            dep.transport = jq(obj, u".image.image.transport"_s).toString();
+        }
+
         result.deployments << dep;
     };
+
     add(u"staged"_s, false, true);
     add(u"booted"_s, true, false);
     add(u"rollback"_s, false, false);
+
+    result.valid = std::ranges::any_of(result.deployments, &OstreeDeployment::isValid);
     return result;
 }
 

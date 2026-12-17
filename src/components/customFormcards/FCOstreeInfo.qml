@@ -10,8 +10,9 @@ import org.kde.kirigamiaddons.formcard as FC
 import io.github.rfrench3.bazzite_updater
 
 Loader {
-    // TODO: don't rely so heavily on ublue-specific information
-    active: OtherUtilsBackend.currentImage.load_successful && AppData.ostree.valid
+    id: root
+
+    active: AppData.ostree.valid
     visible: active
 
     Layout.fillWidth: true
@@ -30,7 +31,7 @@ Loader {
 
         FC.FormTextDelegate {
             textItem.wrapMode: Text.WordWrap
-            text: OtherUtilsBackend.currentImage.name + ":" + OtherUtilsBackend.currentImage.branch
+            text: AppData.ostree.currentDeployment.imageName + ":" + AppData.ostree.currentDeployment.tag
             description: i18n("Current Image")
         }
 
@@ -90,9 +91,9 @@ Loader {
 
             readonly property int __current: {
                 // Directly check for the few images that have the legacy drivers
-                if (["bazzite-nvidia", "bazzite-gnome-nvidia"].includes(OtherUtilsBackend.currentImage.name))
+                if (["bazzite-nvidia", "bazzite-gnome-nvidia"].includes(AppData.ostree.currentDeployment.imageName))
                     return Gpu.Drivers.NVIDIA;
-                else if (OtherUtilsBackend.currentImage.name.includes("nvidia"))
+                else if (AppData.ostree.currentDeployment.imageName.includes("nvidia"))
                     return Gpu.Drivers.NVIDIA_OPEN;
                 else
                     return Gpu.Drivers.BASE;
@@ -114,13 +115,13 @@ Loader {
         }
 
         FormDelegateSeparatorFixed {
-            visible: detailedInfoLoader.active
-            below: detailedInfoLoader.item.itemBelowPrev ?? null
+            visible: ublueInfoLoader.active
+            below: ublueInfoLoader.item?.itemBelowPrev ?? null
         }
 
         Loader {
-            id: detailedInfoLoader
-            active: AppData.ublueImageInfo.valid
+            id: ublueInfoLoader
+            active: AppData.ublueImageInfo?.valid ?? false
             Layout.fillWidth: true
             
             sourceComponent: GPCollapsible {

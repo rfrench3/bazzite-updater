@@ -95,8 +95,8 @@ FC.FormCard {
 
     GPCollapsible {
         id: collapsible
-        text: root.features.join(", ")
-        description: `${root.url}/${root.name}`
+        text: (root.features.length === 0) ? `${root.url}/${root.name}` : root.features.join(", ")
+        description: (root.features.length === 0) ? i18nc("Features for the current system image", "The features of this image are unknown.") : `${root.url}/${root.name}`
 
         Repeater {
             id: collapsibleRepeater

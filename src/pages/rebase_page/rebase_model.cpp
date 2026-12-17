@@ -3,8 +3,8 @@
 
 #include "rebase_model.h"
 #include "console.h"
+#include "data.h"
 #include "k_config.h"
-#include "other_utils.h"
 #include "utils.h"
 #include <qguiapplication.h>
 #include <qhashfunctions.h>
@@ -39,9 +39,12 @@ QVariantList setToList(const QVariantSet &set)
     return list;
 }
 
+// TODO: pass around the image as the actual image data type instead of parsing strings
 RebaseModel::RebaseModel()
 {
     m_console = new Console::Model(this);
+
+    const auto currentDep = appData->getOstree().getCurrentDeployment();
 
     for (const QVariant &item : appConfig()->rebaseTargets) {
         auto obj = item.toJsonObject();
@@ -50,7 +53,6 @@ RebaseModel::RebaseModel()
         auto url = obj.value(KeyUrl).toString();
 
         // find the current image to store its features.
-        // Incompatible images cannot be shown.
         bool currentFound = false;
         for (const QJsonValue &img : imgs) {
             auto imgObj = img.toObject();
@@ -58,9 +60,9 @@ RebaseModel::RebaseModel()
             auto imgName = imgObj.value(KeyName).toString();
             auto imgFeatures = imgObj.value(KeyFeatures).toArray();
 
-            if (otherUtilsBackend->currentImage().m_imageRef == u"%1/%2"_s.arg(url).arg(imgName)) {
+            if (currentDep.image == u"%1/%2"_s.arg(url, imgName)) {
                 imgObj.insert(KeyUrl, url);
-                imgObj.insert(KeyCurrentTag, otherUtilsBackend->currentImage().m_imageBranch);
+                imgObj.insert(KeyCurrentTag, currentDep.tag);
                 currentFound = true;
                 currentImage = imgObj;
                 break;
@@ -70,12 +72,11 @@ RebaseModel::RebaseModel()
         // Create a fallback image
         if (!currentFound) {
             QJsonObject obj;
-            auto img = otherUtilsBackend->currentImage();
-            int sep = img.m_imageRef.lastIndexOf(u'/');
-            obj.insert(KeyUrl, img.m_imageRef.left(sep));
-            obj.insert(KeyName, img.m_imageRef.mid(sep + 1));
-            obj.insert(KeyTags, QJsonArray({img.m_imageBranch}));
-            obj.insert(KeyCurrentTag, img.m_imageBranch);
+            int sep = currentDep.image.lastIndexOf(u'/');
+            obj.insert(KeyUrl, currentDep.image.left(sep));
+            obj.insert(KeyName, currentDep.imageName);
+            obj.insert(KeyTags, QJsonArray({currentDep.tag}));
+            obj.insert(KeyCurrentTag, currentDep.tag);
             obj.insert(KeyFeatures, QJsonArray());
             currentImage = obj;
         }
@@ -186,6 +187,8 @@ void RebaseModel::runRebase(QString image, QJSValue callback = QJSValue())
     QStringList program{u"pkexec"_s};
 
     if (rebaseProgram == RPM_OSTREE) {
+        if (!image.contains(u"://"_s) && !image.startsWith(u"ostree-"_s))
+            image.prepend(u"ostree-image-signed:docker://"_s);
         program << u"rpm-ostree rebase %1"_s.arg(image);
     } else {
         if (image.contains(u"docker://"_s))
@@ -240,12 +243,15 @@ void RebaseModel::checkRebaseProgram()
 
 void RebaseModel::getAllTags(QString url, QJSValue callback)
 {
-    if (!url.contains(u"docker://"_s) || QStandardPaths::findExecutable(QStringLiteral("skopeo")).isEmpty()) {
+    if (QStandardPaths::findExecutable(u"skopeo"_s).isEmpty()) {
         callback.call({1});
         return;
     }
 
-    url = url.mid(url.indexOf(u"docker://"_s));
+    if (!url.contains(u"docker://"_s))
+        url = u"docker://"_s + url;
+    else
+        url = url.mid(url.indexOf(u"docker://"_s));
 
     QtConcurrent::run([url]() {
         QProcess proc;

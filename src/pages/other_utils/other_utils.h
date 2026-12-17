@@ -100,4 +100,3 @@ public:
 
     Console::Model *m_console;
 };
-inline auto otherUtilsBackend = OtherUtilsBackend::instance();

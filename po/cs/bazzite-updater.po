@@ -110,54 +110,54 @@ msgctxt "button label"
 msgid "Display os-release"
 msgstr "Zobrazit os-release"
 
-#: src/components/customFormcards/FCSystemInfo.qml:23
+#: src/components/customFormcards/FCOstreeInfo.qml:24
 msgid "There is a pending system update. You must reboot to apply it."
 msgstr ""
 "Je k dispozici čekající aktualizace systému. K jejímu použití je nutné "
 "provést restart."
 
-#: src/components/customFormcards/FCSystemInfo.qml:34
+#: src/components/customFormcards/FCOstreeInfo.qml:35
 msgid "Current Image"
 msgstr "Aktuální obraz"
 
-#: src/components/customFormcards/FCSystemInfo.qml:63
+#: src/components/customFormcards/FCOstreeInfo.qml:64
 msgid "Last Update"
 msgstr "Poslední aktualizace"
 
-#: src/components/customFormcards/FCSystemInfo.qml:77
+#: src/components/customFormcards/FCOstreeInfo.qml:78
 msgid "The best drivers for your GPU are provided by the Linux kernel."
 msgstr "Nejlepší ovladače pro vaši grafickou kartu poskytuje jádro Linuxu."
 
-#: src/components/customFormcards/FCSystemInfo.qml:79
-#: src/components/customFormcards/FCSystemInfo.qml:81
+#: src/components/customFormcards/FCOstreeInfo.qml:80
+#: src/components/customFormcards/FCOstreeInfo.qml:82
 msgid "The best drivers for your GPU are "
 msgstr "Nejlepší ovladače pro vaši grafickou kartu jsou "
 
-#: src/components/customFormcards/FCSystemInfo.qml:83
+#: src/components/customFormcards/FCOstreeInfo.qml:84
 msgid "Your GPU is unsupported."
 msgstr "Vaše grafická karta není podporována."
 
-#: src/components/customFormcards/FCSystemInfo.qml:103
+#: src/components/customFormcards/FCOstreeInfo.qml:104
 msgid "You have the best drivers installed."
 msgstr "Máte nainstalovány nejlepší ovladače."
 
-#: src/components/customFormcards/FCSystemInfo.qml:107
+#: src/components/customFormcards/FCOstreeInfo.qml:108
 msgid "You do not have any nvidia drivers installed."
 msgstr "Nemáte nainstalovány žádné ovladače nvidia."
 
-#: src/components/customFormcards/FCSystemInfo.qml:109
+#: src/components/customFormcards/FCOstreeInfo.qml:110
 msgid "You currently have nvidia installed."
 msgstr "Momentálně máte nainstalovány ovladače nvidia."
 
-#: src/components/customFormcards/FCSystemInfo.qml:111
+#: src/components/customFormcards/FCOstreeInfo.qml:112
 msgid "You currently have nvidia-open installed."
 msgstr "Momentálně máte nainstalovány ovladače nvidia-open."
 
-#: src/components/customFormcards/FCSystemInfo.qml:129
+#: src/components/customFormcards/FCOstreeInfo.qml:130
 msgid "Display less information"
 msgstr "Zobrazit méně informací"
 
-#: src/components/customFormcards/FCSystemInfo.qml:129
+#: src/components/customFormcards/FCOstreeInfo.qml:130
 msgid "Display more information"
 msgstr "Zobrazit více informací"
 
@@ -458,6 +458,11 @@ msgstr "Nepodařilo se načíst štítky."
 msgctxt "all tags, used in 'List of {tag} tags' string."
 msgid "all"
 msgstr "vše"
+
+#: src/pages/rebase_page/FCSystemImage.qml:99
+msgctxt "Features for the current system image"
+msgid "The features of this image are unknown."
+msgstr ""
 
 #: src/pages/rebase_page/FCSystemImage.qml:131
 msgid ""
@@ -773,7 +778,7 @@ msgstr ""
 "Ujistěte se, že konfigurační soubor (/etc/bazzite-updater/config.ini) "
 "existuje."
 
-#: src/pages/system_update/SystemUpdate.qml:362
+#: src/pages/system_update/SystemUpdate.qml:359
 msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] "%1 vrstvený balíček"

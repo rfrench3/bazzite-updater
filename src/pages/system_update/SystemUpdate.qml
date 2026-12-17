@@ -353,13 +353,11 @@ Kirigami.ScrollablePage {
         includeAtStart: {
             const list = ["%1 %2".arg(AppConfig.appName).arg(ApplicationVersion)];
 
-            if (RebaseModel.currentImage.name && RebaseModel.currentImage.currentTag)
-                list.push(`${RebaseModel.currentImage.name}:${RebaseModel.currentImage.currentTag}`);
-
-            if (OtherUtilsBackend.currentImage.version)
-                list.push(OtherUtilsBackend.currentImage.version);
-
-            list.push(i18np("%1 Layered package", "%1 Layered packages", __layeredCount));
+            if (AppData.ostree.valid) {
+                list.push(__img.imageName + ':' + __img.tag);
+                list.push(__img.version)
+                list.push(i18np("%1 Layered package", "%1 Layered packages", __layeredCount));
+            }
 
             return list.join('\n');
         }

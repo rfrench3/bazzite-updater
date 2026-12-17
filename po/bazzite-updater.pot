@@ -102,52 +102,52 @@ msgctxt "button label"
 msgid "Display os-release"
 msgstr ""
 
-#: src/components/customFormcards/FCSystemInfo.qml:23
+#: src/components/customFormcards/FCOstreeInfo.qml:24
 msgid "There is a pending system update. You must reboot to apply it."
 msgstr ""
 
-#: src/components/customFormcards/FCSystemInfo.qml:34
+#: src/components/customFormcards/FCOstreeInfo.qml:35
 msgid "Current Image"
 msgstr ""
 
-#: src/components/customFormcards/FCSystemInfo.qml:63
+#: src/components/customFormcards/FCOstreeInfo.qml:64
 msgid "Last Update"
 msgstr ""
 
-#: src/components/customFormcards/FCSystemInfo.qml:77
+#: src/components/customFormcards/FCOstreeInfo.qml:78
 msgid "The best drivers for your GPU are provided by the Linux kernel."
 msgstr ""
 
-#: src/components/customFormcards/FCSystemInfo.qml:79
-#: src/components/customFormcards/FCSystemInfo.qml:81
+#: src/components/customFormcards/FCOstreeInfo.qml:80
+#: src/components/customFormcards/FCOstreeInfo.qml:82
 msgid "The best drivers for your GPU are "
 msgstr ""
 
-#: src/components/customFormcards/FCSystemInfo.qml:83
+#: src/components/customFormcards/FCOstreeInfo.qml:84
 msgid "Your GPU is unsupported."
 msgstr ""
 
-#: src/components/customFormcards/FCSystemInfo.qml:103
+#: src/components/customFormcards/FCOstreeInfo.qml:104
 msgid "You have the best drivers installed."
 msgstr ""
 
-#: src/components/customFormcards/FCSystemInfo.qml:107
+#: src/components/customFormcards/FCOstreeInfo.qml:108
 msgid "You do not have any nvidia drivers installed."
 msgstr ""
 
-#: src/components/customFormcards/FCSystemInfo.qml:109
+#: src/components/customFormcards/FCOstreeInfo.qml:110
 msgid "You currently have nvidia installed."
 msgstr ""
 
-#: src/components/customFormcards/FCSystemInfo.qml:111
+#: src/components/customFormcards/FCOstreeInfo.qml:112
 msgid "You currently have nvidia-open installed."
 msgstr ""
 
-#: src/components/customFormcards/FCSystemInfo.qml:129
+#: src/components/customFormcards/FCOstreeInfo.qml:130
 msgid "Display less information"
 msgstr ""
 
-#: src/components/customFormcards/FCSystemInfo.qml:129
+#: src/components/customFormcards/FCOstreeInfo.qml:130
 msgid "Display more information"
 msgstr ""
 
@@ -423,6 +423,11 @@ msgstr ""
 #: src/pages/rebase_page/FCSystemImage.qml:71
 msgctxt "all tags, used in 'List of {tag} tags' string."
 msgid "all"
+msgstr ""
+
+#: src/pages/rebase_page/FCSystemImage.qml:99
+msgctxt "Features for the current system image"
+msgid "The features of this image are unknown."
 msgstr ""
 
 #: src/pages/rebase_page/FCSystemImage.qml:131
@@ -719,7 +724,7 @@ msgstr ""
 msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
 msgstr ""
 
-#: src/pages/system_update/SystemUpdate.qml:362
+#: src/pages/system_update/SystemUpdate.qml:359
 msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] ""

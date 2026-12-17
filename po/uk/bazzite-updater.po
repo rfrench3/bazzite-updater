@@ -111,54 +111,54 @@ msgctxt "button label"
 msgid "Display os-release"
 msgstr "Показати відомості про випуск"
 
-#: src/components/customFormcards/FCSystemInfo.qml:23
+#: src/components/customFormcards/FCOstreeInfo.qml:24
 msgid "There is a pending system update. You must reboot to apply it."
 msgstr ""
 "Є незастосоване оновлення системи. Щоб застосувати його, перезавантажте "
 "систему."
 
-#: src/components/customFormcards/FCSystemInfo.qml:34
+#: src/components/customFormcards/FCOstreeInfo.qml:35
 msgid "Current Image"
 msgstr "Поточний образ"
 
-#: src/components/customFormcards/FCSystemInfo.qml:63
+#: src/components/customFormcards/FCOstreeInfo.qml:64
 msgid "Last Update"
 msgstr "Останнє оновлення"
 
-#: src/components/customFormcards/FCSystemInfo.qml:77
+#: src/components/customFormcards/FCOstreeInfo.qml:78
 msgid "The best drivers for your GPU are provided by the Linux kernel."
 msgstr "Найкращі драйвери для вашого графічного процесора надає ядро Linux."
 
-#: src/components/customFormcards/FCSystemInfo.qml:79
-#: src/components/customFormcards/FCSystemInfo.qml:81
+#: src/components/customFormcards/FCOstreeInfo.qml:80
+#: src/components/customFormcards/FCOstreeInfo.qml:82
 msgid "The best drivers for your GPU are "
 msgstr "Найкращі драйвери для вашого графічного процесора: "
 
-#: src/components/customFormcards/FCSystemInfo.qml:83
+#: src/components/customFormcards/FCOstreeInfo.qml:84
 msgid "Your GPU is unsupported."
 msgstr "Ваш графічний процесор не підтримується."
 
-#: src/components/customFormcards/FCSystemInfo.qml:103
+#: src/components/customFormcards/FCOstreeInfo.qml:104
 msgid "You have the best drivers installed."
 msgstr "Встановлено найкращі драйвери."
 
-#: src/components/customFormcards/FCSystemInfo.qml:107
+#: src/components/customFormcards/FCOstreeInfo.qml:108
 msgid "You do not have any nvidia drivers installed."
 msgstr "Жодних драйверів Nvidia не було встановлено."
 
-#: src/components/customFormcards/FCSystemInfo.qml:109
+#: src/components/customFormcards/FCOstreeInfo.qml:110
 msgid "You currently have nvidia installed."
 msgstr "Встановлено драйвер nvidia."
 
-#: src/components/customFormcards/FCSystemInfo.qml:111
+#: src/components/customFormcards/FCOstreeInfo.qml:112
 msgid "You currently have nvidia-open installed."
 msgstr "Встановлено драйвер nvidia-open."
 
-#: src/components/customFormcards/FCSystemInfo.qml:129
+#: src/components/customFormcards/FCOstreeInfo.qml:130
 msgid "Display less information"
 msgstr "Показати менше інформації"
 
-#: src/components/customFormcards/FCSystemInfo.qml:129
+#: src/components/customFormcards/FCOstreeInfo.qml:130
 msgid "Display more information"
 msgstr "Показати більше інформації"
 
@@ -468,6 +468,11 @@ msgstr "Не вдалося отримати теги."
 msgctxt "all tags, used in 'List of {tag} tags' string."
 msgid "all"
 msgstr "усі"
+
+#: src/pages/rebase_page/FCSystemImage.qml:99
+msgctxt "Features for the current system image"
+msgid "The features of this image are unknown."
+msgstr ""
 
 #: src/pages/rebase_page/FCSystemImage.qml:131
 msgid ""
@@ -782,7 +787,7 @@ msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
 msgstr ""
 "Переконайтеся, що файл налаштувань (/etc/bazzite-updater/config.ini) існує."
 
-#: src/pages/system_update/SystemUpdate.qml:362
+#: src/pages/system_update/SystemUpdate.qml:359
 msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] "%1 накладений пакунок"

@@ -73,7 +73,7 @@ ecm_target_qml_sources(bazzite-updater
     ${COMP_DIR}/console/ConsoleDrawer.qml
     ${FC_DIR}/FormCardCollapsible.qml
     ${FC_DIR}/FCOsRelease.qml
-    ${FC_DIR}/FCSystemInfo.qml
+    ${FC_DIR}/FCOstreeInfo.qml
     ${FC_DIR}/GPCollapsible.qml
     ${FC_DIR}/FormListView.qml
     ${PG_DIR}/other_utils/FCLayeredPackages.qml

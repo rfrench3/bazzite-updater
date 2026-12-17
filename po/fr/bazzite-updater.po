@@ -111,55 +111,55 @@ msgctxt "button label"
 msgid "Display os-release"
 msgstr "Afficher os-release"
 
-#: src/components/customFormcards/FCSystemInfo.qml:23
+#: src/components/customFormcards/FCOstreeInfo.qml:24
 msgid "There is a pending system update. You must reboot to apply it."
 msgstr ""
 "Une mise à jour système est en attente. Vous devez redémarrer votre appareil "
 "pour l'appliquer."
 
-#: src/components/customFormcards/FCSystemInfo.qml:34
+#: src/components/customFormcards/FCOstreeInfo.qml:35
 msgid "Current Image"
 msgstr "Image actuelle"
 
-#: src/components/customFormcards/FCSystemInfo.qml:63
+#: src/components/customFormcards/FCOstreeInfo.qml:64
 msgid "Last Update"
 msgstr "Dernière mise à jour"
 
-#: src/components/customFormcards/FCSystemInfo.qml:77
+#: src/components/customFormcards/FCOstreeInfo.qml:78
 msgid "The best drivers for your GPU are provided by the Linux kernel."
 msgstr ""
 "Les meilleurs pilotes pour votre carte graphique sont issus du noyau Linux."
 
-#: src/components/customFormcards/FCSystemInfo.qml:79
-#: src/components/customFormcards/FCSystemInfo.qml:81
+#: src/components/customFormcards/FCOstreeInfo.qml:80
+#: src/components/customFormcards/FCOstreeInfo.qml:82
 msgid "The best drivers for your GPU are "
 msgstr "Les meilleurs pilotes pour votre carte graphique sont "
 
-#: src/components/customFormcards/FCSystemInfo.qml:83
+#: src/components/customFormcards/FCOstreeInfo.qml:84
 msgid "Your GPU is unsupported."
 msgstr "Votre carte graphique n'est pas prise en charge."
 
-#: src/components/customFormcards/FCSystemInfo.qml:103
+#: src/components/customFormcards/FCOstreeInfo.qml:104
 msgid "You have the best drivers installed."
 msgstr "Les meilleurs pilotes sont déjà installés."
 
-#: src/components/customFormcards/FCSystemInfo.qml:107
+#: src/components/customFormcards/FCOstreeInfo.qml:108
 msgid "You do not have any nvidia drivers installed."
 msgstr "Aucun pilote NVIDIA n'est installé."
 
-#: src/components/customFormcards/FCSystemInfo.qml:109
+#: src/components/customFormcards/FCOstreeInfo.qml:110
 msgid "You currently have nvidia installed."
 msgstr "Le pilote NVIDIA est déjà installé."
 
-#: src/components/customFormcards/FCSystemInfo.qml:111
+#: src/components/customFormcards/FCOstreeInfo.qml:112
 msgid "You currently have nvidia-open installed."
 msgstr "Le pilote NVIDIA Open est déjà installé."
 
-#: src/components/customFormcards/FCSystemInfo.qml:129
+#: src/components/customFormcards/FCOstreeInfo.qml:130
 msgid "Display less information"
 msgstr "Afficher moins d'informations"
 
-#: src/components/customFormcards/FCSystemInfo.qml:129
+#: src/components/customFormcards/FCOstreeInfo.qml:130
 msgid "Display more information"
 msgstr "Afficher plus d'informations"
 
@@ -471,6 +471,11 @@ msgstr "Échec de la récupération des étiquettes."
 msgctxt "all tags, used in 'List of {tag} tags' string."
 msgid "all"
 msgstr "tout"
+
+#: src/pages/rebase_page/FCSystemImage.qml:99
+msgctxt "Features for the current system image"
+msgid "The features of this image are unknown."
+msgstr ""
 
 #: src/pages/rebase_page/FCSystemImage.qml:131
 msgid ""
@@ -790,7 +795,7 @@ msgstr ""
 "Veuillez vérifier que le fichier de configuration (/etc/bazzite-updater/"
 "config.ini) est présent."
 
-#: src/pages/system_update/SystemUpdate.qml:362
+#: src/pages/system_update/SystemUpdate.qml:359
 msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] "%1 paquet superposé"

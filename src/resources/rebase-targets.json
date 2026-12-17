@@ -1,6 +1,6 @@
 [
     {
-        "url": "ostree-image-signed:docker://ghcr.io/ublue-os",
+        "url": "ghcr.io/ublue-os",
         "images": [
             {
                 "name": "bazzite",

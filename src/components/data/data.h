@@ -62,29 +62,26 @@ struct OstreeDeployment {
 
 public:
     QStringList layeredPackages;
-    QStringList getLayeredPackages() const
-    {
-        return layeredPackages;
-    }
+    QString containerImageReference; // e.g. "ostree-image-signed:docker://ghcr.io/ublue-os/bazzite:stable"
+    QString transport; // e.g. ostree-image-signed:docker://
+    QString image; // e.g. "ghcr.io/ublue-os/bazzite"
+    QString imageName; // e.g. "bazzite"
+    QString tag; // e.g. "stable"
+    QString version; // e.g. "testing-45.20261217.1"
     bool isCurrent = false;
-    bool getIsCurrent() const
-    {
-        return isCurrent;
-    }
     bool isStaged = false;
-    bool getIsStaged() const
-    {
-        return isStaged;
-    }
     bool isValid = false;
-    bool getIsValid() const
-    {
-        return isValid;
-    }
-    Q_PROPERTY(QStringList layeredPackages READ getLayeredPackages CONSTANT)
-    Q_PROPERTY(bool isCurrent READ getIsCurrent CONSTANT)
-    Q_PROPERTY(bool isStaged READ getIsStaged CONSTANT)
-    Q_PROPERTY(bool isValid READ getIsValid CONSTANT)
+
+    Q_PROPERTY(QStringList layeredPackages MEMBER layeredPackages CONSTANT)
+    Q_PROPERTY(QString containerImageReference MEMBER containerImageReference CONSTANT)
+    Q_PROPERTY(QString image MEMBER image CONSTANT)
+    Q_PROPERTY(QString imageName MEMBER imageName CONSTANT)
+    Q_PROPERTY(QString tag MEMBER tag CONSTANT)
+    Q_PROPERTY(QString version MEMBER version CONSTANT)
+    Q_PROPERTY(bool isCurrent MEMBER isCurrent CONSTANT)
+    Q_PROPERTY(bool isStaged MEMBER isStaged CONSTANT)
+    Q_PROPERTY(bool isValid MEMBER isValid CONSTANT)
+
     bool operator==(const OstreeDeployment &) const = default;
 };
 
