@@ -43,6 +43,10 @@ ColumnLayout {
             }
 
             Loader {
+                Layout.preferredWidth: Kirigami.Units.iconSizes.medium
+                Layout.preferredHeight: Kirigami.Units.iconSizes.medium
+                Layout.alignment: Qt.AlignVCenter
+
                 sourceComponent: {
                     if (del.exit_status === -1)
                         return busyComponent;
@@ -53,9 +57,7 @@ ColumnLayout {
 
                 Component {
                     id: busyComponent
-                    BusyIndicator {
-                        id: busyIndicator
-                    }
+                    BusyIndicator {}
                 }
 
                 Component {
