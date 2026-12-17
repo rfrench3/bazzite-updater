@@ -18,7 +18,7 @@ msgstr ""
 
 #: src/main.cpp:102
 msgid "Application for updating and managing your system"
-msgstr ""
+msgstr "Aplikace pro aktualizaci a správu vašeho systému"
 
 #: src/main.cpp:104
 msgid "© 2025-2026 Robert French"
@@ -37,12 +37,11 @@ msgid "Rollback program was not found or failed to start."
 msgstr "Program pro vrácení změn nebyl nalezen nebo se jej nepodařilo spustit."
 
 #: src/pages/other_utils/other_utils.cpp:152
-#, fuzzy
 msgid ""
 "If steam is open, you must restart it before %1 will appear in your library."
 msgstr ""
-"Pokud je Steam spuštěný, musíte jej restartovat, aby se Aktualizátor Bazzite "
-"zobrazil ve vaší knihovně."
+"Pokud je Steam spuštěný, musíte jej restartovat, aby se aplikace %1 "
+"zobrazila ve vaší knihovně."
 
 #: src/pages/other_utils/other_utils.cpp:160
 msgid "steamos-add-to-steam program was not found or failed to start."
@@ -255,10 +254,9 @@ msgid "Settings"
 msgstr "Nastavení"
 
 #: src/pages/Main.qml:316
-#, fuzzy
 msgctxt "About <configured name for this application>"
 msgid "About %1"
-msgstr "O systému %1"
+msgstr "O aplikaci %1"
 
 #: src/pages/Main.qml:329
 msgid "Reboot System"
@@ -375,7 +373,6 @@ msgstr ""
 
 #: src/pages/other_utils/FCLayeredPackages.qml:88
 #: src/pages/rebase_page/RebasePage.qml:63
-#, fuzzy
 msgid ""
 "Certain features, such as managing layered packages and rebasing, require "
 "your password and are only available in desktop mode. Please open %1 in "
@@ -383,7 +380,7 @@ msgid ""
 msgstr ""
 "Některé funkce, jako je správa vrstvených balíčků a rebase, vyžadují zadání "
 "hesla a jsou dostupné pouze v režimu plochy. Pro přístup k těmto funkcím "
-"prosím otevřete Aktualizátor Bazzite v režimu plochy."
+"prosím otevřete aplikaci %1 v režimu plochy."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:112
 msgid "Remove all layered packages"
@@ -474,28 +471,24 @@ msgid "General Utilities"
 msgstr "Obecné nástroje"
 
 #: src/pages/other_utils/OtherUtils.qml:142
-#, fuzzy
 msgid "Add %1 to your Steam library"
-msgstr "Přidat Aktualizátor Bazzite do své Steam knihovny"
+msgstr "Přidat %1 do své Steam knihovny"
 
 #: src/pages/other_utils/OtherUtils.qml:143
-#, fuzzy
 msgid ""
 "You will need to restart Steam if it is running for %1 to appear in your "
 "library."
 msgstr ""
-"Pokud je Steam spuštěný, bude nutné jej restartovat, aby se Aktualizátor "
-"Bazzite zobrazil ve vaší knihovně."
+"Pokud je Steam spuštěný, bude nutné jej restartovat, aby se aplikace %1 "
+"zobrazila ve vaší knihovně."
 
 #: src/pages/other_utils/OtherUtils.qml:151
-#, fuzzy
 msgid "Adding %1 to Steam Failed."
-msgstr "Přidání Aktualizátoru Bazzite do služby Steam selhalo."
+msgstr "Přidání aplikace %1 do služby Steam selhalo."
 
 #: src/pages/other_utils/OtherUtils.qml:153
-#, fuzzy
 msgid "Adding %1 to Steam Succeeded!"
-msgstr "Přidání Aktualizátoru Bazzite do služby Steam proběhlo úspěšně!"
+msgstr "Přidání aplikace %1 do služby Steam proběhlo úspěšně!"
 
 #: src/pages/other_utils/OtherUtils.qml:167
 msgctxt "card to display info from os-release"
