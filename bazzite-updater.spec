@@ -69,8 +69,7 @@ desktop-file-validate %{buildroot}%{_kf6_datadir}/applications/%{appid}.desktop
 %{_kf6_datadir}/applications/%{appid}.desktop
 %{_kf6_metainfodir}/%{appid}.*.xml
 %{_kf6_datadir}/icons/hicolor/scalable/apps/%{appid}.svg
-%config(noreplace) /etc/bazzite-updater/config.ini
-/etc/bazzite-updater/
+%{_kf6_datadir}/bazzite-updater/
 
 %changelog
 * Thu Feb 05 2026 Robert French

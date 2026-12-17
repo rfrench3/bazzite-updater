@@ -87,21 +87,11 @@ if(_USE_XDG_CONFIG)
   install(
     DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/src/resources/"
     DESTINATION "${CMAKE_INSTALL_PREFIX}/etc/xdg/bazzite-updater"
-    PATTERN "service-as-program.sh" EXCLUDE
-  )
-  install(
-    PROGRAMS "${CMAKE_CURRENT_SOURCE_DIR}/src/resources/service-as-program.sh"
-    DESTINATION "${CMAKE_INSTALL_PREFIX}/etc/xdg/bazzite-updater"
   )
 else()
   install(
     DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/src/resources/"
-    DESTINATION "/etc/bazzite-updater"
-    PATTERN "service-as-program.sh" EXCLUDE
-  )
-  install(
-    PROGRAMS "${CMAKE_CURRENT_SOURCE_DIR}/src/resources/service-as-program.sh"
-    DESTINATION "/etc/bazzite-updater"
+    DESTINATION "${CMAKE_INSTALL_DATADIR}/bazzite-updater"
   )
 endif()
 
