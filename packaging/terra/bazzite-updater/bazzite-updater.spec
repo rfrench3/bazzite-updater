@@ -1,13 +1,13 @@
 %global appid io.github.rfrench3.bazzite-updater
 
 Name:           bazzite-updater
-Version:        0.10.0
+Version:        1.5.0
 Release:        1%{?dist}
 Summary:        Update your system
 
 License:        GPL-2.0-or-later AND BSD-3-Clause AND CC0-1.0
 URL:            https://github.com/rfrench3/bazzite-updater
-Source0:        %{url}/archive/refs/tags/%{version}.tar.gz
+Source0:        %{url}/archive/refs/heads/main.tar.gz#/%{name}-main.tar.gz
 
 Packager:       Robert French <frenchrobertm@outlook.com>
 
@@ -55,7 +55,7 @@ By default, it is configured for Bazzite.
 - Configurable update and update-rollback commands
 
 %prep
-%autosetup
+%autosetup -n %{name}-main
 
 %conf
 %cmake
@@ -78,8 +78,7 @@ desktop-file-validate %{buildroot}%{_kf6_datadir}/applications/%{appid}.desktop
 %{_appsdir}/%{appid}.desktop
 %{_metainfodir}/%{appid}.*.xml
 %{_scalableiconsdir}/%{appid}.svg
-%config(noreplace) %{_sysconfdir}/%{name}/config.ini
-%{_sysconfdir}/%{name}
+%{_datadir}/%{name}
 
 %changelog
 * Sat Jul 04 2026 Robert French - 0.8.0

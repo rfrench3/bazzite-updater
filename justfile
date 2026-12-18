@@ -78,9 +78,9 @@ build-terra:
     just terra-post
 
 # host
-build-terra-44:
+build-terra-45:
     #!/usr/bin/env bash
-    podman run --rm --cap-add=SYS_ADMIN --privileged --volume ./packaging/terra:/anda --volume mock_cache:/var/cache/mock --workdir /anda ghcr.io/terrapkg/builder:f44 anda build -c terra-44-x86_64 bazzite-updater/pkg
+    podman run --rm --cap-add=SYS_ADMIN --privileged --volume ./packaging/terra:/anda --volume mock_cache:/var/cache/mock --workdir /anda ghcr.io/terrapkg/builder:f45 anda build -c terra-45-x86_64 bazzite-updater/pkg
     just terra-post
 
 # devcontainer, copy src/resources to proper location
@@ -100,5 +100,6 @@ clear-output:
 [private]
 terra-post:
     #!/usr/bin/env bash
+    mkdir -p ./output
     mv ./packaging/terra/anda-build/rpm/rpms/* ./output
     rm -r ./packaging/terra/anda-build
