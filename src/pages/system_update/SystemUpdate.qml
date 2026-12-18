@@ -110,11 +110,9 @@ Kirigami.ScrollablePage {
             implicitWidth: Kirigami.Units.gridUnit * 5
             implicitHeight: implicitWidth
 
-            Image {
+            Kirigami.Icon {
                 anchors.fill: parent
-                source: (AppData.aboutDataOs.programLogo) ? "file:/" + AppData.aboutDataOs.programLogo : "qrc:/fallbackLogo"
-                sourceSize: Qt.size(width, height)
-                antialiasing: true
+                source: AppData.aboutDataOs.programLogo || AppData.osRelease["LOGO"] || "qrc:/fallbackLogo"
             }
         }
 

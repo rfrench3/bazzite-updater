@@ -52,13 +52,15 @@ It is also posted to the github releases.
 
 <h1 align="center">Configuration</h1>
 
-In `/etc/bazzite-updater`, edit `config.ini` to change your update/rollback commands and edit `KAboutData_OS.json` (if desired) to match your Linux distro. Edit `rebase-targets.json` with a list of targets you wish for users to be able to rebase to. Here is an example config.ini for Arch Linux:
+In `/etc/bazzite-updater`, edit `config.ini` to change your update/rollback commands and edit `KAboutData_OS.json` (if desired) to match your Linux distro. Edit `rebase-targets.json` with a list of targets you wish for users to be able to rebase to. 
+Example config.ini files for a few common distros can be found in the `other-distro-configs` folder in this repository.
 
-```config.ini
-[Commands]
-systemUpdateCommand=pkexec pacman -Syu --noconfirm
-; systemRollbackCommand=
-```
+KAboutData_OS.json is able to use certain placeholder values to automatically
+insert specific values into the AboutData. Any top-level value can be replaced
+by a variable within os-release by using the format `%OsRelease.ENTRY`, and
+the current date by using `%CurrentYear`. `%OsRelease.ENTRY` must be the entire
+field while `%CurrentYear` can be anywhere within its string. See the default 
+file for examples.
 
 Note that a lot of the handling to present errors to users expects the command's
 output in the following json format, though without it only these features will stop working.

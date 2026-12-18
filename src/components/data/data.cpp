@@ -282,14 +282,18 @@ void AppData::loadOsRelease()
 
     osReleaseStatus.loading = true;
     QtConcurrent::run([this]() {
-        QJsonObject data = {};
-        auto file = QFile(u"/etc/os-release"_s);
+        QJsonObject data;
 
-        if (file.open(QIODevice::ReadOnly | QIODevice::Text)) {
+        // load /usr/lib/os-release and then override it with anything in /etc/os-release
+        for (const auto &path : {u"/usr/lib/os-release"_s, u"/etc/os-release"_s}) {
+            QFile file(path);
+
+            if (!file.open(QIODevice::ReadOnly | QIODevice::Text))
+                continue;
+
             while (!file.atEnd()) {
-                QByteArray arr = file.readLine();
-
-                auto line = QString::fromUtf8(arr).trimmed();
+                const QByteArray arr = file.readLine();
+                const auto line = QString::fromUtf8(arr).trimmed();
 
                 if (line.isEmpty() || line.startsWith(u'#'))
                     continue;
@@ -343,14 +347,26 @@ void AppData::loadAboutDataOs(const QJsonObject &osRelease)
         QJsonDocument doc = QJsonDocument::fromJson(file);
         aboutDataOs = doc.object();
 
-        // Process specific values
-        if (aboutDataOs[u"version"_s].toString() == u"@VERSION@"_s) {
-            if (osRelease.contains(u"VERSION"_s))
-                aboutDataOs.insert(u"version"_s, osRelease[u"VERSION"_s]);
-            else if (osRelease.contains(u"VERSION_ID"_s))
-                aboutDataOs.insert(u"version"_s, osRelease[u"VERSION_ID"_s]);
-            else
-                aboutDataOs.insert(u"version"_s, u"Unknown version"_s);
+        // Replace "%OsRelease.VARIABLE" and "%CurrentYear" placeholders
+        static constexpr QStringView osReleasePrefix = u"%OsRelease.";
+        static constexpr auto currentYearPlaceholder = "%CurrentYear"_L1;
+        const QString currentYear = QString::number(QDate::currentDate().year());
+
+        for (auto it = aboutDataOs.begin(); it != aboutDataOs.end(); ++it) {
+            if (!it.value().isString())
+                continue;
+
+            QString value = it.value().toString();
+            if (value.startsWith(osReleasePrefix)) {
+                const QStringView varName = QStringView{value}.sliced(osReleasePrefix.size());
+                if (osRelease.contains(varName))
+                    it.value() = osRelease[varName];
+                else
+                    it.value() = u"Unknown"_s;
+            } else if (value.contains(currentYearPlaceholder)) {
+                value.replace(currentYearPlaceholder, currentYear);
+                it.value() = value;
+            }
         }
 
         // fill licenses
@@ -372,17 +388,6 @@ void AppData::loadAboutDataOs(const QJsonObject &osRelease)
                 license = licenseObj;
             }
             aboutDataOs.insert(u"licenses"_s, licenses);
-        }
-
-        // If the desired icon does not exist, allow QML to fallback to qrc:/fallbackIcon
-        if (!QFile(aboutDataOs[u"programLogo"_s].toString()).exists())
-            aboutDataOs[u"programLogo"_s] = u""_s;
-
-        auto copyright = aboutDataOs[u"copyrightStatement"_s].toString();
-        int idx = copyright.indexOf(u"@CURRENT_YEAR@"_s);
-        if (idx != -1) {
-            copyright.replace(idx, 14, QString::number(QDate::currentDate().year()));
-            aboutDataOs.insert(u"copyrightStatement"_s, copyright);
         }
 
         aboutData.close();

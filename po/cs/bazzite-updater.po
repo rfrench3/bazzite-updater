@@ -180,7 +180,7 @@ msgid "About %1"
 msgstr "O systému %1"
 
 #: src/pages/Main.qml:250 src/pages/system_update/SystemUpdate.qml:21
-#: src/pages/system_update/SystemUpdate.qml:122
+#: src/pages/system_update/SystemUpdate.qml:120
 msgid "System Update"
 msgstr "Aktualizace systému"
 
@@ -755,30 +755,30 @@ msgstr "Chyba při aktualizaci"
 msgid "Ok"
 msgstr "OK"
 
-#: src/pages/system_update/SystemUpdate.qml:163
+#: src/pages/system_update/SystemUpdate.qml:161
 msgid "Click to update System Image and Software"
 msgstr "Kliknutím aktualizujete obraz systému a software"
 
-#: src/pages/system_update/SystemUpdate.qml:172
+#: src/pages/system_update/SystemUpdate.qml:170
 msgctxt "label, last update to the system."
 msgid "Last Update"
 msgstr "Poslední aktualizace"
 
-#: src/pages/system_update/SystemUpdate.qml:174
+#: src/pages/system_update/SystemUpdate.qml:172
 msgid "Right now!"
 msgstr "Právě teď!"
 
-#: src/pages/system_update/SystemUpdate.qml:211
+#: src/pages/system_update/SystemUpdate.qml:209
 msgid "The System Update command is not defined."
 msgstr "Není definován příkaz System Update."
 
-#: src/pages/system_update/SystemUpdate.qml:212
+#: src/pages/system_update/SystemUpdate.qml:210
 msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
 msgstr ""
 "Ujistěte se, že konfigurační soubor (/etc/bazzite-updater/config.ini) "
 "existuje."
 
-#: src/pages/system_update/SystemUpdate.qml:359
+#: src/pages/system_update/SystemUpdate.qml:357
 msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
 msgstr[0] "%1 vrstvený balíček"
