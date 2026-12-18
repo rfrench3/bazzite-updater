@@ -52,38 +52,9 @@ It is also posted to the github releases.
 
 <h1 align="center">Configuration</h1>
 
-In `/etc/bazzite-updater`, edit `config.ini` to change your update/rollback commands and edit `KAboutData_OS.json` (if desired) to match your Linux distro. Edit `rebase-targets.json` with a list of targets you wish for users to be able to rebase to. 
-Example config.ini files for a few common distros can be found in the `other-distro-configs` folder in this repository.
+Review [PACKAGING.md](PACKAGING.md) for details.
 
-KAboutData_OS.json is able to use certain placeholder values to automatically
-insert specific values into the AboutData. Any top-level value can be replaced
-by a variable within os-release by using the format `%OsRelease.ENTRY`, and
-the current date by using `%CurrentYear`. `%OsRelease.ENTRY` must be the entire
-field while `%CurrentYear` can be anywhere within its string. See the default 
-file for examples.
-
-Note that a lot of the handling to present errors to users expects the command's
-output in the following json format, though without it only these features will stop working.
-Until issue #92 is resolved, I recommend the following format:
-```json
-level = enum (INFO, DEBUG, WARN, ERROR)
-msg = string
-module = string
-status = enum (starting, running, finished)
-exit_code = int
-output = string
-
-
-
-module starting:  {"level":"INFO","msg":"","module":"<system/brew/flatpak/etc>","status":"starting","output":"Starting <system/brew/flatpak/etc> module."}
-module running:   {"level":"INFO","msg":"","module":"<system/brew/flatpak/etc>","status":"running","output":"<the normal command output>"}
-module finished:  {"level":"INFO","msg":"","module":"<system/brew/flatpak/etc>","status":"finished","exit_code":<exit code integer>,"output":"<system/brew/flatpak/etc> module has completed/failed/etc."}
-```
-
-
-If you remove a line from the config, it will hide relevant sections of the UI or properly show that the feature is not available.
-
-<p>Preferences that only affect the interface, like the reboot reminder shown on exit, are in the app's <b>Settings</b> page and get stored in <code>~/.config/bazzite-updaterrc</code>. Commands are never read from the home directory.</p>
+<p>Preferences that only affect the interface, like the reboot reminder shown on exit, are in the app's <b>Settings</b> page and get stored in <code>~/.config/bazzite-updaterrc</code>. Commands are never read from the home directory for security reasons.</p>
 
 <br>
 
