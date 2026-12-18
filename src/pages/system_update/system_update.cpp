@@ -101,7 +101,7 @@ void SystemUpdateBackend::runUpdate(QJSValue callback = QJSValue(), QJSValue mes
 
         auto json = QJsonDocument::fromJson(line.toUtf8()).object();
 
-        if (!(json.contains(u"level"_s) && json.contains(u"msg"_s) && json.contains(u"module"_s)))
+        if (!json.contains(u"module"_s))
             return;
 
         QString level = json.value(u"level"_s).toString();
@@ -165,7 +165,7 @@ void SystemUpdateBackend::runUpdate(QJSValue callback = QJSValue(), QJSValue mes
         m_updateStepsModel->updateData(module, progress_current, progress_total, status);
 
         using namespace Console;
-        LogLevel log_level = LogLevel::Warn;
+        LogLevel log_level = LogLevel::Info;
 
         if (level == u"INFO"_s)
             log_level = LogLevel::Info;
