@@ -20,7 +20,7 @@ msgstr ""
 
 #: src/main.cpp:102
 msgid "Application for updating and managing your system"
-msgstr ""
+msgstr "Застосунок для оновлення системи та керування нею"
 
 #: src/main.cpp:104
 msgid "© 2025-2026 Robert French"
@@ -39,12 +39,11 @@ msgid "Rollback program was not found or failed to start."
 msgstr "Програму для відкату не знайдено або не вдалося запустити."
 
 #: src/pages/other_utils/other_utils.cpp:152
-#, fuzzy
 msgid ""
 "If steam is open, you must restart it before %1 will appear in your library."
 msgstr ""
-"Якщо Steam відкрито, перезапустіть його, щоб Центр оновлень Bazzite з'явився "
-"у вашій бібліотеці."
+"Якщо Steam відкрито, перезапустіть його, щоб застосунок «%1» з'явився у "
+"вашій бібліотеці."
 
 #: src/pages/other_utils/other_utils.cpp:160
 msgid "steamos-add-to-steam program was not found or failed to start."
@@ -144,7 +143,7 @@ msgstr "Встановлено найкращі драйвери."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:108
 msgid "You do not have any nvidia drivers installed."
-msgstr "Жодних драйверів Nvidia не було встановлено."
+msgstr "Драйвери Nvidia не встановлено."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:110
 msgid "You currently have nvidia installed."
@@ -204,10 +203,9 @@ msgid "Settings"
 msgstr "Параметри"
 
 #: src/pages/Main.qml:316
-#, fuzzy
 msgctxt "About <configured name for this application>"
 msgid "About %1"
-msgstr "Про %1"
+msgstr "Про застосунок «%1»"
 
 #: src/pages/Main.qml:329
 msgid "Reboot System"
@@ -324,15 +322,14 @@ msgstr ""
 
 #: src/pages/other_utils/FCLayeredPackages.qml:88
 #: src/pages/rebase_page/RebasePage.qml:63
-#, fuzzy
 msgid ""
 "Certain features, such as managing layered packages and rebasing, require "
 "your password and are only available in desktop mode. Please open %1 in "
 "desktop mode to access these features."
 msgstr ""
 "Деякі функції, як-от керування накладеними пакунками й перебазування, "
-"потребують пароля й доступні лише в режимі робочого столу. Відкрийте Центр "
-"оновлень Bazzite у режимі робочого столу, щоб скористатися ними."
+"потребують пароля й доступні лише в режимі робочого столу. Відкрийте "
+"застосунок «%1» у режимі робочого столу, щоб скористатися ними."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:112
 msgid "Remove all layered packages"
@@ -374,7 +371,7 @@ msgstr "Відкат розпочато"
 
 #: src/pages/other_utils/OtherUtils.qml:65
 msgid "Rollback Failed."
-msgstr "Не вдалося відкотити."
+msgstr "Не вдалося виконати відкат."
 
 #: src/pages/other_utils/OtherUtils.qml:65
 #: src/pages/other_utils/OtherUtils.qml:96
@@ -424,28 +421,24 @@ msgid "General Utilities"
 msgstr "Загальні інструменти"
 
 #: src/pages/other_utils/OtherUtils.qml:142
-#, fuzzy
 msgid "Add %1 to your Steam library"
-msgstr "Додати Центр оновлень Bazzite до бібліотеки Steam"
+msgstr "Додати «%1» до бібліотеки Steam"
 
 #: src/pages/other_utils/OtherUtils.qml:143
-#, fuzzy
 msgid ""
 "You will need to restart Steam if it is running for %1 to appear in your "
 "library."
 msgstr ""
-"Якщо Steam запущено, його потрібно буде перезапустити, щоб Центр оновлень "
-"Bazzite з'явився у вашій бібліотеці."
+"Якщо Steam запущено, його потрібно буде перезапустити, щоб застосунок «%1» "
+"з'явився у вашій бібліотеці."
 
 #: src/pages/other_utils/OtherUtils.qml:151
-#, fuzzy
 msgid "Adding %1 to Steam Failed."
-msgstr "Не вдалося додати Центр оновлень Bazzite до Steam."
+msgstr "Не вдалося додати «%1» до Steam."
 
 #: src/pages/other_utils/OtherUtils.qml:153
-#, fuzzy
 msgid "Adding %1 to Steam Succeeded!"
-msgstr "Центр оновлень Bazzite успішно додано до Steam!"
+msgstr "«%1» успішно додано до Steam!"
 
 #: src/pages/other_utils/OtherUtils.qml:167
 msgctxt "card to display info from os-release"
@@ -472,7 +465,7 @@ msgstr "усі"
 #: src/pages/rebase_page/FCSystemImage.qml:99
 msgctxt "Features for the current system image"
 msgid "The features of this image are unknown."
-msgstr ""
+msgstr "Можливості цього образу невідомі."
 
 #: src/pages/rebase_page/FCSystemImage.qml:131
 msgid ""
@@ -524,12 +517,12 @@ msgid ""
 "to a tag with a date or version, you will not get system-level security and "
 "feature updates until you return to a base tag."
 msgstr ""
-"Це займе багато часу, і після цього потрібно буде перезапустити систему, щоб "
-"застосувати зміни.\n"
+"Це займе багато часу, і після цього потрібно буде перезавантажити систему, "
+"щоб застосувати зміни.\n"
 "Ціль: %1\n"
 "\n"
 "Можливо, доведеться кілька разів ввести пароль. Якщо перебазуватися на тег з "
-"датою або версією, Ви не отримуватимете оновлень безпеки й нових функцій "
+"датою або версією, ви не отримуватимете оновлень безпеки й нових функцій "
 "системи, доки не повернетеся на основний тег."
 
 #: src/pages/rebase_page/RebasePage.qml:188
@@ -719,7 +712,7 @@ msgstr "Увімкнути сторінку перебазування сист�
 #: src/pages/system_update/StorageFooter.qml:28
 msgctxt "progress bar displaying used storage space vs total available space"
 msgid "System Drive Used (%1)"
-msgstr "Використано системного диска (%1)"
+msgstr "Використано на системному диску (%1)"
 
 #: src/pages/system_update/SystemUpdate.qml:26
 msgid "Start update"
