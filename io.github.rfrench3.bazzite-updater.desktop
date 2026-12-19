@@ -3,11 +3,13 @@
 [Desktop Entry]
 Name=System Updater
 Name[cs]=Aktualizátor systému
+Name[de]=Systemaktualisierung
 Name[fr]=Mises à jour
 Name[pt_BR]=Atualizador do sistema
 Name[uk]=Оновлення системи
 Comment=Update your system
 Comment[cs]=Aktualizujte svůj systém
+Comment[de]=Ihr System aktualisieren
 Comment[fr]=Mettez votre système à jour
 Comment[pt_BR]=Atualize seu sistema
 Comment[uk]=Оновлює Вашу систему
@@ -18,6 +20,7 @@ Terminal=false
 Categories=Qt;KDE;System;
 Keywords=update;system;bazzite;updater;
 Keywords[cs]=aktualizace;systém;
+Keywords[de]=Aktualisierung;aktualisieren;Update;System;
 Keywords[fr]=update;system;mises;jour;jours;maj;màj;système;
 Keywords[pt_BR]=atualização;atualizar;sistema;
 Keywords[uk]=update;оновити;

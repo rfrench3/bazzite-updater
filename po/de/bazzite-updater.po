@@ -1,0 +1,728 @@
+# German translation for bazzite-updater.
+# Copyright (C) 2026, Robert French
+# This file is distributed under the same license as the bazzite-updater package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bazzite-updater\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/main.cpp:102
+msgid "Application for updating and managing your system"
+msgstr "Programm zum Aktualisieren und Verwalten Ihres Systems"
+
+#: src/main.cpp:104
+msgid "© 2025-2026 Robert French"
+msgstr "© 2025-2026 Robert French"
+
+#: src/main.cpp:105
+msgid ""
+"This application can be used through a controller or keyboard to perform "
+"various update-related system tasks!"
+msgstr "Mit diesem Programm können Sie per Controller oder Tastatur verschiedene Aufgaben rund um Systemaktualisierungen erledigen!"
+
+#: src/pages/other_utils/other_utils.cpp:126
+msgid "Rollback program was not found or failed to start."
+msgstr "Das Programm zum Zurücksetzen wurde nicht gefunden oder konnte nicht gestartet werden."
+
+#: src/pages/other_utils/other_utils.cpp:152
+msgid ""
+"If steam is open, you must restart it before %1 will appear in your library."
+msgstr "Falls Steam geöffnet ist, müssen Sie es neu starten, damit %1 in Ihrer Bibliothek erscheint."
+
+#: src/pages/other_utils/other_utils.cpp:160
+msgid "steamos-add-to-steam program was not found or failed to start."
+msgstr "Das Programm steamos-add-to-steam wurde nicht gefunden oder konnte nicht gestartet werden."
+
+#: src/pages/other_utils/other_utils.cpp:192
+msgid "rpm-ostree failed to start or was not found."
+msgstr "rpm-ostree konnte nicht gestartet werden oder wurde nicht gefunden."
+
+#: src/pages/other_utils/other_utils.cpp:225
+msgid "rpm-ostree was not found or failed to start."
+msgstr "rpm-ostree wurde nicht gefunden oder konnte nicht gestartet werden."
+
+#: src/pages/system_update/system_update.cpp:124
+msgid "There is not enough free space available for system updates."
+msgstr "Es ist nicht genügend freier Speicherplatz für Systemaktualisierungen vorhanden."
+
+#: src/pages/system_update/system_update.cpp:131
+msgid ""
+"The following layered packages are preventing the system update from "
+"succeeding: %1\n"
+"\n"
+"They can be removed on the Other Utilities page."
+msgstr "Die folgenden überlagerten Pakete verhindern die Systemaktualisierung: %1\n\nSie können auf der Seite „Weitere Werkzeuge“ entfernt werden."
+
+#: src/components/console/ConsoleDrawer.qml:57
+msgid "Copy to Clipboard"
+msgstr "In die Zwischenablage kopieren"
+
+#: src/components/console/ConsoleDrawer.qml:60
+msgid "Text Copied"
+msgstr "Text kopiert"
+
+#: src/components/console/ConsoleDrawer.qml:74
+msgid "Close"
+msgstr "Schließen"
+
+#: src/components/console/ConsoleView.qml:79
+msgid "Warning: "
+msgstr "Warnung: "
+
+#: src/components/console/ConsoleView.qml:83
+msgid "Error: "
+msgstr "Fehler: "
+
+#: src/components/console/ConsoleView.qml:86
+msgid "Debug: "
+msgstr "Debug: "
+
+#: src/components/console/ConsoleView.qml:90
+msgid "Critical Error: "
+msgstr "Kritischer Fehler: "
+
+#: src/components/customFormcards/FCOsRelease.qml:19
+msgctxt "button label"
+msgid "Hide os-release"
+msgstr "os-release ausblenden"
+
+#: src/components/customFormcards/FCOsRelease.qml:19
+msgctxt "button label"
+msgid "Display os-release"
+msgstr "os-release anzeigen"
+
+#: src/components/customFormcards/FCOstreeInfo.qml:24
+msgid "There is a pending system update. You must reboot to apply it."
+msgstr "Eine Systemaktualisierung steht bereit. Starten Sie das System neu, um sie anzuwenden."
+
+#: src/components/customFormcards/FCOstreeInfo.qml:35
+msgid "Current Image"
+msgstr "Aktuelles Abbild"
+
+#: src/components/customFormcards/FCOstreeInfo.qml:64
+msgid "Last Update"
+msgstr "Letzte Aktualisierung"
+
+#: src/components/customFormcards/FCOstreeInfo.qml:78
+msgid "The best drivers for your GPU are provided by the Linux kernel."
+msgstr "Die besten Treiber für Ihre Grafikkarte sind im Linux-Kernel enthalten."
+
+#: src/components/customFormcards/FCOstreeInfo.qml:80
+#: src/components/customFormcards/FCOstreeInfo.qml:82
+msgid "The best drivers for your GPU are "
+msgstr "Die besten Treiber für Ihre Grafikkarte sind "
+
+#: src/components/customFormcards/FCOstreeInfo.qml:84
+msgid "Your GPU is unsupported."
+msgstr "Ihre Grafikkarte wird nicht unterstützt."
+
+#: src/components/customFormcards/FCOstreeInfo.qml:104
+msgid "You have the best drivers installed."
+msgstr "Sie haben die besten Treiber installiert."
+
+#: src/components/customFormcards/FCOstreeInfo.qml:108
+msgid "You do not have any nvidia drivers installed."
+msgstr "Sie haben keine nvidia-Treiber installiert."
+
+#: src/components/customFormcards/FCOstreeInfo.qml:110
+msgid "You currently have nvidia installed."
+msgstr "Derzeit ist nvidia installiert."
+
+#: src/components/customFormcards/FCOstreeInfo.qml:112
+msgid "You currently have nvidia-open installed."
+msgstr "Derzeit ist nvidia-open installiert."
+
+#: src/components/customFormcards/FCOstreeInfo.qml:130
+msgid "Display less information"
+msgstr "Weniger Informationen anzeigen"
+
+#: src/components/customFormcards/FCOstreeInfo.qml:130
+msgid "Display more information"
+msgstr "Mehr Informationen anzeigen"
+
+#: src/components/customFormcards/FormCardCollapsible.qml:42
+msgid "Read more"
+msgstr "Mehr anzeigen"
+
+#: src/components/customFormcards/FormCardCollapsible.qml:50
+msgid "Read less"
+msgstr "Weniger anzeigen"
+
+#: src/pages/AboutDataApp.qml:7
+msgctxt "@title"
+msgid "About Application"
+msgstr "Über das Programm"
+
+#: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:307
+msgctxt "About (user's OS)"
+msgid "About %1"
+msgstr "Über %1"
+
+#: src/pages/Main.qml:250 src/pages/system_update/SystemUpdate.qml:21
+#: src/pages/system_update/SystemUpdate.qml:120
+msgid "System Update"
+msgstr "Systemaktualisierung"
+
+#: src/pages/Main.qml:262 src/pages/other_utils/OtherUtils.qml:18
+msgid "Other Utilities"
+msgstr "Weitere Werkzeuge"
+
+#: src/pages/Main.qml:274 src/pages/rebase_page/RebasePage.qml:31
+msgid "Rebase Helper"
+msgstr "Rebase-Assistent"
+
+#: src/pages/Main.qml:286 src/pages/rss_feed/RssPage.qml:22
+msgid "Announcements"
+msgstr "Ankündigungen"
+
+#: src/pages/Main.qml:298 src/pages/settings/Settings.qml:17
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: src/pages/Main.qml:316
+msgctxt "About <configured name for this application>"
+msgid "About %1"
+msgstr "Über %1"
+
+#: src/pages/Main.qml:329
+msgid "Reboot System"
+msgstr "System neu starten"
+
+#: src/pages/Main.qml:340
+msgid "Quit"
+msgstr "Beenden"
+
+#: src/pages/Main.qml:356
+msgctxt "@title:window"
+msgid "Reboot System"
+msgstr "System neu starten"
+
+#: src/pages/Main.qml:361
+msgid "This will reboot the system."
+msgstr "Das System wird neu gestartet."
+
+#: src/pages/Main.qml:366
+msgid "Reboot"
+msgstr "Neu starten"
+
+#: src/pages/Main.qml:372 src/pages/Main.qml:449
+#: src/pages/rebase_page/RebasePage.qml:200
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: src/pages/Main.qml:389
+msgid ""
+"The app was unable to reboot. Reboot through your system menu to apply "
+"changes."
+msgstr "Der Neustart konnte nicht ausgelöst werden. Starten Sie das System über das Systemmenü neu, um die Änderungen anzuwenden."
+
+#: src/pages/Main.qml:395
+msgid "Exit Application"
+msgstr "Programm beenden"
+
+#: src/pages/Main.qml:402
+msgid "You must reboot to apply system updates."
+msgstr "Sie müssen das System neu starten, um Systemaktualisierungen anzuwenden."
+
+#: src/pages/Main.qml:402
+msgid "No command is running, you may exit safely."
+msgstr "Es wird kein Befehl ausgeführt. Sie können das Programm gefahrlos beenden."
+
+#: src/pages/Main.qml:405
+msgid ""
+"You should not exit the application until the running command completes. If "
+"you exit early, it may break your system."
+msgstr "Beenden Sie das Programm erst, wenn der laufende Befehl abgeschlossen ist. Ein vorzeitiges Beenden kann Ihr System beschädigen."
+
+#: src/pages/Main.qml:407
+msgid ""
+"If you exit the application before the running command completes, it may not "
+"apply its changes."
+msgstr "Wenn Sie das Programm beenden, bevor der laufende Befehl abgeschlossen ist, werden dessen Änderungen möglicherweise nicht angewendet."
+
+#: src/pages/Main.qml:417
+msgid "Do not show this again"
+msgstr "Nicht mehr anzeigen"
+
+#: src/pages/Main.qml:442
+msgctxt "dialog to exit the application"
+msgid "Exit"
+msgstr "Beenden"
+
+#: src/pages/other_utils/FCLayeredPackages.qml:49
+msgid "Close layered packages view"
+msgstr "Ansicht der überlagerten Pakete schließen"
+
+#: src/pages/other_utils/FCLayeredPackages.qml:49
+msgid "View layered packages"
+msgstr "Überlagerte Pakete anzeigen"
+
+#: src/pages/other_utils/FCLayeredPackages.qml:53
+msgid "Active Layered Packages (%1):"
+msgstr "Aktive überlagerte Pakete (%1):"
+
+#: src/pages/other_utils/FCLayeredPackages.qml:56
+msgid ""
+"Active layered packages are present on your running system, while Staged "
+"layered packages will become active only after you reboot. The controls "
+"apply to Staged layered packages."
+msgstr "Aktive überlagerte Pakete sind im laufenden System vorhanden. Vorgemerkte überlagerte Pakete werden erst nach einem Neustart aktiv. Die Bedienelemente wirken sich auf die vorgemerkten Pakete aus."
+
+#: src/pages/other_utils/FCLayeredPackages.qml:61
+#: src/pages/other_utils/FCLayeredPackages.qml:77
+msgctxt "Displayed when a list of layered packages is empty"
+msgid "None"
+msgstr "Keine"
+
+#: src/pages/other_utils/FCLayeredPackages.qml:68
+msgid "Staged Layered Packages (%1):"
+msgstr "Vorgemerkte überlagerte Pakete (%1):"
+
+#: src/pages/other_utils/FCLayeredPackages.qml:71
+msgid ""
+"Layering packages is a last-resort for when there is no other way to install "
+"a package. Avoid layering packages whenever possible, as it can cause system "
+"updates to fail."
+msgstr "Das Überlagern von Paketen ist der letzte Ausweg, wenn sich ein Paket nicht anders installieren lässt. Vermeiden Sie es nach Möglichkeit, da es Systemaktualisierungen fehlschlagen lassen kann."
+
+#: src/pages/other_utils/FCLayeredPackages.qml:88
+#: src/pages/rebase_page/RebasePage.qml:63
+msgid ""
+"Certain features, such as managing layered packages and rebasing, require "
+"your password and are only available in desktop mode. Please open %1 in "
+"desktop mode to access these features."
+msgstr "Einige Funktionen, etwa das Verwalten überlagerter Pakete und der Rebase, erfordern Ihr Passwort und sind nur im Desktop-Modus verfügbar. Öffnen Sie %1 im Desktop-Modus, um diese Funktionen zu nutzen."
+
+#: src/pages/other_utils/FCLayeredPackages.qml:112
+msgid "Remove all layered packages"
+msgstr "Alle überlagerten Pakete entfernen"
+
+#: src/pages/other_utils/FCLayeredPackages.qml:131
+msgid "Remove selected packages"
+msgstr "Ausgewählte Pakete entfernen"
+
+#: src/pages/other_utils/OtherUtils.qml:23
+#: src/pages/rebase_page/RebasePage.qml:36
+#: src/pages/system_update/SystemUpdate.qml:69
+msgid "Toggle Console"
+msgstr "Konsole ein-/ausblenden"
+
+#: src/pages/other_utils/OtherUtils.qml:32
+msgid "Rollback Last Update"
+msgstr "Letzte Aktualisierung zurücksetzen"
+
+#: src/pages/other_utils/OtherUtils.qml:42
+msgid ""
+"This will revert the last update to your system. Your user-level files such "
+"as documents and games will not be affected."
+msgstr "Dadurch wird die letzte Aktualisierung Ihres Systems rückgängig gemacht. Ihre persönlichen Dateien wie Dokumente und Spiele sind davon nicht betroffen."
+
+#: src/pages/other_utils/OtherUtils.qml:50
+msgid "Confirm"
+msgstr "Bestätigen"
+
+#: src/pages/other_utils/OtherUtils.qml:58
+msgid "Initiate Rollback"
+msgstr "Zurücksetzen starten"
+
+#: src/pages/other_utils/OtherUtils.qml:62
+msgid "Rollback Started"
+msgstr "Zurücksetzen gestartet"
+
+#: src/pages/other_utils/OtherUtils.qml:65
+msgid "Rollback Failed."
+msgstr "Zurücksetzen fehlgeschlagen."
+
+#: src/pages/other_utils/OtherUtils.qml:65
+#: src/pages/other_utils/OtherUtils.qml:96
+#: src/pages/other_utils/OtherUtils.qml:115
+#: src/pages/other_utils/OtherUtils.qml:151
+#: src/pages/system_update/SystemUpdate.qml:39
+msgid "Open console"
+msgstr "Konsole öffnen"
+
+#: src/pages/other_utils/OtherUtils.qml:67
+msgid "Rollback Succeeded!"
+msgstr "Zurücksetzen erfolgreich!"
+
+#: src/pages/other_utils/OtherUtils.qml:81
+msgid "Layered Packages"
+msgstr "Überlagerte Pakete"
+
+#: src/pages/other_utils/OtherUtils.qml:94
+msgid ""
+"If those layered packages caused updates to fail, you should now be able to "
+"update successfully."
+msgstr "Falls diese überlagerten Pakete Aktualisierungen verhindert haben, sollten diese nun wieder funktionieren."
+
+#: src/pages/other_utils/OtherUtils.qml:96
+#: src/pages/other_utils/OtherUtils.qml:115
+msgid "Removing layered packages failed. Check console for more details."
+msgstr "Die überlagerten Pakete konnten nicht entfernt werden. Weitere Details finden Sie in der Konsole."
+
+#: src/pages/other_utils/OtherUtils.qml:113
+msgid ""
+"If layered packages caused updates to fail, you should now be able to update "
+"successfully."
+msgstr "Falls überlagerte Pakete Aktualisierungen verhindert haben, sollten diese nun wieder funktionieren."
+
+#: src/pages/other_utils/OtherUtils.qml:124
+msgid "System Image Information"
+msgstr "Informationen zum Systemabbild"
+
+#: src/pages/other_utils/OtherUtils.qml:132
+msgid "General Utilities"
+msgstr "Allgemeine Werkzeuge"
+
+#: src/pages/other_utils/OtherUtils.qml:142
+msgid "Add %1 to your Steam library"
+msgstr "%1 zur Steam-Bibliothek hinzufügen"
+
+#: src/pages/other_utils/OtherUtils.qml:143
+msgid ""
+"You will need to restart Steam if it is running for %1 to appear in your "
+"library."
+msgstr "Falls Steam läuft, müssen Sie es neu starten, damit %1 in Ihrer Bibliothek erscheint."
+
+#: src/pages/other_utils/OtherUtils.qml:151
+msgid "Adding %1 to Steam Failed."
+msgstr "%1 konnte nicht zu Steam hinzugefügt werden."
+
+#: src/pages/other_utils/OtherUtils.qml:153
+msgid "Adding %1 to Steam Succeeded!"
+msgstr "%1 wurde zu Steam hinzugefügt!"
+
+#: src/pages/other_utils/OtherUtils.qml:167
+msgctxt "card to display info from os-release"
+msgid "Additional Information"
+msgstr "Weitere Informationen"
+
+#: src/pages/rebase_page/FCSystemImage.qml:25
+msgid "Fetch all tags"
+msgstr "Alle Tags abrufen"
+
+#: src/pages/rebase_page/FCSystemImage.qml:50
+msgid "Fetching tags"
+msgstr "Tags werden abgerufen"
+
+#: src/pages/rebase_page/FCSystemImage.qml:56
+msgid "Failed to fetch tags."
+msgstr "Tags konnten nicht abgerufen werden."
+
+#: src/pages/rebase_page/FCSystemImage.qml:71
+msgctxt "all tags, used in 'List of {tag} tags' string."
+msgid "all"
+msgstr "alle"
+
+#: src/pages/rebase_page/FCSystemImage.qml:99
+msgctxt "Features for the current system image"
+msgid "The features of this image are unknown."
+msgstr "Die Funktionen dieses Abbilds sind unbekannt."
+
+#: src/pages/rebase_page/FCSystemImage.qml:131
+msgid ""
+"Tags marked with a date or version will not receive security or feature "
+"updates. You should only use them temporarily if you are waiting for a "
+"critical bug to be fixed in the latest version."
+msgstr "Tags mit Datums- oder Versionsangabe erhalten keine Sicherheits- oder Funktionsaktualisierungen. Verwenden Sie diese nur vorübergehend, wenn Sie auf die Behebung eines kritischen Fehlers in der neuesten Version warten."
+
+#: src/pages/rebase_page/FCSystemImage.qml:139
+#: src/pages/rebase_page/FCSystemImage.qml:168
+msgid "%1 (Current Tag)"
+msgstr "%1 (aktueller Tag)"
+
+#: src/pages/rebase_page/FCSystemImage.qml:149
+msgctxt "List of tags classified as stable, testing, etc"
+msgid "List of %1 tags"
+msgstr "Liste der Tags: %1"
+
+#: src/pages/rebase_page/RebasePage.qml:69
+msgid "Current System Image"
+msgstr "Aktuelles Systemabbild"
+
+#: src/pages/rebase_page/RebasePage.qml:92
+msgid "Available System Images"
+msgstr "Verfügbare Systemabbilder"
+
+#: src/pages/rebase_page/RebasePage.qml:109
+msgid "Filter by Features"
+msgstr "Nach Funktionen filtern"
+
+#: src/pages/rebase_page/RebasePage.qml:149
+msgid "Results (%1)"
+msgstr "Ergebnisse (%1)"
+
+#: src/pages/rebase_page/RebasePage.qml:181
+msgid "Confirm rebase"
+msgstr "Rebase bestätigen"
+
+#: src/pages/rebase_page/RebasePage.qml:182
+msgid ""
+"This will take a long time, and you will need to restart afterwards to apply "
+"the changes.\n"
+"Target: %1\n"
+"\n"
+"You may need to input your password multiple times to proceed. If you rebase "
+"to a tag with a date or version, you will not get system-level security and "
+"feature updates until you return to a base tag."
+msgstr "Dieser Vorgang dauert lange. Anschließend müssen Sie das System neu starten, um die Änderungen anzuwenden.\nZiel: %1\n\nMöglicherweise müssen Sie Ihr Passwort mehrmals eingeben. Wenn Sie zu einem Tag mit Datums- oder Versionsangabe wechseln, erhalten Sie keine Sicherheits- und Funktionsaktualisierungen für das System, bis Sie zu einem Basis-Tag zurückkehren."
+
+#: src/pages/rebase_page/RebasePage.qml:188
+msgid "The rebase succeeded! Restart to apply changes."
+msgstr "Der Rebase war erfolgreich! Starten Sie das System neu, um die Änderungen anzuwenden."
+
+#: src/pages/rebase_page/RebasePage.qml:190
+msgid "The rebase failed. Check the console for more information."
+msgstr "Der Rebase ist fehlgeschlagen. Weitere Informationen finden Sie in der Konsole."
+
+#: src/pages/rebase_page/RebasePage.qml:196
+msgctxt "Dialog confirmation"
+msgid "Ok"
+msgstr "OK"
+
+#: src/pages/rss_feed/FCRssDelegate.qml:105
+msgctxt "elapsed time"
+msgid "in the future"
+msgstr "in der Zukunft"
+
+#: src/pages/rss_feed/FCRssDelegate.qml:107
+msgctxt "elapsed time"
+msgid "just now"
+msgstr "gerade eben"
+
+#: src/pages/rss_feed/FCRssDelegate.qml:109
+msgctxt "elapsed time"
+msgid "%1 minute ago"
+msgid_plural "%1 minutes ago"
+msgstr[0] "vor %1 Minute"
+msgstr[1] "vor %1 Minuten"
+
+#: src/pages/rss_feed/FCRssDelegate.qml:111
+msgctxt "elapsed time"
+msgid "%1 hour ago"
+msgid_plural "%1 hours ago"
+msgstr[0] "vor %1 Stunde"
+msgstr[1] "vor %1 Stunden"
+
+#: src/pages/rss_feed/FCRssDelegate.qml:113
+msgctxt "elapsed time"
+msgid "%1 day ago"
+msgid_plural "%1 days ago"
+msgstr[0] "vor %1 Tag"
+msgstr[1] "vor %1 Tagen"
+
+#: src/pages/rss_feed/FCRssDelegate.qml:115
+msgctxt "elapsed time"
+msgid "%1 month ago"
+msgid_plural "%1 months ago"
+msgstr[0] "vor %1 Monat"
+msgstr[1] "vor %1 Monaten"
+
+#: src/pages/rss_feed/FCRssDelegate.qml:117
+msgctxt "elapsed time"
+msgid "%1 year ago"
+msgid_plural "%1 years ago"
+msgstr[0] "vor %1 Jahr"
+msgstr[1] "vor %1 Jahren"
+
+#: src/pages/rss_feed/FCRssDelegate.qml:120
+msgctxt "absolute date followed by relative time, e.g. 5 March (2 days ago)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: src/pages/rss_feed/RssPage.qml:30
+msgctxt "@info:placeholder"
+msgid "No changelogs have been provided."
+msgstr "Es wurden keine Änderungsprotokolle bereitgestellt."
+
+#: src/pages/rss_feed/RssPage.qml:36
+msgctxt "@info:placeholder"
+msgid "Loading changelog"
+msgstr "Änderungsprotokoll wird geladen"
+
+#: src/pages/rss_feed/RssPage.qml:56
+msgctxt "@info:placeholder"
+msgid "Error loading changelogs:"
+msgstr "Fehler beim Laden der Änderungsprotokolle:"
+
+#: src/pages/rss_feed/RssPage.qml:61
+msgctxt "@info:placeholder"
+msgid "An error has occurred loading changelogs."
+msgstr "Beim Laden der Änderungsprotokolle ist ein Fehler aufgetreten."
+
+#: src/pages/settings/Settings.qml:20
+msgid "Interface Settings"
+msgstr "Einstellungen der Oberfläche"
+
+#: src/pages/settings/Settings.qml:25
+msgid "Reboot on exit reminder"
+msgstr "Beim Beenden an Neustart erinnern"
+
+#: src/pages/settings/Settings.qml:26
+msgid ""
+"Display a popup when exiting the app after a command completes, reminding "
+"you to reboot to apply changes."
+msgstr "Zeigt beim Beenden des Programms nach einem abgeschlossenen Befehl einen Hinweis an, dass ein Neustart nötig ist, um die Änderungen anzuwenden."
+
+#: src/pages/settings/Settings.qml:41
+msgid "Default fullscreen state"
+msgstr "Vollbild als Standard"
+
+#: src/pages/settings/Settings.qml:42
+msgid "Should the application launch in fullscreen mode?"
+msgstr "Soll das Programm im Vollbildmodus starten?"
+
+#: src/pages/settings/Settings.qml:57
+msgid "Default console state"
+msgstr "Konsole standardmäßig anzeigen"
+
+#: src/pages/settings/Settings.qml:58
+msgid "Should the console panels start opened?"
+msgstr "Sollen die Konsolenbereiche beim Start geöffnet sein?"
+
+#: src/pages/settings/Settings.qml:73
+msgid "Navigation Drawer State"
+msgstr "Verhalten der Navigationsleiste"
+
+#: src/pages/settings/Settings.qml:74
+msgid "Should the navigation panel remain open, or should it close?"
+msgstr "Soll die Navigationsleiste geöffnet bleiben oder sich schließen?"
+
+#: src/pages/settings/Settings.qml:82
+msgctxt "@option:radio"
+msgid "Automatic"
+msgstr "Automatisch"
+
+#: src/pages/settings/Settings.qml:86
+msgctxt "@option:radio"
+msgid "Always Open"
+msgstr "Immer geöffnet"
+
+#: src/pages/settings/Settings.qml:90
+msgctxt "@option:radio"
+msgid "Manually Opened"
+msgstr "Manuell geöffnet"
+
+#: src/pages/settings/Settings.qml:181
+msgid "Restore Defaults"
+msgstr "Standardeinstellungen wiederherstellen"
+
+#: src/pages/settings/Settings.qml:190
+msgid "OS Settings (read-only)"
+msgstr "Betriebssystem-Einstellungen (schreibgeschützt)"
+
+#: src/pages/settings/Settings.qml:195
+msgid "No system update command is defined."
+msgstr "Es ist kein Befehl zur Systemaktualisierung festgelegt."
+
+#: src/pages/settings/Settings.qml:196
+msgid "System Update Command"
+msgstr "Befehl zur Systemaktualisierung"
+
+#: src/pages/settings/Settings.qml:202
+msgid "No system rollback command is defined."
+msgstr "Es ist kein Befehl zum Zurücksetzen des Systems festgelegt."
+
+#: src/pages/settings/Settings.qml:203
+msgid "System Rollback Command"
+msgstr "Befehl zum Zurücksetzen des Systems"
+
+#: src/pages/settings/Settings.qml:210
+msgid "Allow commands to be cancelled early?"
+msgstr "Vorzeitiges Abbrechen von Befehlen erlauben?"
+
+#: src/pages/settings/Settings.qml:216
+msgid "No announcements/changelogs source is set."
+msgstr "Es ist keine Quelle für Ankündigungen/Änderungsprotokolle festgelegt."
+
+#: src/pages/settings/Settings.qml:217
+msgid "Changelogs RSS feed"
+msgstr "RSS-Feed für Änderungsprotokolle"
+
+#: src/pages/settings/Settings.qml:224
+msgid "Enable the system rebase page"
+msgstr "Seite für den System-Rebase aktivieren"
+
+#: src/pages/system_update/StorageFooter.qml:28
+msgctxt "progress bar displaying used storage space vs total available space"
+msgid "System Drive Used (%1)"
+msgstr "Belegung des Systemlaufwerks (%1)"
+
+#: src/pages/system_update/SystemUpdate.qml:26
+msgid "Start update"
+msgstr "Aktualisierung starten"
+
+#: src/pages/system_update/SystemUpdate.qml:31
+msgid "System Updating"
+msgstr "System wird aktualisiert"
+
+#: src/pages/system_update/SystemUpdate.qml:33
+msgid "Update Started"
+msgstr "Aktualisierung gestartet"
+
+#: src/pages/system_update/SystemUpdate.qml:37
+msgid "Update Failed."
+msgstr "Aktualisierung fehlgeschlagen."
+
+#: src/pages/system_update/SystemUpdate.qml:39
+msgid "Update Failed. Check console for more details."
+msgstr "Aktualisierung fehlgeschlagen. Weitere Details finden Sie in der Konsole."
+
+#: src/pages/system_update/SystemUpdate.qml:47
+msgid "Update Succeeded!"
+msgstr "Aktualisierung erfolgreich!"
+
+#: src/pages/system_update/SystemUpdate.qml:49
+msgid "System Updated!"
+msgstr "System aktualisiert!"
+
+#: src/pages/system_update/SystemUpdate.qml:55
+msgid "You must reboot to apply changes."
+msgstr "Sie müssen das System neu starten, um die Änderungen anzuwenden."
+
+#: src/pages/system_update/SystemUpdate.qml:57
+msgid "No reboot necessary."
+msgstr "Kein Neustart erforderlich."
+
+#: src/pages/system_update/SystemUpdate.qml:92
+msgid "Update Error"
+msgstr "Aktualisierungsfehler"
+
+#: src/pages/system_update/SystemUpdate.qml:98
+msgid "Ok"
+msgstr "OK"
+
+#: src/pages/system_update/SystemUpdate.qml:161
+msgid "Click to update System Image and Software"
+msgstr "Klicken, um Systemabbild und Programme zu aktualisieren"
+
+#: src/pages/system_update/SystemUpdate.qml:170
+msgctxt "label, last update to the system."
+msgid "Last Update"
+msgstr "Letzte Aktualisierung"
+
+#: src/pages/system_update/SystemUpdate.qml:172
+msgid "Right now!"
+msgstr "Gerade eben!"
+
+#: src/pages/system_update/SystemUpdate.qml:209
+msgid "The System Update command is not defined."
+msgstr "Der Befehl zur Systemaktualisierung ist nicht festgelegt."
+
+#: src/pages/system_update/SystemUpdate.qml:210
+msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
+msgstr "Stellen Sie sicher, dass die Konfigurationsdatei (/etc/bazzite-updater/config.ini) vorhanden ist."
+
+#: src/pages/system_update/SystemUpdate.qml:357
+msgid "%1 Layered package"
+msgid_plural "%1 Layered packages"
+msgstr[0] "%1 überlagertes Paket"
+msgstr[1] "%1 überlagerte Pakete"
