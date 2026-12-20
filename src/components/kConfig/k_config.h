@@ -68,6 +68,10 @@ public:
     {
         return getValue(u"Commands"_s, u"systemUpdateCommand"_s);
     }
+    QString automaticUpdateTimer() const
+    {
+        return getValue(u"Commands"_s, u"automaticUpdateTimer"_s).trimmed();
+    }
     QString systemRollbackCommand() const
     {
         return getValue(u"Commands"_s, u"systemRollbackCommand"_s);
