@@ -88,3 +88,8 @@ QString AppConfig::getValue(const QString &group, const QString &key, const QStr
     const auto keyIt = groupMap.constFind(key);
     return keyIt != groupMap.constEnd() ? keyIt.value().toString() : fallback;
 }
+
+bool AppConfig::isTrue(const QString &text) const
+{
+    return text.compare(u"true"_s, Qt::CaseInsensitive) == 0;
+}

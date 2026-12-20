@@ -44,6 +44,7 @@ public:
     Q_PROPERTY(QString systemUpdateCommand READ systemUpdateCommand CONSTANT)
     Q_PROPERTY(QString systemRollbackCommand READ systemRollbackCommand CONSTANT)
     Q_PROPERTY(bool rebaseEnabled READ rebaseEnabled CONSTANT)
+    Q_PROPERTY(bool disableAutoUpdateNotification READ disableAutoUpdateNotification CONSTANT)
 
     QVariantList rebaseTargets;
 
@@ -62,7 +63,7 @@ public:
     }
     bool allowEarlyExit() const
     {
-        return getValue(u"Commands"_s, u"allowEarlyExit"_s, u"false"_s).trimmed().compare(u"true"_s, Qt::CaseInsensitive) == 0;
+        return isTrue(getValue(u"Commands"_s, u"allowEarlyExit"_s, u"false"_s).trimmed());
     }
     QString systemUpdateCommand() const
     {
@@ -78,11 +79,16 @@ public:
     }
     bool rebaseEnabled() const
     {
-        return getValue(u"Rebase"_s, u"enabled"_s, u"false"_s).trimmed().compare(u"true"_s, Qt::CaseInsensitive) == 0;
+        return isTrue(getValue(u"Rebase"_s, u"enabled"_s, u"false"_s).trimmed());
+    }
+    bool disableAutoUpdateNotification() const
+    {
+        return isTrue(getValue(u"Commands"_s, u"disableAutoUpdateNotification"_s, u"false"_s).trimmed());
     }
 
 private:
     QString getValue(const QString &group, const QString &key, const QString &fallback = QString()) const;
+    bool isTrue(const QString &text) const;
     void loadIni();
     void loadRebaseTargets();
     void loadAppName();
