@@ -462,7 +462,7 @@ msgstr "vše"
 #: src/pages/rebase_page/FCSystemImage.qml:99
 msgctxt "Features for the current system image"
 msgid "The features of this image are unknown."
-msgstr ""
+msgstr "Funkce tohoto obrazu nejsou známy."
 
 #: src/pages/rebase_page/FCSystemImage.qml:131
 msgid ""
