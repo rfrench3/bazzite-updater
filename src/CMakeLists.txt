@@ -18,6 +18,8 @@ target_sources(bazzite-updater
     utils.h
     utils.cpp
     resources.qrc
+    ${PG_DIR}/settings/update_timer.h
+    ${PG_DIR}/settings/update_timer.cpp
     ${PG_DIR}/system_update/system_update.h
     ${PG_DIR}/system_update/system_update.cpp
     ${PG_DIR}/system_update/update_steps_model.h
@@ -38,6 +40,7 @@ target_sources(bazzite-updater
 
 target_include_directories(bazzite-updater
     PRIVATE
+    ${PG_DIR}/settings
     ${PG_DIR}/system_update
     ${PG_DIR}/other_utils
     ${PG_DIR}/rebase_page

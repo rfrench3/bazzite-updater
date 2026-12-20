@@ -53,6 +53,12 @@ example:
 {"module":"brew","output":"Module succeeded.", "exit_code":0}
 ```
 
+## Automatic updates
+
+Set `automaticUpdateTimer` in the `[Commands]` section of `config.ini` to the systemd timer that schedules updates. Bazzite uses `uupd.timer`. Omit the key to hide the switch in Settings.
+
+The switch runs `systemctl enable --now` or `systemctl disable --now` on that timer. The change applies to all users and takes effect immediately. Users can still run updates manually. Turning off the timer does not stop an update in progress.
+
 ## KAboutData_OS.json
 
 KAboutData_OS.json is able to use certain placeholder values to automatically

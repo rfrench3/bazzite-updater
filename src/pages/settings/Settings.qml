@@ -186,6 +186,32 @@ AppPage {
         }
     }
 
+    FC.FormCard {
+        Layout.topMargin: Kirigami.Units.mediumSpacing
+        visible: UpdateTimer.state !== UpdateTimer.Unavailable
+
+        Component.onCompleted: UpdateTimer.refresh()
+
+        FC.FormSwitchDelegate {
+            text: i18n("Automatic updates")
+            description: AppState.isGamescopeSession
+                ? i18n("Open Settings in desktop mode to change automatic updates.")
+                : i18n("Install updates automatically for all users.")
+            checked: UpdateTimer.state === UpdateTimer.Enabled
+            enabled: !UpdateTimer.busy && !AppState.isGamescopeSession
+
+            onToggled: UpdateTimer.setEnabled(checked)
+        }
+
+        Connections {
+            target: UpdateTimer
+
+            function onChangeFailed() {
+                showPassiveNotification(i18n("Could not change automatic updates."), Kirigami.long);
+            }
+        }
+    }
+
     FC.FormHeader {
         title: i18n("OS Settings (read-only)")
     }
