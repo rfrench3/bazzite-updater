@@ -186,8 +186,14 @@ AppPage {
         }
     }
 
+    FC.FormHeader {
+        title: i18n("OS Settings")
+        // This needs to be visible when any OS-level togglable setting is visible, for now there's only one of those
+        visible: autoUpdateCard.visible
+    }
+
     FC.FormCard {
-        Layout.topMargin: Kirigami.Units.mediumSpacing
+        id: autoUpdateCard
         visible: UpdateTimer.state !== UpdateTimer.Unavailable
 
         Component.onCompleted: UpdateTimer.refresh()

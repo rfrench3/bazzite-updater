@@ -170,65 +170,71 @@ msgctxt "@title"
 msgid "About Application"
 msgstr "Sobre o aplicativo"
 
-#: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:307
+#: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:323
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "Sobre %1"
 
-#: src/pages/Main.qml:250 src/pages/system_update/SystemUpdate.qml:21
+#: src/pages/Main.qml:28
+#, fuzzy
+msgid ""
+"Automatic Updates are disabled. You can enable them in the Settings page."
+msgstr "Iniciar atualização"
+
+#: src/pages/Main.qml:266 src/pages/system_update/SystemUpdate.qml:21
 #: src/pages/system_update/SystemUpdate.qml:120
 msgid "System Update"
 msgstr "Atualização do sistema"
 
-#: src/pages/Main.qml:262 src/pages/other_utils/OtherUtils.qml:18
+#: src/pages/Main.qml:278 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
 msgstr "Outros utilitários"
 
-#: src/pages/Main.qml:274 src/pages/rebase_page/RebasePage.qml:31
+#: src/pages/Main.qml:290 src/pages/rebase_page/RebasePage.qml:31
 msgid "Rebase Helper"
 msgstr "Assistente de rebase"
 
-#: src/pages/Main.qml:286 src/pages/rss_feed/RssPage.qml:22
+#: src/pages/Main.qml:302 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
 msgstr "Avisos"
 
-#: src/pages/Main.qml:298 src/pages/settings/Settings.qml:17
+#: src/pages/Main.qml:314 src/pages/settings/Settings.qml:17
 msgid "Settings"
 msgstr "Configurações"
 
-#: src/pages/Main.qml:316
+#: src/pages/Main.qml:332
 #, fuzzy
 msgctxt "About <configured name for this application>"
 msgid "About %1"
 msgstr "Sobre %1"
 
-#: src/pages/Main.qml:329
+#: src/pages/Main.qml:345
 msgid "Reboot System"
 msgstr "Reiniciar o sistema"
 
-#: src/pages/Main.qml:340
+#: src/pages/Main.qml:356
 msgid "Quit"
 msgstr "Sair"
 
-#: src/pages/Main.qml:356
+#: src/pages/Main.qml:372
 msgctxt "@title:window"
 msgid "Reboot System"
 msgstr "Reiniciar o sistema"
 
-#: src/pages/Main.qml:361
+#: src/pages/Main.qml:377
 msgid "This will reboot the system."
 msgstr "O sistema será reiniciado."
 
-#: src/pages/Main.qml:366
+#: src/pages/Main.qml:382
 msgid "Reboot"
 msgstr "Reiniciar"
 
-#: src/pages/Main.qml:372 src/pages/Main.qml:449
+#: src/pages/Main.qml:388 src/pages/Main.qml:465
 #: src/pages/rebase_page/RebasePage.qml:200
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: src/pages/Main.qml:389
+#: src/pages/Main.qml:405
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
@@ -236,20 +242,20 @@ msgstr ""
 "Não foi possível reiniciar o computador pelo aplicativo. Reinicie-o pelo "
 "menu do sistema para aplicar as alterações."
 
-#: src/pages/Main.qml:395
+#: src/pages/Main.qml:411
 msgid "Exit Application"
 msgstr "Sair do aplicativo"
 
-#: src/pages/Main.qml:402
+#: src/pages/Main.qml:418
 msgid "You must reboot to apply system updates."
 msgstr ""
 "Você precisa reiniciar o computador para aplicar as atualizações do sistema."
 
-#: src/pages/Main.qml:402
+#: src/pages/Main.qml:418
 msgid "No command is running, you may exit safely."
 msgstr "Nenhum comando está em execução; você pode sair com segurança."
 
-#: src/pages/Main.qml:405
+#: src/pages/Main.qml:421
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
@@ -257,7 +263,7 @@ msgstr ""
 "Não saia do aplicativo antes que o comando em execução termine. Sair antes "
 "pode danificar o sistema."
 
-#: src/pages/Main.qml:407
+#: src/pages/Main.qml:423
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
@@ -265,11 +271,11 @@ msgstr ""
 "Se você sair do aplicativo antes que o comando em execução termine, as "
 "alterações talvez não sejam aplicadas."
 
-#: src/pages/Main.qml:417
+#: src/pages/Main.qml:433
 msgid "Do not show this again"
 msgstr "Não mostrar novamente"
 
-#: src/pages/Main.qml:442
+#: src/pages/Main.qml:458
 msgctxt "dialog to exit the application"
 msgid "Exit"
 msgstr "Sair"
@@ -663,38 +669,59 @@ msgid "Restore Defaults"
 msgstr "Restaurar padrões"
 
 #: src/pages/settings/Settings.qml:190
+msgid "OS Settings"
+msgstr "Configurações do sistema operacional"
+
+#: src/pages/settings/Settings.qml:202
+#, fuzzy
+msgid "Automatic updates"
+msgstr "Iniciar atualização"
+
+#: src/pages/settings/Settings.qml:204
+msgid "Open Settings in desktop mode to change automatic updates."
+msgstr ""
+
+#: src/pages/settings/Settings.qml:205
+msgid "Install updates automatically for all users."
+msgstr ""
+
+#: src/pages/settings/Settings.qml:216
+msgid "Could not change automatic updates."
+msgstr ""
+
+#: src/pages/settings/Settings.qml:222
 msgid "OS Settings (read-only)"
 msgstr "Configurações do sistema operacional (somente leitura)"
 
-#: src/pages/settings/Settings.qml:195
+#: src/pages/settings/Settings.qml:227
 msgid "No system update command is defined."
 msgstr "Nenhum comando de atualização do sistema foi definido."
 
-#: src/pages/settings/Settings.qml:196
+#: src/pages/settings/Settings.qml:228
 msgid "System Update Command"
 msgstr "Comando de atualização do sistema"
 
-#: src/pages/settings/Settings.qml:202
+#: src/pages/settings/Settings.qml:234
 msgid "No system rollback command is defined."
 msgstr "Nenhum comando de reversão do sistema foi definido."
 
-#: src/pages/settings/Settings.qml:203
+#: src/pages/settings/Settings.qml:235
 msgid "System Rollback Command"
 msgstr "Comando de reversão do sistema"
 
-#: src/pages/settings/Settings.qml:210
+#: src/pages/settings/Settings.qml:242
 msgid "Allow commands to be cancelled early?"
 msgstr "Permitir o cancelamento antecipado de comandos?"
 
-#: src/pages/settings/Settings.qml:216
+#: src/pages/settings/Settings.qml:248
 msgid "No announcements/changelogs source is set."
 msgstr "Nenhuma fonte de avisos/registros de alterações foi definida."
 
-#: src/pages/settings/Settings.qml:217
+#: src/pages/settings/Settings.qml:249
 msgid "Changelogs RSS feed"
 msgstr "Feed RSS de registros de alterações"
 
-#: src/pages/settings/Settings.qml:224
+#: src/pages/settings/Settings.qml:256
 msgid "Enable the system rebase page"
 msgstr "Ativar a página de rebase do sistema"
 

@@ -176,64 +176,70 @@ msgctxt "@title"
 msgid "About Application"
 msgstr "Про застосунок"
 
-#: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:307
+#: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:323
 msgctxt "About (user's OS)"
 msgid "About %1"
 msgstr "Про %1"
 
-#: src/pages/Main.qml:250 src/pages/system_update/SystemUpdate.qml:21
+#: src/pages/Main.qml:28
+#, fuzzy
+msgid ""
+"Automatic Updates are disabled. You can enable them in the Settings page."
+msgstr "Автоматично"
+
+#: src/pages/Main.qml:266 src/pages/system_update/SystemUpdate.qml:21
 #: src/pages/system_update/SystemUpdate.qml:120
 msgid "System Update"
 msgstr "Оновлення системи"
 
-#: src/pages/Main.qml:262 src/pages/other_utils/OtherUtils.qml:18
+#: src/pages/Main.qml:278 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
 msgstr "Інші інструменти"
 
-#: src/pages/Main.qml:274 src/pages/rebase_page/RebasePage.qml:31
+#: src/pages/Main.qml:290 src/pages/rebase_page/RebasePage.qml:31
 msgid "Rebase Helper"
 msgstr "Помічник перебазування"
 
-#: src/pages/Main.qml:286 src/pages/rss_feed/RssPage.qml:22
+#: src/pages/Main.qml:302 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
 msgstr "Оголошення"
 
-#: src/pages/Main.qml:298 src/pages/settings/Settings.qml:17
+#: src/pages/Main.qml:314 src/pages/settings/Settings.qml:17
 msgid "Settings"
 msgstr "Параметри"
 
-#: src/pages/Main.qml:316
+#: src/pages/Main.qml:332
 msgctxt "About <configured name for this application>"
 msgid "About %1"
 msgstr "Про застосунок «%1»"
 
-#: src/pages/Main.qml:329
+#: src/pages/Main.qml:345
 msgid "Reboot System"
 msgstr "Перезавантажити систему"
 
-#: src/pages/Main.qml:340
+#: src/pages/Main.qml:356
 msgid "Quit"
 msgstr "Вийти"
 
-#: src/pages/Main.qml:356
+#: src/pages/Main.qml:372
 msgctxt "@title:window"
 msgid "Reboot System"
 msgstr "Перезавантажити систему"
 
-#: src/pages/Main.qml:361
+#: src/pages/Main.qml:377
 msgid "This will reboot the system."
 msgstr "Систему буде перезавантажено."
 
-#: src/pages/Main.qml:366
+#: src/pages/Main.qml:382
 msgid "Reboot"
 msgstr "Перезавантажити"
 
-#: src/pages/Main.qml:372 src/pages/Main.qml:449
+#: src/pages/Main.qml:388 src/pages/Main.qml:465
 #: src/pages/rebase_page/RebasePage.qml:200
 msgid "Cancel"
 msgstr "Скасувати"
 
-#: src/pages/Main.qml:389
+#: src/pages/Main.qml:405
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
@@ -241,19 +247,19 @@ msgstr ""
 "Не вдалося перезавантажити систему. Щоб застосувати зміни, перезавантажте її "
 "через системне меню."
 
-#: src/pages/Main.qml:395
+#: src/pages/Main.qml:411
 msgid "Exit Application"
 msgstr "Вийти із застосунку"
 
-#: src/pages/Main.qml:402
+#: src/pages/Main.qml:418
 msgid "You must reboot to apply system updates."
 msgstr "Щоб застосувати оновлення, перезавантажте систему."
 
-#: src/pages/Main.qml:402
+#: src/pages/Main.qml:418
 msgid "No command is running, you may exit safely."
 msgstr "Жодної команди не запущено, можете безпечно вийти."
 
-#: src/pages/Main.qml:405
+#: src/pages/Main.qml:421
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
@@ -261,7 +267,7 @@ msgstr ""
 "Не варто виходити із застосунку до завершення поточної команди. Якщо вийти "
 "зарано, це може зламати вашу систему."
 
-#: src/pages/Main.qml:407
+#: src/pages/Main.qml:423
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
@@ -269,11 +275,11 @@ msgstr ""
 "Якщо вийти із застосунку до завершення поточної команди, команда може не "
 "застосувати зміни."
 
-#: src/pages/Main.qml:417
+#: src/pages/Main.qml:433
 msgid "Do not show this again"
 msgstr "Більше не показувати"
 
-#: src/pages/Main.qml:442
+#: src/pages/Main.qml:458
 msgctxt "dialog to exit the application"
 msgid "Exit"
 msgstr "Вийти"
@@ -674,38 +680,59 @@ msgid "Restore Defaults"
 msgstr "Відновити типові"
 
 #: src/pages/settings/Settings.qml:190
+msgid "OS Settings"
+msgstr "Параметри системи"
+
+#: src/pages/settings/Settings.qml:202
+#, fuzzy
+msgid "Automatic updates"
+msgstr "Автоматично"
+
+#: src/pages/settings/Settings.qml:204
+msgid "Open Settings in desktop mode to change automatic updates."
+msgstr ""
+
+#: src/pages/settings/Settings.qml:205
+msgid "Install updates automatically for all users."
+msgstr ""
+
+#: src/pages/settings/Settings.qml:216
+msgid "Could not change automatic updates."
+msgstr ""
+
+#: src/pages/settings/Settings.qml:222
 msgid "OS Settings (read-only)"
 msgstr "Параметри системи (лише для читання)"
 
-#: src/pages/settings/Settings.qml:195
+#: src/pages/settings/Settings.qml:227
 msgid "No system update command is defined."
 msgstr "Команду оновлення системи не визначено."
 
-#: src/pages/settings/Settings.qml:196
+#: src/pages/settings/Settings.qml:228
 msgid "System Update Command"
 msgstr "Команда для оновлення системи"
 
-#: src/pages/settings/Settings.qml:202
+#: src/pages/settings/Settings.qml:234
 msgid "No system rollback command is defined."
 msgstr "Команду відкату системи не визначено."
 
-#: src/pages/settings/Settings.qml:203
+#: src/pages/settings/Settings.qml:235
 msgid "System Rollback Command"
 msgstr "Команда для відкату системи"
 
-#: src/pages/settings/Settings.qml:210
+#: src/pages/settings/Settings.qml:242
 msgid "Allow commands to be cancelled early?"
 msgstr "Дозволити скасовувати команди завчасно?"
 
-#: src/pages/settings/Settings.qml:216
+#: src/pages/settings/Settings.qml:248
 msgid "No announcements/changelogs source is set."
 msgstr "Джерело оголошень і переліку змін не задано."
 
-#: src/pages/settings/Settings.qml:217
+#: src/pages/settings/Settings.qml:249
 msgid "Changelogs RSS feed"
 msgstr "RSS-стрічка переліку змін"
 
-#: src/pages/settings/Settings.qml:224
+#: src/pages/settings/Settings.qml:256
 msgid "Enable the system rebase page"
 msgstr "Увімкнути сторінку перебазування системи"
 

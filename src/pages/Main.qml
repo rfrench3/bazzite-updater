@@ -18,6 +18,24 @@ import io.github.rfrench3.controllable
 StatefulApp.StatefulWindow {
     id: root
 
+    Connections {
+        id: autoUpdateCheck
+        target: UpdateTimer
+        enabled: false
+
+        function onStateChanged() {
+            if (UpdateTimer.state === UpdateTimer.Disabled)
+                root.showPassiveNotification(i18n("Automatic Updates are disabled. You can enable them in the Settings page."), Kirigami.long);
+            enabled = false;
+        }
+    }
+    Component.onCompleted: {
+        if (AppConfig.disableAutoUpdateNotification === true)
+            return;
+        autoUpdateCheck.enabled = true;
+        UpdateTimer.refresh()
+    }
+
     // TODO: improve logic for non-atomic systems
     readonly property bool rebootNeeded: {
         if (AppData.ostree.valid)
