@@ -180,10 +180,11 @@ msgid "About %1"
 msgstr "O systému %1"
 
 #: src/pages/Main.qml:28
-#, fuzzy
 msgid ""
 "Automatic Updates are disabled. You can enable them in the Settings page."
-msgstr "Automaticky"
+msgstr ""
+"Automatické aktualizace jsou zakázány. Můžete je povolit na stránce "
+"Nastavení."
 
 #: src/pages/Main.qml:266 src/pages/system_update/SystemUpdate.qml:21
 #: src/pages/system_update/SystemUpdate.qml:120
@@ -681,21 +682,21 @@ msgid "OS Settings"
 msgstr "Nastavení OS"
 
 #: src/pages/settings/Settings.qml:202
-#, fuzzy
 msgid "Automatic updates"
-msgstr "Automaticky"
+msgstr "Automatické aktualizace"
 
 #: src/pages/settings/Settings.qml:204
 msgid "Open Settings in desktop mode to change automatic updates."
 msgstr ""
+"Chcete-li změnit automatické aktualizace, otevřete Nastavení v režimu plochy."
 
 #: src/pages/settings/Settings.qml:205
 msgid "Install updates automatically for all users."
-msgstr ""
+msgstr "Automaticky instalovat aktualizace pro všechny uživatele."
 
 #: src/pages/settings/Settings.qml:216
 msgid "Could not change automatic updates."
-msgstr ""
+msgstr "Automatické aktualizace se nepodařilo změnit."
 
 #: src/pages/settings/Settings.qml:222
 msgid "OS Settings (read-only)"
