@@ -196,7 +196,7 @@ msgstr "Оновлення системи"
 msgid "Other Utilities"
 msgstr "Інші інструменти"
 
-#: src/pages/Main.qml:292 src/pages/rebase_page/RebasePage.qml:24
+#: src/pages/Main.qml:292 src/pages/rebase_page/RebasePage.qml:21
 msgid "Rebase Helper"
 msgstr "Помічник перебазування"
 
@@ -235,7 +235,7 @@ msgid "Reboot"
 msgstr "Перезавантажити"
 
 #: src/pages/Main.qml:390 src/pages/Main.qml:467
-#: src/pages/rebase_page/RebasePage.qml:185
+#: src/pages/rebase_page/RebasePage.qml:181 src/pages/settings/Settings.qml:262
 msgid "Cancel"
 msgstr "Скасувати"
 
@@ -327,7 +327,7 @@ msgstr ""
 "можуть завершуватися помилкою."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:88
-#: src/pages/rebase_page/RebasePage.qml:56
+#: src/pages/rebase_page/RebasePage.qml:52
 msgid ""
 "Certain features, such as managing layered packages and rebasing, require "
 "your password and are only available in desktop mode. Please open %1 in "
@@ -346,7 +346,7 @@ msgid "Remove selected packages"
 msgstr "Видалити вибрані пакунки"
 
 #: src/pages/other_utils/OtherUtils.qml:23
-#: src/pages/rebase_page/RebasePage.qml:29
+#: src/pages/rebase_page/RebasePage.qml:26
 #: src/pages/system_update/SystemUpdate.qml:69
 msgid "Toggle Console"
 msgstr "Перемкнути консоль"
@@ -488,27 +488,27 @@ msgctxt "List of tags classified as stable, testing, etc"
 msgid "List of %1 tags"
 msgstr "Список тегів: %1"
 
-#: src/pages/rebase_page/RebasePage.qml:62
+#: src/pages/rebase_page/RebasePage.qml:58
 msgid "Current System Image"
 msgstr "Поточний образ системи"
 
-#: src/pages/rebase_page/RebasePage.qml:80
+#: src/pages/rebase_page/RebasePage.qml:76
 msgid "Available System Images"
 msgstr "Доступні образи системи"
 
-#: src/pages/rebase_page/RebasePage.qml:85
+#: src/pages/rebase_page/RebasePage.qml:81
 msgid "Filter by Features"
 msgstr "Фільтрувати за можливостями"
 
-#: src/pages/rebase_page/RebasePage.qml:131
+#: src/pages/rebase_page/RebasePage.qml:127
 msgid "Results (%1)"
 msgstr "Результати (%1)"
 
-#: src/pages/rebase_page/RebasePage.qml:166
+#: src/pages/rebase_page/RebasePage.qml:162
 msgid "Confirm rebase"
 msgstr "Підтвердити перебазування"
 
-#: src/pages/rebase_page/RebasePage.qml:167
+#: src/pages/rebase_page/RebasePage.qml:163
 msgid ""
 "This will take a long time, and you will need to restart afterwards to apply "
 "the changes.\n"
@@ -526,16 +526,16 @@ msgstr ""
 "датою або версією, ви не отримуватимете оновлень безпеки й нових функцій "
 "системи, доки не повернетеся на основний тег."
 
-#: src/pages/rebase_page/RebasePage.qml:173
+#: src/pages/rebase_page/RebasePage.qml:169
 msgid "The rebase succeeded! Restart to apply changes."
 msgstr ""
 "Перебазування завершено! Щоб застосувати зміни, перезавантажте систему."
 
-#: src/pages/rebase_page/RebasePage.qml:175
+#: src/pages/rebase_page/RebasePage.qml:171
 msgid "The rebase failed. Check the console for more information."
 msgstr "Не вдалося перебазувати. Докладнішу інформацію можна знайти в консолі."
 
-#: src/pages/rebase_page/RebasePage.qml:181
+#: src/pages/rebase_page/RebasePage.qml:177 src/pages/settings/Settings.qml:258
 msgctxt "Dialog confirmation"
 msgid "Ok"
 msgstr "Гаразд"
@@ -655,79 +655,96 @@ msgstr "Стан панелі навігації"
 msgid "Should the navigation panel remain open, or should it close?"
 msgstr "Чи повинна панель навігації залишатися відкритою, чи закриватися?"
 
-#: src/pages/settings/Settings.qml:82
+#: src/pages/settings/Settings.qml:83
 msgctxt "@option:radio"
 msgid "Automatic"
 msgstr "Автоматично"
 
-#: src/pages/settings/Settings.qml:86
+#: src/pages/settings/Settings.qml:87
 msgctxt "@option:radio"
 msgid "Always Open"
 msgstr "Завжди відкрита"
 
-#: src/pages/settings/Settings.qml:90
+#: src/pages/settings/Settings.qml:91
 msgctxt "@option:radio"
 msgid "Manually Opened"
 msgstr "Відкривається вручну"
 
-#: src/pages/settings/Settings.qml:181
+#: src/pages/settings/Settings.qml:182
 msgid "Restore Defaults"
 msgstr "Відновити типові"
 
-#: src/pages/settings/Settings.qml:190
+#: src/pages/settings/Settings.qml:191
 msgid "OS Settings"
 msgstr "Параметри системи"
 
-#: src/pages/settings/Settings.qml:202
+#: src/pages/settings/Settings.qml:204
 #, fuzzy
 msgid "Automatic updates"
 msgstr "Автоматично"
 
-#: src/pages/settings/Settings.qml:204
+#: src/pages/settings/Settings.qml:206
 msgid "Open Settings in desktop mode to change automatic updates."
 msgstr ""
 
-#: src/pages/settings/Settings.qml:205
+#: src/pages/settings/Settings.qml:207
 msgid "Install updates automatically for all users."
 msgstr ""
 
-#: src/pages/settings/Settings.qml:216
+#: src/pages/settings/Settings.qml:224
 msgid "Could not change automatic updates."
 msgstr ""
 
-#: src/pages/settings/Settings.qml:222
+#: src/pages/settings/Settings.qml:231
+#, fuzzy
+msgid "Disable Automatic Updates?"
+msgstr "Автоматично"
+
+#: src/pages/settings/Settings.qml:232
+msgid ""
+"If you disable automatic updates you will miss out on automatic fixes for "
+"security vulnerabilities and bugs, new features, improved hardware support, "
+"and more.<br><b>There will be no reminders if you forget to update. You "
+"should not leave automatic updates off for long periods of time.</b>"
+msgstr ""
+
+#: src/pages/settings/Settings.qml:242
+msgid "I understand the risks."
+msgstr ""
+
+#: src/pages/settings/Settings.qml:270
 msgid "OS Settings (read-only)"
 msgstr "Параметри системи (лише для читання)"
 
-#: src/pages/settings/Settings.qml:227
+#: src/pages/settings/Settings.qml:275
 msgid "No system update command is defined."
 msgstr "Команду оновлення системи не визначено."
 
-#: src/pages/settings/Settings.qml:228
+#: src/pages/settings/Settings.qml:276
 msgid "System Update Command"
 msgstr "Команда для оновлення системи"
 
-#: src/pages/settings/Settings.qml:234
+#: src/pages/settings/Settings.qml:282
 msgid "No system rollback command is defined."
 msgstr "Команду відкату системи не визначено."
 
-#: src/pages/settings/Settings.qml:235
+#: src/pages/settings/Settings.qml:283
 msgid "System Rollback Command"
 msgstr "Команда для відкату системи"
 
-#: src/pages/settings/Settings.qml:242
+#: src/pages/settings/Settings.qml:290
 msgid "Allow commands to be cancelled early?"
 msgstr "Дозволити скасовувати команди завчасно?"
 
-#: src/pages/settings/Settings.qml:248
+#: src/pages/settings/Settings.qml:296
 msgid "No announcements/changelogs source is set."
 msgstr "Джерело оголошень і переліку змін не задано."
 
-#: src/pages/settings/Settings.qml:249
+#: src/pages/settings/Settings.qml:297
 msgid "Changelogs RSS feed"
 msgstr "RSS-стрічка переліку змін"
 
-#: src/pages/settings/Settings.qml:256
+#: src/pages/settings/Settings.qml:304
 msgid "Enable the system rebase page"
 msgstr "Увімкнути сторінку перебазування системи"
 

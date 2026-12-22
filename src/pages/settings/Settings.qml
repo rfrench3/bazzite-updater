@@ -200,14 +200,21 @@ AppPage {
         Component.onCompleted: UpdateTimer.refresh()
 
         FC.FormSwitchDelegate {
+            id: autoUpdateSwitch
             text: i18n("Automatic updates")
             description: AppState.isGamescopeSession
                 ? i18n("Open Settings in desktop mode to change automatic updates.")
                 : i18n("Install updates automatically for all users.")
-            checked: UpdateTimer.state === UpdateTimer.Enabled
             enabled: !UpdateTimer.busy && !AppState.isGamescopeSession
 
-            onToggled: UpdateTimer.setEnabled(checked)
+            checked: UpdateTimer.state === UpdateTimer.Enabled
+            onToggled: {
+                if (checked === true)
+                    UpdateTimer.setEnabled(checked)
+                else
+                    AppDialogManager.show(autoUpdateDialog)
+                checked = Qt.binding(() => UpdateTimer.state === UpdateTimer.Enabled)
+            }
         }
 
         Connections {
@@ -216,6 +223,46 @@ AppPage {
             function onChangeFailed() {
                 showPassiveNotification(i18n("Could not change automatic updates."), Kirigami.long);
             }
+        }
+
+        AppDialog {
+            id: autoUpdateDialog
+
+            titleStart: i18n("Disable Automatic Updates?")
+            subtitle: i18n("If you disable automatic updates you will miss out on automatic fixes for security vulnerabilities and bugs, new features, improved hardware support, and more.<br><b>There will be no reminders if you forget to update. You should not leave automatic updates off for long periods of time.</b>")
+            standardButtons: Kirigami.Dialog.NoButton
+
+            onAccepted: UpdateTimer.setEnabled(false)
+            onRejected: UpdateTimer.setEnabled(true)
+
+            CheckBox {
+                id: disableAutoUpdateCheckbox
+
+                checked: false
+                text: i18n("I understand the risks.") + GP.Labels.spacer + GP.Labels.tertiary
+                onToggled: disableAutoUpdateConfirm.enabled = checked
+            }
+    
+            Shortcut {
+                sequences: [GP.GamepadKeys.toString(GP.GamepadKeys.TERTIARY)]
+                context: Qt.ApplicationShortcut
+                enabled: autoUpdateDialog.opened
+                onActivated: disableAutoUpdateCheckbox.animateClick()
+            }
+
+            acceptEnabled: disableAutoUpdateConfirm.enabled
+            customFooterActions: [
+                Kirigami.Action {
+                    id: disableAutoUpdateConfirm
+                    enabled: false
+                    text: i18nc("Dialog confirmation", "Ok") + GP.Labels.spacer + GP.Labels.primary
+                    onTriggered: autoUpdateDialog.accept()
+                },
+                Kirigami.Action {
+                    text: i18n("Cancel") + GP.Labels.spacer + GP.Labels.back
+                    onTriggered: autoUpdateDialog.reject()
+                }
+            ]
         }
     }
 
