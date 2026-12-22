@@ -7,8 +7,51 @@
 #include <QQmlEngine>
 #include <QVariantList>
 #include <QVariantMap>
+#include <optional>
+
+using std::nullopt;
+using std::optional;
 
 using namespace Qt::Literals::StringLiterals;
+
+struct image {
+    Q_GADGET
+    QML_VALUE_TYPE(osImage)
+
+    Q_PROPERTY(QString url MEMBER url CONSTANT)
+    Q_PROPERTY(QString name MEMBER name CONSTANT)
+    Q_PROPERTY(QStringList features MEMBER features CONSTANT)
+    Q_PROPERTY(QStringList tags MEMBER tags CONSTANT)
+    Q_PROPERTY(QVariant currentTag READ getCurrentTag CONSTANT) // string or null
+
+public:
+    image() = default;
+    image(const QString &url, const QString &name, const QStringList &features, const QStringList &tags, const optional<QString> &currentTag = nullopt)
+        : url(url)
+        , name(name)
+        , features(features)
+        , tags(tags)
+        , currentTag(currentTag)
+        , valid(true)
+    {
+    }
+
+    QString url, name;
+    QStringList features, tags;
+    optional<QString> currentTag;
+    bool valid = false;
+
+    QVariant getCurrentTag() const
+    {
+        return currentTag.has_value() ? QVariant(currentTag.value()) : QVariant();
+    }
+
+    explicit operator bool() const
+    {
+        return valid;
+    }
+    friend bool operator==(const image &lhs, const image &rhs) = default;
+};
 
 class AppConfig : public QObject
 {
@@ -34,7 +77,7 @@ public:
         return instancePtr;
     }
 
-    Q_PROPERTY(QVariantList rebaseTargets MEMBER rebaseTargets CONSTANT)
+    Q_PROPERTY(QList<image> rebaseTargets MEMBER rebaseTargets CONSTANT)
 
     Q_PROPERTY(QString appName READ appName CONSTANT)
 
@@ -46,7 +89,7 @@ public:
     Q_PROPERTY(bool rebaseEnabled READ rebaseEnabled CONSTANT)
     Q_PROPERTY(bool disableAutoUpdateNotification READ disableAutoUpdateNotification CONSTANT)
 
-    QVariantList rebaseTargets;
+    QList<image> rebaseTargets;
 
     QString appName() const
     { // sourced from the .desktop file

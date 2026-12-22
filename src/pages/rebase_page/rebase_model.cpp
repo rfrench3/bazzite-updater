@@ -6,6 +6,7 @@
 #include "data.h"
 #include "k_config.h"
 #include "utils.h"
+#include <qcontainerfwd.h>
 #include <qguiapplication.h>
 #include <qhashfunctions.h>
 #include <qjsengine.h>
@@ -19,24 +20,21 @@
 #include <qtconcurrentrun.h>
 #include <qvariant.h>
 
-inline const QString KeyUrl = u"url"_s;
-inline const QString KeyName = u"name"_s;
-inline const QString KeyFeatures = u"features"_s;
-inline const QString KeyImages = u"images"_s;
-inline const QString KeyTags = u"tags"_s;
-
-// Only available for the Current system image
-inline const QString KeyCurrentTag = u"currentTag"_s;
-
-// convert set to list
-QVariantList setToList(const QVariantSet &set)
+QStringList listFromSet(QStringSet set)
 {
-    QVariantList list;
+    QStringList list;
     list.reserve(set.size());
-    for (const QVariant &item : set) {
+    for (auto item : set)
         list.append(item);
-    }
     return list;
+}
+QStringSet setFromList(QStringList list)
+{
+    QStringSet set;
+    set.reserve(list.size());
+    for (auto item : list)
+        set.insert(item);
+    return set;
 }
 
 // TODO: pass around the image as the actual image data type instead of parsing strings
@@ -46,74 +44,43 @@ RebaseModel::RebaseModel()
 
     const auto currentDep = appData->getOstree().getCurrentDeployment();
 
-    for (const QVariant &item : appConfig()->rebaseTargets) {
-        auto obj = item.toJsonObject();
+    // look for currentImage to set features and tags
+    for (const image &img : appConfig()->rebaseTargets) {
+        if (u"%1/%2"_s.arg(img.url, img.name) != currentDep.image)
+            continue;
 
-        auto imgs = obj.value(KeyImages).toArray();
-        auto url = obj.value(KeyUrl).toString();
+        int sep = currentDep.image.lastIndexOf(u'/');
+        currentImage = image(currentDep.image.left(sep), currentDep.imageName, img.features, img.tags, currentDep.tag);
+        break;
+    }
 
-        // find the current image to store its features.
-        bool currentFound = false;
-        for (const QJsonValue &img : imgs) {
-            auto imgObj = img.toObject();
+    for (const image &img : appConfig()->rebaseTargets) {
+        for (auto feature : img.features)
+            allFeatures.insert(feature);
 
-            auto imgName = imgObj.value(KeyName).toString();
-            auto imgFeatures = imgObj.value(KeyFeatures).toArray();
+        // current image is displayed separately
+        if (img.url == currentImage.url && img.name == currentImage.name)
+            continue;
 
-            if (currentDep.image == u"%1/%2"_s.arg(url, imgName)) {
-                imgObj.insert(KeyUrl, url);
-                imgObj.insert(KeyCurrentTag, currentDep.tag);
-                currentFound = true;
-                currentImage = imgObj;
-                break;
-            }
-        }
+        bool currentGnome = currentImage.features.contains(u"gnome"_s);
+        bool currentKde = currentImage.features.contains(u"kde"_s);
+        bool imgGnome = img.features.contains(u"gnome"_s);
+        bool imgKde = img.features.contains(u"kde"_s);
 
-        // Create a fallback image
-        if (!currentFound) {
-            QJsonObject obj;
-            int sep = currentDep.image.lastIndexOf(u'/');
-            obj.insert(KeyUrl, currentDep.image.left(sep));
-            obj.insert(KeyName, currentDep.imageName);
-            obj.insert(KeyTags, QJsonArray({currentDep.tag}));
-            obj.insert(KeyCurrentTag, currentDep.tag);
-            obj.insert(KeyFeatures, QJsonArray());
-            currentImage = obj;
-        }
+        // stop rebasing between kde and gnome due to the many issues it causes
+        if ((currentKde && imgGnome) || (currentGnome && imgKde))
+            continue;
 
-        for (const QJsonValue &img : imgs) {
-            auto imgObj = img.toObject();
-            auto imgFeatures = imgObj.value(KeyFeatures).toArray();
-
-            if (currentFound) {
-                auto currentFeatures = currentImage.toJsonObject().value(KeyFeatures).toArray();
-
-                bool currentGnome = currentFeatures.contains(u"gnome"_s);
-                bool currentKde = currentFeatures.contains(u"kde"_s);
-                bool imgGnome = imgFeatures.contains(u"gnome"_s);
-                bool imgKde = imgFeatures.contains(u"kde"_s);
-
-                // hide gnome if kde, hide kde if gnome
-                if ((currentKde && imgGnome) || (currentGnome && imgKde))
-                    continue;
-
-                if (currentFound && img.toObject().value(u"features"_s).toArray() == currentFeatures)
-                    continue;
-            }
-
-            imgObj.insert(KeyUrl, url);
-            targets.append(imgObj);
-        }
+        targets.append(img);
     }
 
     filtered = targets;
 }
 
-void RebaseModel::setFeatures(QVariantList features)
+void RebaseModel::setFeatures(QStringList features)
 {
     m_features.clear();
-    for (const QVariant &item : features)
-        m_features.insert(item);
+    m_features = setFromList(features);
 
     updateFiltered();
     Q_EMIT featuresChanged();
@@ -126,17 +93,12 @@ void RebaseModel::updateFiltered()
     if (m_features.isEmpty()) {
         filtered = targets;
     } else {
-        for (const QVariant &img : targets) {
-            auto obj = img.toJsonObject();
-
-            QVariantSet img_feats;
-            for (const QJsonValue &item : obj.value(KeyFeatures).toArray()) {
-                img_feats.insert(item.toVariant());
-            }
-
-            if (img_feats.contains(m_features)) {
+        for (const image &img : targets) {
+            QStringSet feats;
+            for (auto item : img.features)
+                feats.insert(item);
+            if (feats.contains(m_features))
                 filtered.append(img);
-            }
         }
     }
 

@@ -13,6 +13,8 @@
 #include <QJsonDocument>
 #include <QLoggingCategory>
 #include <QStandardPaths>
+#include <qjsonarray.h>
+#include <qjsonobject.h>
 
 AppConfig::AppConfig()
 {
@@ -44,6 +46,16 @@ void AppConfig::loadIni()
     }
 }
 
+QStringList stringListFromJsonArray(const QJsonArray &arr)
+{
+    QStringList res;
+    res.reserve(arr.size());
+    for (const QJsonValue &v : arr) {
+        res.append(v.toString());
+    }
+    return res;
+}
+
 void AppConfig::loadRebaseTargets()
 {
     QFile rebaseFile(findConfigFile(u"bazzite-updater/rebase-targets.json"_s));
@@ -53,7 +65,21 @@ void AppConfig::loadRebaseTargets()
     }
 
     QJsonDocument doc = QJsonDocument::fromJson(rebaseFile.readAll());
-    rebaseTargets = doc.array().toVariantList();
+    for (auto val : doc.array()) {
+        auto obj = val.toObject();
+
+        const QString url = obj.value(u"url"_s).toString();
+
+        for (auto arr = obj.value(u"images"_s).toArray(); auto val : arr) {
+            auto obj = val.toObject();
+
+            const QString name = obj.value(u"name"_s).toString();
+            const QStringList features = stringListFromJsonArray(obj.value(u"features"_s).toArray());
+            const QStringList tags = stringListFromJsonArray(obj.value(u"tags"_s).toArray());
+
+            rebaseTargets << image(url, name, features, tags);
+        }
+    }
 }
 
 void AppConfig::loadAppName()

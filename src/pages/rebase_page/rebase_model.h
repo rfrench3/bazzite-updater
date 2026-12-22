@@ -4,7 +4,9 @@
 #pragma once
 
 #include "console.h"
+#include "k_config.h"
 
+#include <optional>
 #include <qcontainerfwd.h>
 #include <qjsengine.h>
 #include <qjsonarray.h>
@@ -17,6 +19,12 @@
 #include <qtmetamacros.h>
 #include <qvariant.h>
 
+using std::nullopt;
+using std::optional;
+using QStringSet = QSet<QString>;
+QStringList listFromSet(QStringSet set);
+QStringSet setFromList(QStringList list);
+
 /*
  * TODO: current issues
  * - bootc switch silently continues in the background on app close
@@ -24,22 +32,6 @@
  * - uses pkexec, run0 would be greatly preferable
  * - creates multiple password prompts (check bootc status for bootc compatibility, runs bootc/rpm-ostree rebase which need another)
  */
-
-// Required for QVariantSet.contains(other QVariantSet) to work
-inline size_t qHash(const QVariant &key, size_t seed = 0) noexcept
-{
-    if (key.canConvert<QString>()) {
-        return qHash(key.toString(), seed);
-    }
-
-    return qHash(key.userType(), seed);
-}
-
-using QVariantSet = QSet<QVariant>;
-
-QVariantList setToList(const QVariantSet &set);
-
-// Each QVariant in targets is: { url, name, features[], tags[] }
 
 class RebaseModel : public QObject
 {
@@ -69,17 +61,17 @@ public:
     Console::Model *m_console;
     Q_PROPERTY(Console::Model *consoleModel MEMBER m_console CONSTANT)
 
-    QVariantList targets;
-    Q_PROPERTY(QVariantList targets MEMBER targets CONSTANT)
+    QList<image> targets;
+    Q_PROPERTY(QList<image> targets MEMBER targets CONSTANT)
 
-    QVariantList filtered;
-    Q_PROPERTY(QVariantList filtered MEMBER filtered NOTIFY filteredChanged)
+    QList<image> filtered;
+    Q_PROPERTY(QList<image> filtered MEMBER filtered NOTIFY filteredChanged)
     Q_SIGNAL void filteredChanged();
     void updateFiltered();
 
-    // obtained from the list of rebase targets and image-info.json
-    QVariant currentImage;
-    Q_PROPERTY(QVariant currentImage MEMBER currentImage CONSTANT)
+    // obtained from the list of rebase targets and ostree deployment info
+    image currentImage;
+    Q_PROPERTY(image currentImage MEMBER currentImage CONSTANT)
 
     enum RebaseProgram {
         UNDEFINED,
@@ -90,14 +82,21 @@ public:
     void checkRebaseProgram();
     Q_INVOKABLE void runRebase(QString image, QJSValue callback);
 
-    // change this to update filtered
-    QVariantSet m_features;
-    Q_PROPERTY(QVariantList features READ features WRITE setFeatures NOTIFY featuresChanged)
-    QVariantList features() const
+    QStringSet allFeatures;
+    Q_PROPERTY(QStringList allFeatures READ getAllFeatures CONSTANT)
+    QStringList getAllFeatures() const
     {
-        return setToList(m_features);
+        return listFromSet(allFeatures);
     }
-    void setFeatures(QVariantList val);
+
+    // change this to update filtered
+    QStringSet m_features;
+    Q_PROPERTY(QStringList features READ features WRITE setFeatures NOTIFY featuresChanged)
+    QStringList features() const
+    {
+        return listFromSet(m_features);
+    }
+    void setFeatures(QStringList val);
     Q_SIGNAL void featuresChanged();
 
     // use skopeo list-tags and trim sha256 entries
