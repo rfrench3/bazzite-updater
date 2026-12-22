@@ -75,6 +75,7 @@ AppPage {
         }
         RowLayout {
             Layout.fillWidth: true
+            Layout.margins: Kirigami.Units.smallSpacing
 
             Repeater {
                 model: [
