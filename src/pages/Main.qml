@@ -30,7 +30,7 @@ StatefulApp.StatefulWindow {
         }
     }
     Component.onCompleted: {
-        if (AppConfig.disableAutoUpdateNotification === true)
+        if (AppConfig.disableAutoUpdateNotification === true || AppConfig.allowChangingAutoUpdates === false)
             return;
         autoUpdateCheck.enabled = true;
         UpdateTimer.refresh()

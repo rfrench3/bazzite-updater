@@ -78,55 +78,66 @@ public:
     }
 
     Q_PROPERTY(QList<image> rebaseTargets MEMBER rebaseTargets CONSTANT)
-
-    Q_PROPERTY(QString appName READ appName CONSTANT)
-
-    Q_PROPERTY(QString rssFeedType READ rssFeedType CONSTANT)
-    Q_PROPERTY(QString rssFeed READ rssFeed CONSTANT)
-    Q_PROPERTY(bool allowEarlyExit READ allowEarlyExit CONSTANT)
-    Q_PROPERTY(QString systemUpdateCommand READ systemUpdateCommand CONSTANT)
-    Q_PROPERTY(QString systemRollbackCommand READ systemRollbackCommand CONSTANT)
-    Q_PROPERTY(bool rebaseEnabled READ rebaseEnabled CONSTANT)
-    Q_PROPERTY(bool disableAutoUpdateNotification READ disableAutoUpdateNotification CONSTANT)
-
     QList<image> rebaseTargets;
 
+    Q_PROPERTY(QString appName READ appName CONSTANT)
     QString appName() const
     { // sourced from the .desktop file
         return m_appName;
     }
 
+    Q_PROPERTY(QString rssFeedType READ rssFeedType CONSTANT)
     QString rssFeedType() const
     {
         return getValue(u"General"_s, u"rssFeedType"_s, u"atom"_s);
     }
+
+    Q_PROPERTY(QString rssFeed READ rssFeed CONSTANT)
     QString rssFeed() const
     {
         return getValue(u"General"_s, u"rssFeed"_s);
     }
+
+    Q_PROPERTY(bool allowEarlyExit READ allowEarlyExit CONSTANT)
     bool allowEarlyExit() const
     {
         return isTrue(getValue(u"Commands"_s, u"allowEarlyExit"_s, u"false"_s).trimmed());
     }
+
+    Q_PROPERTY(QString systemUpdateCommand READ systemUpdateCommand CONSTANT)
     QString systemUpdateCommand() const
     {
         return getValue(u"Commands"_s, u"systemUpdateCommand"_s);
     }
-    QString automaticUpdateTimer() const
-    {
-        return getValue(u"Commands"_s, u"automaticUpdateTimer"_s).trimmed();
-    }
+
+    Q_PROPERTY(QString systemRollbackCommand READ systemRollbackCommand CONSTANT)
     QString systemRollbackCommand() const
     {
         return getValue(u"Commands"_s, u"systemRollbackCommand"_s);
     }
+
+    Q_PROPERTY(bool rebaseEnabled READ rebaseEnabled CONSTANT)
     bool rebaseEnabled() const
     {
         return isTrue(getValue(u"Rebase"_s, u"enabled"_s, u"false"_s).trimmed());
     }
+
+    Q_PROPERTY(QString automaticUpdateTimer READ automaticUpdateTimer CONSTANT)
+    QString automaticUpdateTimer() const
+    {
+        return getValue(u"AutomaticUpdates"_s, u"automaticUpdateTimer"_s).trimmed();
+    }
+
+    Q_PROPERTY(bool disableAutoUpdateNotification READ disableAutoUpdateNotification CONSTANT)
     bool disableAutoUpdateNotification() const
     {
-        return isTrue(getValue(u"Commands"_s, u"disableAutoUpdateNotification"_s, u"false"_s).trimmed());
+        return isTrue(getValue(u"AutomaticUpdates"_s, u"disableAutoUpdateNotification"_s, u"false"_s).trimmed());
+    }
+
+    Q_PROPERTY(bool allowChangingAutoUpdates READ allowChangingAutoUpdates CONSTANT)
+    bool allowChangingAutoUpdates() const
+    {
+        return isTrue(getValue(u"AutomaticUpdates"_s, u"allowChangingAutoUpdates"_s, u"false"_s).trimmed());
     }
 
 private:

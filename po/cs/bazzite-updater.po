@@ -234,7 +234,7 @@ msgid "Reboot"
 msgstr "Restartovat"
 
 #: src/pages/Main.qml:390 src/pages/Main.qml:467
-#: src/pages/rebase_page/RebasePage.qml:181 src/pages/settings/Settings.qml:262
+#: src/pages/rebase_page/RebasePage.qml:181 src/pages/settings/Settings.qml:268
 msgid "Cancel"
 msgstr "Zrušit"
 
@@ -533,7 +533,7 @@ msgstr "Rebase proběhl úspěšně! Pro uplatnění změn proveďte restart."
 msgid "The rebase failed. Check the console for more information."
 msgstr "Rebase selhal. Další informace naleznete v konzoli."
 
-#: src/pages/rebase_page/RebasePage.qml:177 src/pages/settings/Settings.qml:258
+#: src/pages/rebase_page/RebasePage.qml:177 src/pages/settings/Settings.qml:264
 msgctxt "Dialog confirmation"
 msgid "Ok"
 msgstr "OK"
@@ -676,29 +676,29 @@ msgstr "Obnovit výchozí nastavení"
 msgid "OS Settings"
 msgstr "Nastavení OS"
 
-#: src/pages/settings/Settings.qml:204
+#: src/pages/settings/Settings.qml:210
 msgid "Automatic updates"
 msgstr "Automatické aktualizace"
 
-#: src/pages/settings/Settings.qml:206
+#: src/pages/settings/Settings.qml:212
 msgid "Open Settings in desktop mode to change automatic updates."
 msgstr ""
 "Chcete-li změnit automatické aktualizace, otevřete Nastavení v režimu plochy."
 
-#: src/pages/settings/Settings.qml:207
+#: src/pages/settings/Settings.qml:213
 msgid "Install updates automatically for all users."
 msgstr "Automaticky instalovat aktualizace pro všechny uživatele."
 
-#: src/pages/settings/Settings.qml:224
+#: src/pages/settings/Settings.qml:230
 msgid "Could not change automatic updates."
 msgstr "Automatické aktualizace se nepodařilo změnit."
 
-#: src/pages/settings/Settings.qml:231
+#: src/pages/settings/Settings.qml:237
 #, fuzzy
 msgid "Disable Automatic Updates?"
 msgstr "Automatické aktualizace"
 
-#: src/pages/settings/Settings.qml:232
+#: src/pages/settings/Settings.qml:238
 msgid ""
 "If you disable automatic updates you will miss out on automatic fixes for "
 "security vulnerabilities and bugs, new features, improved hardware support, "
@@ -706,43 +706,43 @@ msgid ""
 "should not leave automatic updates off for long periods of time.</b>"
 msgstr ""
 
-#: src/pages/settings/Settings.qml:242
+#: src/pages/settings/Settings.qml:248
 msgid "I understand the risks."
 msgstr ""
 
-#: src/pages/settings/Settings.qml:270
+#: src/pages/settings/Settings.qml:286
 msgid "OS Settings (read-only)"
 msgstr "Nastavení OS (pouze pro čtení)"
 
-#: src/pages/settings/Settings.qml:275
+#: src/pages/settings/Settings.qml:291
 msgid "No system update command is defined."
 msgstr "Není definován příkaz pro aktualizaci systému."
 
-#: src/pages/settings/Settings.qml:276
+#: src/pages/settings/Settings.qml:292
 msgid "System Update Command"
 msgstr "Příkaz pro aktualizaci systému"
 
-#: src/pages/settings/Settings.qml:282
+#: src/pages/settings/Settings.qml:298
 msgid "No system rollback command is defined."
 msgstr "Není definován příkaz pro vrácení změn systému."
 
-#: src/pages/settings/Settings.qml:283
+#: src/pages/settings/Settings.qml:299
 msgid "System Rollback Command"
 msgstr "Příkaz pro vrácení změn systému"
 
-#: src/pages/settings/Settings.qml:290
+#: src/pages/settings/Settings.qml:306
 msgid "Allow commands to be cancelled early?"
 msgstr "Umožnit předčasné zrušení příkazů?"
 
-#: src/pages/settings/Settings.qml:296
+#: src/pages/settings/Settings.qml:312
 msgid "No announcements/changelogs source is set."
 msgstr "Není nastaven zdroj oznámení / seznamů změn."
 
-#: src/pages/settings/Settings.qml:297
+#: src/pages/settings/Settings.qml:313
 msgid "Changelogs RSS feed"
 msgstr "RSS kanál se seznamy změn"
 
-#: src/pages/settings/Settings.qml:304
+#: src/pages/settings/Settings.qml:320
 msgid "Enable the system rebase page"
 msgstr "Povolit stránku pro rebase systému"
 
