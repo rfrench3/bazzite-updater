@@ -12,11 +12,15 @@ import io.github.rfrench3.bazzite_updater
 
 FC.FormCard {
     id: root
-    required property string url
-    required property string name
-    required property list<string> features
-    required property list<string> tags
-    property string currentTag: ""
+
+    required property osImage image
+
+    readonly property string url: image.url
+    readonly property string name: image.name
+    readonly property string ref: `${url}/${name}`
+    readonly property list<string> features: image.features
+    readonly property list<string> tags: image.tags
+    readonly property var currentTag: image.currentTag
 
     property bool fetching: false
     property bool hasFetched: false
@@ -48,7 +52,7 @@ FC.FormCard {
     function fetchAllTags(): void {
         fetching = true;
         root.fetchTagsButtonText = i18n("Fetching tags");
-        RebaseModel.getAllTags(`${url}/${name}`, result => {
+        RebaseModel.getAllTags(ref, result => {
             fetching = false;
             hasFetched = true;
             if (result === 1) {
@@ -95,8 +99,8 @@ FC.FormCard {
 
     GPCollapsible {
         id: collapsible
-        text: (root.features.length === 0) ? `${root.url}/${root.name}` : root.features.join(", ")
-        description: (root.features.length === 0) ? i18nc("Features for the current system image", "The features of this image are unknown.") : `${root.url}/${root.name}`
+        text: (root.features.length === 0) ? root.ref : root.features.join(", ")
+        description: (root.features.length === 0) ? "" : root.ref
 
         Repeater {
             id: collapsibleRepeater

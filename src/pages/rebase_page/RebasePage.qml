@@ -13,20 +13,10 @@ import org.kde.kirigamiaddons.formcard as FC
 import io.github.rfrench3.controllable as GP
 import io.github.rfrench3.bazzite_updater
 
-// TODO later
-// - try to get the separators working
-
 AppPage {
     id: page
 
-    readonly property var currentImage: ({
-            url: RebaseModel.currentImage.url,
-            name: RebaseModel.currentImage.name,
-            tags: RebaseModel.currentImage.tags,
-            features: RebaseModel.currentImage.features,
-            currentTag: RebaseModel.currentImage.currentTag,
-            ref: `${RebaseModel.currentImage.url}/${RebaseModel.currentImage.name}`
-        })
+    readonly property osImage currentImage: RebaseModel.currentImage
 
     title: GP.Labels.back + GP.Labels.spacer_large + i18n("Rebase Helper")
 
@@ -43,7 +33,6 @@ AppPage {
     GP.KeyNav.onTertiary: toggleConsole.trigger()
 
     ColumnLayout {
-        id: content
         spacing: 0
 
         Item {
@@ -72,17 +61,12 @@ AppPage {
         FCSystemImage {
             id: currentImage
 
-            url: page.currentImage.url
-            name: page.currentImage.name
-            tags: page.currentImage.tags
-            features: page.currentImage.features
-
-            currentTag: page.currentImage.currentTag
+            image: page.currentImage
 
             onTagClicked: tag => {
                 if (tag === currentTag)
                     return;
-                rebaseDialog.imageRef = page.currentImage.ref;
+                rebaseDialog.imageRef = ref;
                 rebaseDialog.tag = tag;
                 AppDialogManager.show(rebaseDialog);
             }
@@ -93,52 +77,46 @@ AppPage {
             Layout.topMargin: Kirigami.Units.gridUnit
         }
 
-        property var allFeatures: {
-            let set = new Set();
-            let targets = AppConfig.rebaseTargets || [];
-            for (let t of targets) {
-                for (let img of (t.images || [])) {
-                    for (let f of (img.features || []))
-                        set.add(f);
-                }
-            }
-            return Array.from(set).sort();
-        }
-
         FC.FormHeader {
             title: i18n("Filter by Features")
-            visible: content.allFeatures.length > 0
+            visible: RebaseModel.allFeatures.length > 0 
         }
         FC.FormCard {
-            visible: content.allFeatures.length > 0
+            visible: RebaseModel.allFeatures.length > 0
 
             GridLayout {
                 Layout.fillWidth: true
                 columns: 4
+                Layout.margins: Kirigami.Units.smallSpacing
 
                 Repeater {
+                    // If the current image has gnome/kde listed then all incompatible
+                    // images are already removed, so they have no use
                     readonly property var filteredModel: {
                         if (currentImage.features.includes("kde") || currentImage.features.includes("gnome"))
-                            return content.allFeatures.filter(f => (f !== "kde" && f !== "gnome"));
+                            return RebaseModel.allFeatures.filter(f => (f !== "kde" && f !== "gnome"));
                         else
-                            return content.allFeatures;
+                            return RebaseModel.allFeatures;   
                     }
 
                     model: filteredModel
                     delegate: Button {
+                        id: filterDelegate
                         required property string modelData
                         text: modelData
                         Layout.fillWidth: true
                         checkable: true
                         flat: true
-                        visible: enabled
 
-                        onCheckedChanged: {
+                        checked: RebaseModel.features.includes(filterDelegate.modelData)
+                        
+                        onToggled: {
                             if (checked) {
                                 RebaseModel.features = RebaseModel.features.concat([modelData]);
                             } else {
                                 RebaseModel.features = RebaseModel.features.filter(f => f !== modelData);
                             }
+                            checked = Qt.binding(() => RebaseModel.features.includes(filterDelegate.modelData));
                         }
                     }
                 }
@@ -155,9 +133,12 @@ AppPage {
             delegate: FCSystemImage {
                 id: imageCard
                 Layout.topMargin: Kirigami.Units.mediumSpacing
+                
+                required property osImage modelData
+                image: modelData
 
                 onTagClicked: tag => {
-                    rebaseDialog.imageRef = `${imageCard.url}/${imageCard.name}`;
+                    rebaseDialog.imageRef = ref;
                     rebaseDialog.tag = tag;
                     AppDialogManager.show(rebaseDialog);
                 }
@@ -172,7 +153,7 @@ AppPage {
         property string tag: ""
 
         readonly property string subtitleImage: {
-            if (imageRef === page.currentImage.ref)
+            if (imageRef === `${page.currentImage.url}/${page.currentImage.name}`)
                 return tag;
             else
                 return `${imageRef}:${tag}`;
@@ -205,7 +186,7 @@ AppPage {
 
     ConsoleDrawer {
         id: consoleDrawer
-                                pageFocus: page.activeFocus
+        pageFocus: page.activeFocus
         model: RebaseModel.consoleModel
     }
 }
