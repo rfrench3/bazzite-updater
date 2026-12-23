@@ -694,9 +694,8 @@ msgid "Could not change automatic updates."
 msgstr "Automatické aktualizace se nepodařilo změnit."
 
 #: src/pages/settings/Settings.qml:237
-#, fuzzy
 msgid "Disable Automatic Updates?"
-msgstr "Automatické aktualizace"
+msgstr "Zakázat automatické aktualizace?"
 
 #: src/pages/settings/Settings.qml:238
 msgid ""
@@ -705,10 +704,15 @@ msgid ""
 "and more.<br><b>There will be no reminders if you forget to update. You "
 "should not leave automatic updates off for long periods of time.</b>"
 msgstr ""
+"Pokud zakážete automatické aktualizace, přijdete o automatické opravy "
+"bezpečnostních zranitelností a chyb, nové funkce, vylepšenou podporu "
+"hardwaru a další.<br><b>Pokud na aktualizaci zapomenete, nebudete na ni "
+"nijak upozorněni. Automatické aktualizace byste neměli mít vypnuté po delší "
+"dobu.</b>"
 
 #: src/pages/settings/Settings.qml:248
 msgid "I understand the risks."
-msgstr ""
+msgstr "Rozumím rizikům."
 
 #: src/pages/settings/Settings.qml:286
 msgid "OS Settings (read-only)"
