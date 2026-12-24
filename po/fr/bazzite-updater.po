@@ -18,7 +18,7 @@ msgstr ""
 
 #: src/main.cpp:102
 msgid "Application for updating and managing your system"
-msgstr ""
+msgstr "Application pour gérer et mettre à jour votre système"
 
 #: src/main.cpp:104
 msgid "© 2025-2026 Robert French"
@@ -38,12 +38,11 @@ msgstr ""
 "Le programme de retour en arrière n'a pas été trouvé ou n'a pas pu démarrer."
 
 #: src/pages/other_utils/other_utils.cpp:82
-#, fuzzy
 msgid ""
 "If steam is open, you must restart it before %1 will appear in your library."
 msgstr ""
-"Steam a besoin d'être relancé pour que Mises à jour puisse apparaître dans "
-"votre bibliothèque."
+"Si Steam est ouvert, vous aurez besoin de le relancer pour que %1 puisse "
+"apparaître dans votre bibliothèque."
 
 #: src/pages/other_utils/other_utils.cpp:90
 msgid "steamos-add-to-steam program was not found or failed to start."
@@ -182,10 +181,11 @@ msgid "About %1"
 msgstr "À propos de %1"
 
 #: src/pages/Main.qml:28
-#, fuzzy
 msgid ""
 "Automatic Updates are disabled. You can enable them in the Settings page."
-msgstr "Automatique"
+msgstr ""
+"Les mises à jour automatiques sont désactivées. Vous pouvez les activer dans "
+"la page Paramètres."
 
 #: src/pages/Main.qml:268 src/pages/system_update/SystemUpdate.qml:21
 #: src/pages/system_update/SystemUpdate.qml:120
@@ -209,7 +209,6 @@ msgid "Settings"
 msgstr "Paramètres"
 
 #: src/pages/Main.qml:334
-#, fuzzy
 msgctxt "About <configured name for this application>"
 msgid "About %1"
 msgstr "À propos de %1"
@@ -332,7 +331,6 @@ msgstr ""
 
 #: src/pages/other_utils/FCLayeredPackages.qml:88
 #: src/pages/rebase_page/RebasePage.qml:52
-#, fuzzy
 msgid ""
 "Certain features, such as managing layered packages and rebasing, require "
 "your password and are only available in desktop mode. Please open %1 in "
@@ -340,8 +338,7 @@ msgid ""
 msgstr ""
 "Certaines fonctionnalités, telles que la gestion de paquets superposés ou le "
 "rebasage, ont besoin votre mot de passe et ne sont disponible que sur le "
-"mode bureau. Veuillez alors ouvrir Mises à jour sur le mode bureau pour y "
-"avoir accès."
+"mode bureau. Veuillez alors ouvrir %1 dans le mode bureau pour y avoir accès."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:112
 msgid "Remove all layered packages"
@@ -433,28 +430,24 @@ msgid "General Utilities"
 msgstr "Outils communs"
 
 #: src/pages/other_utils/OtherUtils.qml:142
-#, fuzzy
 msgid "Add %1 to your Steam library"
-msgstr "Ajouter Mises à jour à votre bibliothèque Steam"
+msgstr "Ajouter %1 à votre bibliothèque Steam"
 
 #: src/pages/other_utils/OtherUtils.qml:143
-#, fuzzy
 msgid ""
 "You will need to restart Steam if it is running for %1 to appear in your "
 "library."
 msgstr ""
-"Vous aurez besoin de redémarrer Steam pour que Mises à jour puisse "
-"apparaître dans votre bibliothèque."
+"Vous aurez besoin de redémarrer Steam pour que %1 puisse apparaître dans "
+"votre bibliothèque."
 
 #: src/pages/other_utils/OtherUtils.qml:151
-#, fuzzy
 msgid "Adding %1 to Steam Failed."
-msgstr "Échec de l'ajout de Mises à jour à Steam."
+msgstr "Échec de l'ajout de %1 à Steam."
 
 #: src/pages/other_utils/OtherUtils.qml:153
-#, fuzzy
 msgid "Adding %1 to Steam Succeeded!"
-msgstr "Mises à jour a été ajouté à Steam avec succès ! "
+msgstr "%1 a été ajouté à Steam avec succès ! "
 
 #: src/pages/other_utils/OtherUtils.qml:167
 msgctxt "card to display info from os-release"
@@ -693,26 +686,26 @@ msgid "OS Settings"
 msgstr "Paramètres système"
 
 #: src/pages/settings/Settings.qml:210
-#, fuzzy
 msgid "Automatic updates"
-msgstr "Automatique"
+msgstr "Mises à jour automatiques"
 
 #: src/pages/settings/Settings.qml:212
 msgid "Open Settings in desktop mode to change automatic updates."
 msgstr ""
+"Veuillez ouvrir les paramètres dans le mode bureau pour modifier les mises à "
+"jour automatiques."
 
 #: src/pages/settings/Settings.qml:213
 msgid "Install updates automatically for all users."
-msgstr ""
+msgstr "Installe les mises à jour automatiquement pour tous les utilisateurs."
 
 #: src/pages/settings/Settings.qml:230
 msgid "Could not change automatic updates."
-msgstr ""
+msgstr "Les mises à jour automatiques n'ont pas pu être désactivés."
 
 #: src/pages/settings/Settings.qml:237
-#, fuzzy
 msgid "Disable Automatic Updates?"
-msgstr "Automatique"
+msgstr "Désactiver les mises à jour automatiques ?"
 
 #: src/pages/settings/Settings.qml:238
 msgid ""
@@ -721,10 +714,16 @@ msgid ""
 "and more.<br><b>There will be no reminders if you forget to update. You "
 "should not leave automatic updates off for long periods of time.</b>"
 msgstr ""
+"Si vous désactiver les mises à jour automatiques, il se pourrait que vous "
+"manqueriez des mises à jour de sécurité pour corriger des vulnérabilités et "
+"des bogues, l'ajout de nouvelles fonctionnalités, la prise en charge "
+"améliorée du matériel et plus.<br><b>Il n'y aura pas de rappel si vous "
+"oubliez de mettre à jour votre système. Il n'est pas recommandé d'éteindre "
+"les mises à jour automatiques pendant des périodes prolongées de temps.</b>"
 
 #: src/pages/settings/Settings.qml:248
 msgid "I understand the risks."
-msgstr ""
+msgstr "Je comprends les risques."
 
 #: src/pages/settings/Settings.qml:286
 msgid "OS Settings (read-only)"
