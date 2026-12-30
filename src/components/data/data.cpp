@@ -55,8 +55,8 @@ void AppData::loadStorageSpace()
     });
 }
 
-// (ex: u"bazzite-updater/config.ini"_s) Returns the full path to the config file that should be used.
-QString findConfigFile(const QString &relativePath)
+// (ex: u"config.ini"_s) Returns the full path to the config file that should be used.
+QString findConfigFile(const QString &filename)
 {
     QStringList bases;
 
@@ -65,16 +65,29 @@ QString findConfigFile(const QString &relativePath)
      * configs in the standard places under /etc and /usr
      */
 
-    bases.append({u"/etc"_s, u"/usr/local/etc"_s, u"/usr/share"_s, u"/usr/etc"_s});
+    bases.append({u"/etc/teal-updater"_s, //
+                  u"/etc/bazzite-updater"_s,
+                  u"/usr/local/etc/teal-updater"_s,
+                  u"/usr/local/etc/bazzite-updater"_s,
+                  u"/usr/share/teal-updater"_s,
+                  u"/usr/share/bazzite-updater"_s,
+                  u"/usr/etc/teal-updater"_s,
+                  u"/usr/etc/bazzite-updater"_s});
 
     // append XDG_CONFIG_DIRS last because any user (or malicious program run by the user) can change it
-    if (auto xdg_config = qEnvironmentVariable("XDG_CONFIG_DIRS"); xdg_config.isEmpty())
-        bases.append(u"/etc/xdg"_s);
-    else
-        bases.append(xdg_config.split(u':', Qt::SkipEmptyParts));
+    const QStringList xdg_dirs = qEnvironmentVariable("XDG_CONFIG_DIRS").split(u':', Qt::SkipEmptyParts);
+    if (xdg_dirs.isEmpty()) {
+        bases.append(u"/etc/xdg/teal-updater"_s);
+        bases.append(u"/etc/xdg/bazzite-updater"_s);
+    } else {
+        for (const QString &dir : xdg_dirs) {
+            bases.append(dir + u"/teal-updater"_s);
+            bases.append(dir + u"/bazzite-updater"_s);
+        }
+    }
 
     for (const QString &dir : bases) {
-        const QString path = QDir(dir).filePath(relativePath);
+        const QString path = QDir(dir).filePath(filename);
         QFile file(path);
 
         if (file.exists()) {
@@ -84,7 +97,7 @@ QString findConfigFile(const QString &relativePath)
                 qWarning() << "Config found at " << path << " but could not open: " << file.errorString();
         }
     }
-    qWarning() << "App Config file not found: " << relativePath;
+    qWarning() << "App Config file not found: " << filename;
     return u""_s;
 }
 
@@ -338,7 +351,7 @@ void AppData::loadAboutDataOs(const QJsonObject &osRelease)
 {
     aboutDataOsStatus.loading = true;
 
-    QFile aboutData(findConfigFile(u"bazzite-updater/KAboutData_OS.json"_s));
+    QFile aboutData(findConfigFile(u"KAboutData_OS.json"_s));
     if (!aboutData.open(QIODevice::ReadOnly | QIODevice::Text)) {
         qWarning() << "Failed to open KAboutData_OS";
         aboutDataOs[u"displayName"_s] = u"Failed to fetch information."_s;

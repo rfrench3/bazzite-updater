@@ -230,5 +230,5 @@ inline static AppData *appData = AppData::instance();
 
 QJsonObject runJson(const QString &program, const QStringList &args);
 
-// (ex: u"bazzite-updater/config.ini"_s) Returns the full path to the config file that should be used.
-QString findConfigFile(const QString &relativePath);
+// (ex: u"config.ini"_s) Returns the full path to the config file that should be used.
+QString findConfigFile(const QString &filename);

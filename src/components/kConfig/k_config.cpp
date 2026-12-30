@@ -25,7 +25,8 @@ AppConfig::AppConfig()
 
 void AppConfig::loadIni()
 {
-    const QString filepath = findConfigFile(u"bazzite-updater/config.ini"_s);
+    QString filepath = findConfigFile(u"config.ini"_s);
+
     const QString basePath = QFileInfo(filepath).absolutePath();
 
     KSharedConfigPtr config = KSharedConfig::openConfig(filepath, KConfig::SimpleConfig);
@@ -58,7 +59,7 @@ QStringList stringListFromJsonArray(const QJsonArray &arr)
 
 void AppConfig::loadRebaseTargets()
 {
-    QFile rebaseFile(findConfigFile(u"bazzite-updater/rebase-targets.json"_s));
+    QFile rebaseFile(findConfigFile(u"rebase-targets.json"_s));
     if (!rebaseFile.open(QIODevice::ReadOnly | QIODevice::Text)) {
         qWarning() << "Failed to open rebase-targets.json";
         return;
