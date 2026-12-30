@@ -4,7 +4,7 @@
 import QtQuick
 import QtQuick.Controls as QQC2
 import org.kde.kirigami as Kirigami
-import io.github.rfrench3.bazzite_updater
+import io.github.rfrench3.teal_updater
 
 QQC2.ToolBar {
     id: root

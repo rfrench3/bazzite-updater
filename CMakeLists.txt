@@ -64,8 +64,8 @@ include(KDEClangFormat)
 
 include(ECMSetupVersion)
 ecm_setup_version(${PROJECT_VERSION}
-    VARIABLE_PREFIX BAZZITE_UPDATER
-    VERSION_HEADER "${CMAKE_CURRENT_BINARY_DIR}/src/version-bazzite-updater.h"
+    VARIABLE_PREFIX TEAL_UPDATER
+    VERSION_HEADER "${CMAKE_CURRENT_BINARY_DIR}/src/version-teal-updater.h"
 )
 
 ecm_find_qmlmodule(org.kde.kirigamiaddons.formcard REQUIRED)

@@ -7,7 +7,7 @@ import QtQuick.Layouts
 
 import org.kde.kirigami as Kirigami
 
-import io.github.rfrench3.bazzite_updater
+import io.github.rfrench3.teal_updater
 
 ColumnLayout {
     id: root

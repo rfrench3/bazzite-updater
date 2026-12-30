@@ -5,7 +5,7 @@ add_executable(bazzite-updater)
 
 ecm_add_qml_module(bazzite-updater
     URI
-    io.github.rfrench3.bazzite_updater
+    io.github.rfrench3.teal_updater
 )
 
 set(PG_DIR "${CMAKE_CURRENT_SOURCE_DIR}/pages")

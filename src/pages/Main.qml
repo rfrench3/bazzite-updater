@@ -10,7 +10,7 @@ import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.statefulapp as StatefulApp
 
-import io.github.rfrench3.bazzite_updater
+import io.github.rfrench3.teal_updater
 import io.github.rfrench3.controllable
 
 // NOTE: Gamepad.labels.* automatically show/hide themselves depending on the presence of a controller

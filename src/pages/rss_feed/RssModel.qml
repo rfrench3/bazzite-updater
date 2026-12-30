@@ -4,7 +4,7 @@
 import QtQml
 import QtQml.Models
 import QtQml.XmlListModel
-import io.github.rfrench3.bazzite_updater
+import io.github.rfrench3.teal_updater
 
 ListModel {
     id: root

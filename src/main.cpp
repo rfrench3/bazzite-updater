@@ -14,7 +14,7 @@
 #include <QUrl>
 
 #include "data.h"
-#include "version-bazzite-updater.h"
+#include "version-teal-updater.h"
 #include <KAboutData>
 #include <KColorSchemeManager>
 #include <KIconTheme>
@@ -49,7 +49,7 @@ inline constexpr float BASE_HEIGHT = 1080.0;
 
 using namespace Qt::Literals::StringLiterals;
 
-// Handle non-gui functionality: Replace the bazzite-updater process with the selected process defined by the config.ini
+// Handle non-gui functionality: Replace the teal-updater process with the selected process defined by the config.ini
 void commandLine(char *argv[], QCoreApplication &app);
 
 void setup_theming();
@@ -98,7 +98,7 @@ int main(int argc, char *argv[])
 
     KAboutData aboutData(u"bazzite-updater"_s,
                          appConfig()->appName(),
-                         QStringLiteral(BAZZITE_UPDATER_VERSION_STRING),
+                         QStringLiteral(TEAL_UPDATER_VERSION_STRING),
                          i18n("Application for updating and managing your system"),
                          KAboutLicense::Unknown, // Can't directly set v2-or-later here
                          i18n("© 2025-2026 Robert French"),
@@ -119,7 +119,7 @@ int main(int argc, char *argv[])
 
     QQmlApplicationEngine engine;
     KLocalization::setupLocalizedContext(&engine);
-    engine.loadFromModule("io.github.rfrench3.bazzite_updater", u"Main"_s);
+    engine.loadFromModule("io.github.rfrench3.teal_updater", u"Main"_s);
 
     if (engine.rootObjects().isEmpty()) {
         return EXIT_FAILURE;
@@ -131,7 +131,7 @@ int main(int argc, char *argv[])
 
     engine.rootContext()->setContextProperty(u"UseFullscreen"_s, UseFullscreen);
 
-    engine.rootContext()->setContextProperty(u"ApplicationVersion"_s, QStringLiteral(BAZZITE_UPDATER_VERSION_STRING));
+    engine.rootContext()->setContextProperty(u"ApplicationVersion"_s, QStringLiteral(TEAL_UPDATER_VERSION_STRING));
 
     // load AppData on startup instead of on first access
     AppData::instance();

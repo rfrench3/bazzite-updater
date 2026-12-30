@@ -11,7 +11,7 @@ import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.formcard as FC
 
 import io.github.rfrench3.controllable as GP
-import io.github.rfrench3.bazzite_updater
+import io.github.rfrench3.teal_updater
 
 AppPage {
     id: page

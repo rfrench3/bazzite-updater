@@ -7,7 +7,7 @@ import QtQuick
 import QtQuick.Layouts
 import org.kde.kirigamiaddons.formcard as FC
 
-import io.github.rfrench3.bazzite_updater
+import io.github.rfrench3.teal_updater
 
 Loader {
     id: root

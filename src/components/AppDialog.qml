@@ -3,7 +3,7 @@
 
 import QtQuick
 import org.kde.kirigami as Kirigami
-import io.github.rfrench3.bazzite_updater
+import io.github.rfrench3.teal_updater
 import io.github.rfrench3.controllable as GP
 
 Kirigami.PromptDialog {

@@ -10,7 +10,7 @@ import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.formcard as FC
 
-import io.github.rfrench3.bazzite_updater
+import io.github.rfrench3.teal_updater
 import io.github.rfrench3.controllable as GP
 
 // The page is split into a lot of "component" blocks only used once because it is significantly easier to read than a massive nested tree.

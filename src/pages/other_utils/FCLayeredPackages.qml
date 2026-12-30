@@ -8,7 +8,7 @@ import QtQuick.Layouts
 import QtQuick.Controls as QQC2
 import org.kde.kirigami as KG
 import org.kde.kirigamiaddons.formcard as FC
-import io.github.rfrench3.bazzite_updater
+import io.github.rfrench3.teal_updater
 import QtQml.Models
 
 FC.FormCard {

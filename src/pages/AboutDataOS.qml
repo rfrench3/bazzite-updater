@@ -1,7 +1,7 @@
 import QtQuick
 import org.kde.kirigamiaddons.formcard as FormCard
 import io.github.rfrench3.controllable
-import io.github.rfrench3.bazzite_updater
+import io.github.rfrench3.teal_updater
 
 FormCard.AboutPage {
     id: page

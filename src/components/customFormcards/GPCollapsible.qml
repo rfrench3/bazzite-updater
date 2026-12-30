@@ -4,7 +4,7 @@
 import QtQuick
 import QtQuick.Layouts
 import io.github.rfrench3.controllable as GP
-import io.github.rfrench3.bazzite_updater
+import io.github.rfrench3.teal_updater
 
 FormDelegateCollapsible {
     id: root
