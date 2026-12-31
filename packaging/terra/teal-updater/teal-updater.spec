@@ -1,13 +1,15 @@
-%global appid io.github.rfrench3.bazzite-updater
+%global appid io.github.rfrench3.teal-updater
 
-Name:           bazzite-updater
-Version:        %(cat version.txt)
+Name:           teal-updater
+Version:        1.5.3
 Release:        1%{?dist}
-Summary:        Update your Bazzite system
+Summary:        Update your system
 
-License:        GPL-2.0-or-later
-URL:            https://github.com/rfrench3/bazzite-updater
-Source0:        %{url}/archive/refs/tags/%{version}.tar.gz
+License:        GPL-2.0-or-later AND BSD-3-Clause AND CC0-1.0
+URL:            https://github.com/rfrench3/teal-updater
+Source0:        %{url}/archive/refs/heads/main.tar.gz#/%{name}-main.tar.gz
+
+Packager:       Robert French <frenchrobertm@outlook.com>
 
 BuildRequires:  desktop-file-utils
 BuildRequires:  libappstream-glib
@@ -33,44 +35,55 @@ BuildRequires:  cmake(KF6I18n)
 BuildRequires:  cmake(KF6IconThemes)
 BuildRequires:  cmake(KF6KirigamiAddons)
 
+
 Requires:       kf6-kirigami%{?_isa}
 Requires:       kf6-kirigami-addons%{?_isa}
 Requires:       kf6-qqc2-desktop-style%{?_isa}
+Requires:       qt6-controllable%{?_isa}
 Requires:       qqc2-breeze-style%{?_isa}
 Requires:       qt6-qtimageformats%{?_isa}
-Requires:       qt6-controllable%{?_isa}
+Requires:       hicolor-icon-theme
+Requires:       systemd%{?_isa} >= 258
 
-Provides:       bazzite-updater = %{version}-%{release}
+Provides:       teal-updater = %{evr}
 
 %description
-This is a convenient, easy-to-use interface for updating your Bazzite system.
+This is a convenient, easy-to-use interface for updating a Linux system.
+By default it is configured for Bazzite, and distributors are expected
+to modify those configurations within their image build.
 - Simple and powerful
-- Full support for all input types (keyboard/mouse, controller, touchscreen)
+- Full support for all input types (keyboard, mouse, controller, touchscreen)
+- Highly configurable
 
 %prep
-%autosetup
+%autosetup -n %{name}-main
+
+%conf
+%cmake
 
 %build
-%cmake
 %cmake_build
 
 %install
 %cmake_install
-%find_lang bazzite-updater
+%find_lang teal-updater
 
 %check
 appstream-util validate-relax --nonet %{buildroot}%{_kf6_metainfodir}/%{appid}.*.xml || :
 desktop-file-validate %{buildroot}%{_kf6_datadir}/applications/%{appid}.desktop
 
-%files -f bazzite-updater.lang
-%license LICENSES/{BSD-3-Clause.txt,CC0-1.0.txt,GPL-2.0-or-later.txt,FSFAP.txt}
+%files -f teal-updater.lang
+%license LICENSES/{BSD-3-Clause.txt,CC0-1.0.txt,GPL-2.0-or-later.txt}
 %doc README.md
-%{_kf6_bindir}/bazzite-updater
-%{_kf6_datadir}/applications/%{appid}.desktop
-%{_kf6_metainfodir}/%{appid}.*.xml
-%{_kf6_datadir}/icons/hicolor/scalable/apps/%{appid}.svg
-%{_kf6_datadir}/bazzite-updater/
+%{_bindir}/teal-updater
+%{_appsdir}/%{appid}.desktop
+%{_metainfodir}/%{appid}.*.xml
+%{_scalableiconsdir}/%{appid}.svg
+%{_datadir}/%{name}
 
 %changelog
+* Sat Jul 04 2026 Robert French - 0.8.0
+- Added config file support
+
 * Thu Feb 05 2026 Robert French
 - Initial rpm build of Bazzite Updater

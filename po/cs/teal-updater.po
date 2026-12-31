@@ -1,65 +1,64 @@
-# Traduction de bazzite-updater.
+# Czech translation for teal-updater.
 # Copyright (C) 2026, Robert French
-# This file is distributed under the same license as the PACKAGE package.
-# Mimolet <themimolet@proton.me>, 2026.
+# This file is distributed under the same license as the teal-updater package.
+# Daniel Rusek <mail@asciiwolf.com>, 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: bazzite-updater\n"
+"Project-Id-Version: teal-updater\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Mimolet <themimolet@proton.me>\n"
-"Language-Team: French <international-french@discourse.gnome.org>\n"
-"Language: fr\n"
+"Last-Translator: Daniel Rusek <mail@asciiwolf.com>\n"
+"Language-Team: \n"
+"Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Gtranslator 51.0\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n>=2 && n<=4 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: src/main.cpp:102
 msgid "Application for updating and managing your system"
-msgstr "Application pour gérer et mettre à jour votre système"
+msgstr "Aplikace pro aktualizaci a správu vašeho systému"
 
 #: src/main.cpp:104
 msgid "© 2025-2026 Robert French"
-msgstr "© 2025-2026 Robert French"
+msgstr "© 2025–2026 Robert French"
 
 #: src/main.cpp:105
 msgid ""
 "This application can be used through a controller or keyboard to perform "
 "various update-related system tasks!"
 msgstr ""
-"Cette application peut être utilisée avec une manette ou un clavier pour "
-"effectuer des tâches de mises à jour système !"
+"Tuto aplikaci lze ovládat pomocí ovladače nebo klávesnice a provádět v ní "
+"různé systémové úlohy související s aktualizacemi!"
 
 #: src/pages/other_utils/other_utils.cpp:56
 msgid "Rollback program was not found or failed to start."
-msgstr ""
-"Le programme de retour en arrière n'a pas été trouvé ou n'a pas pu démarrer."
+msgstr "Program pro vrácení změn nebyl nalezen nebo se jej nepodařilo spustit."
 
 #: src/pages/other_utils/other_utils.cpp:82
 msgid ""
 "If steam is open, you must restart it before %1 will appear in your library."
 msgstr ""
-"Si Steam est ouvert, vous aurez besoin de le relancer pour que %1 puisse "
-"apparaître dans votre bibliothèque."
+"Pokud je Steam spuštěný, musíte jej restartovat, aby se aplikace %1 "
+"zobrazila ve vaší knihovně."
 
 #: src/pages/other_utils/other_utils.cpp:90
 msgid "steamos-add-to-steam program was not found or failed to start."
 msgstr ""
-"Le programme steamos-add-to-steam n'a pas été trouvé ou n'a pas pu démarrer."
+"Program steamos-add-to-steam nebyl nalezen nebo se jej nepodařilo spustit."
 
 #: src/pages/other_utils/other_utils.cpp:122
 msgid "rpm-ostree failed to start or was not found."
-msgstr "rpm-ostree n'a pas été trouvé ou n'a pas pu démarrer."
+msgstr "rpm-ostree se nepodařilo spustit nebo nebyl nalezen."
 
 #: src/pages/other_utils/other_utils.cpp:155
 msgid "rpm-ostree was not found or failed to start."
-msgstr "rpm-ostree n'a pas été trouvé ou n'a pas pu démarrer."
+msgstr "rpm-ostree nebyl nalezen nebo se jej nepodařilo spustit."
 
 #: src/pages/system_update/system_update.cpp:124
 msgid "There is not enough free space available for system updates."
-msgstr "Il n'y a pas assez d'espace disponible pour des mises à jour système."
+msgstr "Pro aktualizace systému není k dispozici dostatek volného místa."
 
 #: src/pages/system_update/system_update.cpp:131
 msgid ""
@@ -68,235 +67,233 @@ msgid ""
 "\n"
 "They can be removed on the Other Utilities page."
 msgstr ""
-"Les paquets superposés suivants empêchent la mise à jour du système : %1\n"
+"Následující vrstvené balíčky brání úspěšnému provedení aktualizace systému: "
+"%1\n"
 "\n"
-"Ils peuvent être supprimés depuis la page « Autres outils »."
+"Lze je odebrat na stránce Další nástroje."
 
 #: src/components/console/ConsoleDrawer.qml:57
 msgid "Copy to Clipboard"
-msgstr "Copier dans le presse-papiers"
+msgstr "Kopírovat do schránky"
 
 #: src/components/console/ConsoleDrawer.qml:60
 msgid "Text Copied"
-msgstr "Texte copié"
+msgstr "Text zkopírován"
 
 #: src/components/console/ConsoleDrawer.qml:74
 msgid "Close"
-msgstr "Fermer"
+msgstr "Zavřít"
 
 #: src/components/console/ConsoleView.qml:79
 msgid "Warning: "
-msgstr "Attention :"
+msgstr "Varování: "
 
 #: src/components/console/ConsoleView.qml:83
 msgid "Error: "
-msgstr "Erreur :"
+msgstr "Chyba: "
 
 #: src/components/console/ConsoleView.qml:86
 msgid "Debug: "
-msgstr "Debogage :"
+msgstr "Ladění: "
 
 #: src/components/console/ConsoleView.qml:90
 msgid "Critical Error: "
-msgstr "Erreur critique :"
+msgstr "Kritická chyba: "
 
 #: src/components/customFormcards/FCOsRelease.qml:19
 msgctxt "button label"
 msgid "Hide os-release"
-msgstr "Masquer os-release"
+msgstr "Skrýt os-release"
 
 #: src/components/customFormcards/FCOsRelease.qml:19
 msgctxt "button label"
 msgid "Display os-release"
-msgstr "Afficher os-release"
+msgstr "Zobrazit os-release"
 
 #: src/components/customFormcards/FCOstreeInfo.qml:24
 msgid "There is a pending system update. You must reboot to apply it."
 msgstr ""
-"Une mise à jour système est en attente. Vous devez redémarrer votre appareil "
-"pour l'appliquer."
+"Je k dispozici čekající aktualizace systému. K jejímu použití je nutné "
+"provést restart."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:35
 msgid "Current Image"
-msgstr "Image actuelle"
+msgstr "Aktuální obraz"
 
 #: src/components/customFormcards/FCOstreeInfo.qml:64
 msgid "Last Update"
-msgstr "Dernière mise à jour"
+msgstr "Poslední aktualizace"
 
 #: src/components/customFormcards/FCOstreeInfo.qml:78
 msgid "The best drivers for your GPU are provided by the Linux kernel."
-msgstr ""
-"Les meilleurs pilotes pour votre carte graphique sont issus du noyau Linux."
+msgstr "Nejlepší ovladače pro vaši grafickou kartu poskytuje jádro Linuxu."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:80
 #: src/components/customFormcards/FCOstreeInfo.qml:82
 msgid "The best drivers for your GPU are "
-msgstr "Les meilleurs pilotes pour votre carte graphique sont "
+msgstr "Nejlepší ovladače pro vaši grafickou kartu jsou "
 
 #: src/components/customFormcards/FCOstreeInfo.qml:84
 msgid "Your GPU is unsupported."
-msgstr "Votre carte graphique n'est pas prise en charge."
+msgstr "Vaše grafická karta není podporována."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:104
 msgid "You have the best drivers installed."
-msgstr "Les meilleurs pilotes sont déjà installés."
+msgstr "Máte nainstalovány nejlepší ovladače."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:108
 msgid "You do not have any nvidia drivers installed."
-msgstr "Aucun pilote NVIDIA n'est installé."
+msgstr "Nemáte nainstalovány žádné ovladače nvidia."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:110
 msgid "You currently have nvidia installed."
-msgstr "Le pilote NVIDIA est déjà installé."
+msgstr "Momentálně máte nainstalovány ovladače nvidia."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:112
 msgid "You currently have nvidia-open installed."
-msgstr "Le pilote NVIDIA Open est déjà installé."
+msgstr "Momentálně máte nainstalovány ovladače nvidia-open."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:130
 msgid "Display less information"
-msgstr "Afficher moins d'informations"
+msgstr "Zobrazit méně informací"
 
 #: src/components/customFormcards/FCOstreeInfo.qml:130
 msgid "Display more information"
-msgstr "Afficher plus d'informations"
+msgstr "Zobrazit více informací"
 
 #: src/components/customFormcards/FormCardCollapsible.qml:42
 msgid "Read more"
-msgstr "Plus de détails"
+msgstr "Číst více"
 
 #: src/components/customFormcards/FormCardCollapsible.qml:50
 msgid "Read less"
-msgstr "Moins de détails"
+msgstr "Číst méně"
 
 #: src/pages/AboutDataApp.qml:7
 msgctxt "@title"
 msgid "About Application"
-msgstr "À propos"
+msgstr "O aplikaci"
 
 #: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:325
 msgctxt "About (user's OS)"
 msgid "About %1"
-msgstr "À propos de %1"
+msgstr "O systému %1"
 
 #: src/pages/Main.qml:28
 msgid ""
 "Automatic Updates are disabled. You can enable them in the Settings page."
 msgstr ""
-"Les mises à jour automatiques sont désactivées. Vous pouvez les activer dans "
-"la page Paramètres."
+"Automatické aktualizace jsou zakázány. Můžete je povolit na stránce "
+"Nastavení."
 
 #: src/pages/Main.qml:268 src/pages/system_update/SystemUpdate.qml:21
 #: src/pages/system_update/SystemUpdate.qml:120
 msgid "System Update"
-msgstr "Mises à jour système"
+msgstr "Aktualizace systému"
 
 #: src/pages/Main.qml:280 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
-msgstr "Autres outils"
+msgstr "Další nástroje"
 
 #: src/pages/Main.qml:292 src/pages/rebase_page/RebasePage.qml:21
 msgid "Rebase Helper"
-msgstr "Aide au rebasage"
+msgstr "Pomocník pro rebase"
 
 #: src/pages/Main.qml:304 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
-msgstr "Actualité"
+msgstr "Oznámení"
 
 #: src/pages/Main.qml:316 src/pages/settings/Settings.qml:17
 msgid "Settings"
-msgstr "Paramètres"
+msgstr "Nastavení"
 
 #: src/pages/Main.qml:334
 msgctxt "About <configured name for this application>"
 msgid "About %1"
-msgstr "À propos de %1"
+msgstr "O aplikaci %1"
 
 #: src/pages/Main.qml:347
 msgid "Reboot System"
-msgstr "Redémarrer le système"
+msgstr "Restartovat systém"
 
 #: src/pages/Main.qml:358
 msgid "Quit"
-msgstr "Quitter"
+msgstr "Ukončit"
 
 #: src/pages/Main.qml:374
 msgctxt "@title:window"
 msgid "Reboot System"
-msgstr "Redémarrer le système"
+msgstr "Restartovat systém"
 
 #: src/pages/Main.qml:379
 msgid "This will reboot the system."
-msgstr "Cela va redémarrer votre appareil."
+msgstr "Toto restartuje váš systém."
 
 #: src/pages/Main.qml:384
 msgid "Reboot"
-msgstr "Redémarrer"
+msgstr "Restartovat"
 
 #: src/pages/Main.qml:390 src/pages/Main.qml:467
 #: src/pages/rebase_page/RebasePage.qml:181 src/pages/settings/Settings.qml:268
 msgid "Cancel"
-msgstr "Annuler"
+msgstr "Zrušit"
 
 #: src/pages/Main.qml:407
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
 msgstr ""
-"Mises à jour n'a pas pu redémarrer votre système. Veuillez redémarrer avec "
-"le menu système pour appliquer les changements."
+"Aplikaci se nepodařilo restartovat systém. Pro uplatnění změn proveďte "
+"restart prostřednictvím systémové nabídky."
 
 #: src/pages/Main.qml:413
 msgid "Exit Application"
-msgstr "Fermer l'application"
+msgstr "Ukončit aplikaci"
 
 #: src/pages/Main.qml:420
 msgid "You must reboot to apply system updates."
-msgstr "Un redémarrage est nécessaire pour appliquer les changements."
+msgstr "Pro uplatnění aktualizací systému je nutné provést restart."
 
 #: src/pages/Main.qml:420
 msgid "No command is running, you may exit safely."
-msgstr ""
-"Aucune commande n'est en cours d'exécution, vous pouvez quitter "
-"l'application."
+msgstr "Není spuštěn žádný příkaz, můžete bezpečně ukončit."
 
 #: src/pages/Main.qml:423
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
 msgstr ""
-"Quitter l'application avant que les commandes ne soient achevées pourrait "
-"casser votre système."
+"Aplikaci byste neměli ukončovat, dokud neskončí právě probíhající příkaz. "
+"Pokud ji ukončíte předčasně, může dojít k poškození systému."
 
 #: src/pages/Main.qml:425
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
 msgstr ""
-"Si vous quitter l'application avant que les commandes soient achevées, ses "
-"changements ne seront pas appliqués."
+"Pokud aplikaci ukončíte před dokončením spuštěného příkazu, nemusí dojít k "
+"uplatnění jeho změn."
 
 #: src/pages/Main.qml:435
 msgid "Do not show this again"
-msgstr "Ne plus afficher ce message"
+msgstr "Znovu nezobrazovat"
 
 #: src/pages/Main.qml:460
 msgctxt "dialog to exit the application"
 msgid "Exit"
-msgstr "Quitter"
+msgstr "Ukončit"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:49
 msgid "Close layered packages view"
-msgstr "Fermer la vue des paquets superposés"
+msgstr "Zavřít zobrazení vrstvených balíčků"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:49
 msgid "View layered packages"
-msgstr "Afficher les paquets superposés"
+msgstr "Zobrazit vrstvené balíčky"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:53
 msgid "Active Layered Packages (%1):"
-msgstr "Paquets superposés actifs (%1) :"
+msgstr "Aktivní vrstvené balíčky (%1):"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:56
 msgid ""
@@ -304,20 +301,19 @@ msgid ""
 "layered packages will become active only after you reboot. The controls "
 "apply to Staged layered packages."
 msgstr ""
-"Les paquets superposés actifs sont présents sur le système en cours "
-"d'exécution, alors que les paquets superposés en attente vont devenir actif "
-"seulement après le redémarrage. Les contrôles appliquent aux paquets "
-"superposés en attente."
+"Ve vašem běžícím systému jsou přítomny aktivní vrstvené balíčky, zatímco "
+"připravené vrstvené balíčky se stanou aktivními až po restartu. Ovládací "
+"prvky se vztahují na připravené vrstvené balíčky."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:61
 #: src/pages/other_utils/FCLayeredPackages.qml:77
 msgctxt "Displayed when a list of layered packages is empty"
 msgid "None"
-msgstr "Aucun"
+msgstr "Žádné"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:68
 msgid "Staged Layered Packages (%1):"
-msgstr "Paquets superposés en attente (%1) :"
+msgstr "Připravené vrstvené balíčky (%1):"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:71
 msgid ""
@@ -325,9 +321,9 @@ msgid ""
 "a package. Avoid layering packages whenever possible, as it can cause system "
 "updates to fail."
 msgstr ""
-"La superposition de paquets (layering) est un dernier recours quand il n'y a "
-"pas d'autres moyens d'installer un paquet. C'est une pratique à éviter, cela "
-"peut faire échouer des mises à jour système."
+"Vrstvení balíčků je až krajním řešením pro případy, kdy balíček nelze "
+"nainstalovat žádným jiným způsobem. Pokud je to možné, vrstvení balíčků se "
+"vyhněte, protože může způsobit selhání aktualizací systému."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:88
 #: src/pages/rebase_page/RebasePage.qml:52
@@ -336,51 +332,51 @@ msgid ""
 "your password and are only available in desktop mode. Please open %1 in "
 "desktop mode to access these features."
 msgstr ""
-"Certaines fonctionnalités, telles que la gestion de paquets superposés ou le "
-"rebasage, ont besoin votre mot de passe et ne sont disponible que sur le "
-"mode bureau. Veuillez alors ouvrir %1 dans le mode bureau pour y avoir accès."
+"Některé funkce, jako je správa vrstvených balíčků a rebase, vyžadují zadání "
+"hesla a jsou dostupné pouze v režimu plochy. Pro přístup k těmto funkcím "
+"prosím otevřete aplikaci %1 v režimu plochy."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:112
 msgid "Remove all layered packages"
-msgstr "Enlever tous les paquets superposés"
+msgstr "Odstranit všechny vrstvené balíčky"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:131
 msgid "Remove selected packages"
-msgstr "Enlever les paquets sélectionnés"
+msgstr "Odstranit vybrané balíčky"
 
 #: src/pages/other_utils/OtherUtils.qml:23
 #: src/pages/rebase_page/RebasePage.qml:26
 #: src/pages/system_update/SystemUpdate.qml:69
 msgid "Toggle Console"
-msgstr "Afficher/masquer la console"
+msgstr "Přepnout konzoli"
 
 #: src/pages/other_utils/OtherUtils.qml:32
 msgid "Rollback Last Update"
-msgstr "Retour arrière à une version antérieure"
+msgstr "Vrátit zpět poslední aktualizaci"
 
 #: src/pages/other_utils/OtherUtils.qml:42
 msgid ""
 "This will revert the last update to your system. Your user-level files such "
 "as documents and games will not be affected."
 msgstr ""
-"Cela va annuler votre dernière mise à jour système. Vos fichiers "
-"utilisateurs comme vos documents et vos jeux ne seront pas affectés."
+"Tímto vrátíte zpět poslední aktualizaci systému. Vaše uživatelské soubory, "
+"jako jsou dokumenty a hry, zůstanou nedotčeny."
 
 #: src/pages/other_utils/OtherUtils.qml:50
 msgid "Confirm"
-msgstr "Confirmer"
+msgstr "Potvrdit"
 
 #: src/pages/other_utils/OtherUtils.qml:58
 msgid "Initiate Rollback"
-msgstr "Commencer le retour arrière"
+msgstr "Zahájit vrácení změn"
 
 #: src/pages/other_utils/OtherUtils.qml:62
 msgid "Rollback Started"
-msgstr "Début du retour arrière"
+msgstr "Zahájeno vrácení změn"
 
 #: src/pages/other_utils/OtherUtils.qml:65
 msgid "Rollback Failed."
-msgstr "Échec du retour arrière."
+msgstr "Vrácení změn selhalo."
 
 #: src/pages/other_utils/OtherUtils.qml:65
 #: src/pages/other_utils/OtherUtils.qml:96
@@ -388,88 +384,87 @@ msgstr "Échec du retour arrière."
 #: src/pages/other_utils/OtherUtils.qml:151
 #: src/pages/system_update/SystemUpdate.qml:39
 msgid "Open console"
-msgstr "Ouvrir la console"
+msgstr "Otevřít konzoli"
 
 #: src/pages/other_utils/OtherUtils.qml:67
 msgid "Rollback Succeeded!"
-msgstr "Retour arrière réussi !"
+msgstr "Vrácení změn proběhlo úspěšně!"
 
 #: src/pages/other_utils/OtherUtils.qml:81
 msgid "Layered Packages"
-msgstr "Paquets superposés"
+msgstr "Vrstvené balíčky"
 
 #: src/pages/other_utils/OtherUtils.qml:94
 msgid ""
 "If those layered packages caused updates to fail, you should now be able to "
 "update successfully."
 msgstr ""
-"Si ces paquets superposés ont causé l'échec de mises à jour, vous pourrez "
-"dorénavant mettre à jour votre système en toute tranquillité."
+"Pokud tyto vrstvené balíčky způsobovaly selhání aktualizací, nyní byste měli "
+"být schopni aktualizaci úspěšně provést."
 
 #: src/pages/other_utils/OtherUtils.qml:96
 #: src/pages/other_utils/OtherUtils.qml:115
 msgid "Removing layered packages failed. Check console for more details."
 msgstr ""
-"Échec de la suppression des paquets superposés. Consultez la console pour "
-"plus de détails."
+"Odstranění vrstvených balíčků selhalo. Další podrobnosti naleznete v konzoli."
 
 #: src/pages/other_utils/OtherUtils.qml:113
 msgid ""
 "If layered packages caused updates to fail, you should now be able to update "
 "successfully."
 msgstr ""
-"Si les paquets superposés ont causé l'échec de mises à jour, vous pourrez "
-"dorénavant mettre à jour votre système en toute tranquillité. "
+"Pokud vrstvené balíčky způsobovaly selhání aktualizací, nyní byste měli být "
+"schopni aktualizaci úspěšně provést."
 
 #: src/pages/other_utils/OtherUtils.qml:124
 msgid "System Image Information"
-msgstr "Informations sur l'image système"
+msgstr "Informace o obrazu systému"
 
 #: src/pages/other_utils/OtherUtils.qml:132
 msgid "General Utilities"
-msgstr "Outils communs"
+msgstr "Obecné nástroje"
 
 #: src/pages/other_utils/OtherUtils.qml:142
 msgid "Add %1 to your Steam library"
-msgstr "Ajouter %1 à votre bibliothèque Steam"
+msgstr "Přidat %1 do své Steam knihovny"
 
 #: src/pages/other_utils/OtherUtils.qml:143
 msgid ""
 "You will need to restart Steam if it is running for %1 to appear in your "
 "library."
 msgstr ""
-"Vous aurez besoin de redémarrer Steam pour que %1 puisse apparaître dans "
-"votre bibliothèque."
+"Pokud je Steam spuštěný, bude nutné jej restartovat, aby se aplikace %1 "
+"zobrazila ve vaší knihovně."
 
 #: src/pages/other_utils/OtherUtils.qml:151
 msgid "Adding %1 to Steam Failed."
-msgstr "Échec de l'ajout de %1 à Steam."
+msgstr "Přidání aplikace %1 do služby Steam selhalo."
 
 #: src/pages/other_utils/OtherUtils.qml:153
 msgid "Adding %1 to Steam Succeeded!"
-msgstr "%1 a été ajouté à Steam avec succès ! "
+msgstr "Přidání aplikace %1 do služby Steam proběhlo úspěšně!"
 
 #: src/pages/other_utils/OtherUtils.qml:167
 msgctxt "card to display info from os-release"
 msgid "Additional Information"
-msgstr "Informations supplémentaires"
+msgstr "Další informace"
 
 #: src/pages/rebase_page/FCSystemImage.qml:29
 msgid "Fetch all tags"
-msgstr "Récupérer toutes les étiquettes"
+msgstr "Načíst všechny štítky"
 
 #: src/pages/rebase_page/FCSystemImage.qml:54
 msgid "Fetching tags"
-msgstr "Récupération des étiquettes"
+msgstr "Načítání štítků"
 
 #: src/pages/rebase_page/FCSystemImage.qml:60
 msgid "Failed to fetch tags."
-msgstr "Échec de la récupération des étiquettes."
+msgstr "Nepodařilo se načíst štítky."
 
 #: src/pages/rebase_page/FCSystemImage.qml:75
 msgctxt "all tags, used in 'List of {tag} tags' string."
 msgid "all"
-msgstr "tout"
+msgstr "vše"
 
 #: src/pages/rebase_page/FCSystemImage.qml:135
 msgid ""
@@ -477,40 +472,39 @@ msgid ""
 "updates. You should only use them temporarily if you are waiting for a "
 "critical bug to be fixed in the latest version."
 msgstr ""
-"Les étiquettes marquées avec une date ou un numéro de version ne vont pas "
-"recevoir de mise à jour. Elles ne devraient être utilisées que "
-"temporairement, le temps qu'un bug vous importunant soit corrigé dans la "
-"toute dernière version."
+"Štítky označené konkrétním datem nebo verzí nebudou dostávat bezpečnostní "
+"aktualizace ani aktualizace funkcí. Měli byste je používat pouze dočasně, "
+"pokud čekáte na opravu kritické chyby v nejnovější verzi."
 
 #: src/pages/rebase_page/FCSystemImage.qml:143
 #: src/pages/rebase_page/FCSystemImage.qml:172
 msgid "%1 (Current Tag)"
-msgstr "%1 (Étiquette actuelle)"
+msgstr "%1 (Aktuální štítek)"
 
 #: src/pages/rebase_page/FCSystemImage.qml:153
 msgctxt "List of tags classified as stable, testing, etc"
 msgid "List of %1 tags"
-msgstr "Liste de %1 étiquettes"
+msgstr "Seznam štítků %1"
 
 #: src/pages/rebase_page/RebasePage.qml:58
 msgid "Current System Image"
-msgstr "Image système actuelle"
+msgstr "Aktuální obraz systému"
 
 #: src/pages/rebase_page/RebasePage.qml:76
 msgid "Available System Images"
-msgstr "Image système disponible"
+msgstr "Dostupné obrazy systému"
 
 #: src/pages/rebase_page/RebasePage.qml:81
 msgid "Filter by Features"
-msgstr "Filtrer par fonction"
+msgstr "Filtrovat podle funkcí"
 
 #: src/pages/rebase_page/RebasePage.qml:127
 msgid "Results (%1)"
-msgstr "Résultats (%1)"
+msgstr "Výsledky (%1)"
 
 #: src/pages/rebase_page/RebasePage.qml:162
 msgid "Confirm rebase"
-msgstr "Confirmer le rebase"
+msgstr "Potvrdit rebase"
 
 #: src/pages/rebase_page/RebasePage.qml:163
 msgid ""
@@ -522,76 +516,77 @@ msgid ""
 "to a tag with a date or version, you will not get system-level security and "
 "feature updates until you return to a base tag."
 msgstr ""
-"L'opération va prendre un certain temps. Une fois terminée, vous aurez "
-"besoin de redémarrer votre système pour appliquer les changements.\n"
-"Cible : %1\n"
+"Toto bude trvat dlouho a poté bude nutné provést restart, aby se změny "
+"projevily.\n"
+"Cíl: %1\n"
 "\n"
-"Le programme va vous demander votre mot de passe plusieurs fois pour "
-"continuer. Si vous rebasez votre système sur une étiquette avec une date ou "
-"un numéro de version, vous n'aurez plus de mise à jour jusqu'à ce que vous "
-"rebasez sur une étiquette de base."
+"Pro pokračování může být nutné opakovaně zadat heslo. Pokud provedete rebase "
+"na štítek s konkrétním datem nebo verzí, nebudete dostávat bezpečnostní "
+"aktualizace ani aktualizace funkcí systému, dokud se nevrátíte na základní "
+"štítek."
 
 #: src/pages/rebase_page/RebasePage.qml:169
 msgid "The rebase succeeded! Restart to apply changes."
-msgstr ""
-"Le rebase s'est achevé sans soucis. Vous pouvez redémarrer pour appliquer "
-"les changements."
+msgstr "Rebase proběhl úspěšně! Pro uplatnění změn proveďte restart."
 
 #: src/pages/rebase_page/RebasePage.qml:171
 msgid "The rebase failed. Check the console for more information."
-msgstr ""
-"Le rebase a échoué. Vous pouvez consulter la console pour avoir plus "
-"d'informations."
+msgstr "Rebase selhal. Další informace naleznete v konzoli."
 
 #: src/pages/rebase_page/RebasePage.qml:177 src/pages/settings/Settings.qml:264
 msgctxt "Dialog confirmation"
 msgid "Ok"
-msgstr "Ok"
+msgstr "OK"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:105
 msgctxt "elapsed time"
 msgid "in the future"
-msgstr "dans le futur"
+msgstr "v budoucnu"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:107
 msgctxt "elapsed time"
 msgid "just now"
-msgstr "à l’instant"
+msgstr "právě teď"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:109
 msgctxt "elapsed time"
 msgid "%1 minute ago"
 msgid_plural "%1 minutes ago"
-msgstr[0] "il y a %1 minute"
-msgstr[1] "il y a %1 minutes"
+msgstr[0] "před %1 minutou"
+msgstr[1] "před %1 minutami"
+msgstr[2] "před %1 minutami"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:111
 msgctxt "elapsed time"
 msgid "%1 hour ago"
 msgid_plural "%1 hours ago"
-msgstr[0] "il y a %1 heure"
-msgstr[1] "il y a %1 heures"
+msgstr[0] "před %1 hodinou"
+msgstr[1] "před %1 hodinami"
+msgstr[2] "před %1 hodinami"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:113
 msgctxt "elapsed time"
 msgid "%1 day ago"
 msgid_plural "%1 days ago"
-msgstr[0] "il y a %1 jour"
-msgstr[1] "il y a %1 jours"
+msgstr[0] "před %1 dnem"
+msgstr[1] "před %1 dny"
+msgstr[2] "před %1 dny"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:115
 msgctxt "elapsed time"
 msgid "%1 month ago"
 msgid_plural "%1 months ago"
-msgstr[0] "il y a %1 mois"
-msgstr[1] "il y a %1 mois"
+msgstr[0] "před %1 měsícem"
+msgstr[1] "před %1 měsíci"
+msgstr[2] "před %1 měsíci"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:117
 msgctxt "elapsed time"
 msgid "%1 year ago"
 msgid_plural "%1 years ago"
-msgstr[0] "il y a %1 an"
-msgstr[1] "il y a %1 ans"
+msgstr[0] "před %1 rokem"
+msgstr[1] "před %1 roky"
+msgstr[2] "před %1 lety"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:120
 msgctxt "absolute date followed by relative time, e.g. 5 March (2 days ago)"
@@ -601,111 +596,106 @@ msgstr "%1 (%2)"
 #: src/pages/rss_feed/RssPage.qml:30
 msgctxt "@info:placeholder"
 msgid "No changelogs have been provided."
-msgstr "Aucune liste de changements n'a été fourni."
+msgstr "Nebyly poskytnuty žádné seznamy změn."
 
 #: src/pages/rss_feed/RssPage.qml:36
 msgctxt "@info:placeholder"
 msgid "Loading changelog"
-msgstr "Chargement de la liste des changements"
+msgstr "Načítání seznamu změn"
 
 #: src/pages/rss_feed/RssPage.qml:56
 msgctxt "@info:placeholder"
 msgid "Error loading changelogs:"
-msgstr "Erreur lors du chargement de la liste :"
+msgstr "Chyba při načítání seznamů změn:"
 
 #: src/pages/rss_feed/RssPage.qml:61
 msgctxt "@info:placeholder"
 msgid "An error has occurred loading changelogs."
-msgstr ""
-"Une erreur s'est produite lors du chargement de la liste des changements."
+msgstr "Při načítání seznamů změn došlo k chybě."
 
 #: src/pages/settings/Settings.qml:20
 msgid "Interface Settings"
-msgstr "Paramètres de l'interface"
+msgstr "Nastavení rozhraní"
 
 #: src/pages/settings/Settings.qml:25
 msgid "Reboot on exit reminder"
-msgstr "Rappel du redémarrage à la sortie"
+msgstr "Připomenutí restartu při ukončení"
 
 #: src/pages/settings/Settings.qml:26
 msgid ""
 "Display a popup when exiting the app after a command completes, reminding "
 "you to reboot to apply changes."
 msgstr ""
-"Affiche une fenêtre contextuelle lors de la fermeture de l'application après "
-"l'exécution d'une commande, vous rappelant de redémarrer pour appliquer les "
-"changements."
+"Při ukončování aplikace po dokončení příkazu zobrazit vyskakovací okno, "
+"které připomene nutnost restartu pro uplatnění změn."
 
 #: src/pages/settings/Settings.qml:41
 msgid "Default fullscreen state"
-msgstr "État du plein écran par défaut"
+msgstr "Výchozí stav celé obrazovky"
 
 #: src/pages/settings/Settings.qml:42
 msgid "Should the application launch in fullscreen mode?"
-msgstr "Est-ce que l'application devrait démarrer en mode Plein Écran ?"
+msgstr "Má se aplikace spustit v režimu celé obrazovky?"
 
 #: src/pages/settings/Settings.qml:57
 msgid "Default console state"
-msgstr "État par défaut de la console"
+msgstr "Výchozí stav konzole"
 
 #: src/pages/settings/Settings.qml:58
 msgid "Should the console panels start opened?"
-msgstr "Est-ce que la console devrait démarré ouverte ? "
+msgstr "Mají se panely konzole spustit v otevřeném stavu?"
 
 #: src/pages/settings/Settings.qml:73
 msgid "Navigation Drawer State"
-msgstr "État du panneau de navigation"
+msgstr "Stav navigačního panelu"
 
 #: src/pages/settings/Settings.qml:74
 msgid "Should the navigation panel remain open, or should it close?"
-msgstr ""
-"Est-ce que le panneau de navigation devrait rester ouvert, ou devrait-il se "
-"fermer ?"
+msgstr "Měl by navigační panel zůstat otevřený, nebo by se měl zavřít?"
 
 #: src/pages/settings/Settings.qml:83
 msgctxt "@option:radio"
 msgid "Automatic"
-msgstr "Automatique"
+msgstr "Automaticky"
 
 #: src/pages/settings/Settings.qml:87
 msgctxt "@option:radio"
 msgid "Always Open"
-msgstr "Toujours ouvert"
+msgstr "Vždy otevřen"
 
 #: src/pages/settings/Settings.qml:91
 msgctxt "@option:radio"
 msgid "Manually Opened"
-msgstr "Ouvert manuellement"
+msgstr "Otevírán ručně"
 
 #: src/pages/settings/Settings.qml:182
 msgid "Restore Defaults"
-msgstr "Restaurer les paramètres par défaut"
+msgstr "Obnovit výchozí nastavení"
 
 #: src/pages/settings/Settings.qml:191
 msgid "OS Settings"
-msgstr "Paramètres système"
+msgstr "Nastavení OS"
 
 #: src/pages/settings/Settings.qml:210
 msgid "Automatic updates"
-msgstr "Mises à jour automatiques"
+msgstr "Automatické aktualizace"
 
 #: src/pages/settings/Settings.qml:212
 msgid "Open Settings in desktop mode to change automatic updates."
 msgstr ""
-"Veuillez ouvrir les paramètres dans le mode bureau pour modifier les mises à "
-"jour automatiques."
+"Chcete-li změnit automatické aktualizace, otevřete Nastavení v režimu plochy."
 
 #: src/pages/settings/Settings.qml:213
 msgid "Install updates automatically for all users."
-msgstr "Installe les mises à jour automatiquement pour tous les utilisateurs."
+msgstr "Automaticky instalovat aktualizace pro všechny uživatele."
 
 #: src/pages/settings/Settings.qml:230
 msgid "Could not change automatic updates."
-msgstr "Les mises à jour automatiques n'ont pas pu être désactivés."
+msgstr "Automatické aktualizace se nepodařilo změnit."
 
 #: src/pages/settings/Settings.qml:237
 msgid "Disable Automatic Updates?"
-msgstr "Désactiver les mises à jour automatiques ?"
+msgstr "Zakázat automatické aktualizace?"
 
 #: src/pages/settings/Settings.qml:238
 msgid ""
@@ -714,194 +704,183 @@ msgid ""
 "and more.<br><b>There will be no reminders if you forget to update. You "
 "should not leave automatic updates off for long periods of time.</b>"
 msgstr ""
-"Si vous désactiver les mises à jour automatiques, il se pourrait que vous "
-"manqueriez des mises à jour de sécurité pour corriger des vulnérabilités et "
-"des bogues, l'ajout de nouvelles fonctionnalités, la prise en charge "
-"améliorée du matériel et plus.<br><b>Il n'y aura pas de rappel si vous "
-"oubliez de mettre à jour votre système. Il n'est pas recommandé d'éteindre "
-"les mises à jour automatiques pendant des périodes prolongées de temps.</b>"
+"Pokud zakážete automatické aktualizace, přijdete o automatické opravy "
+"bezpečnostních zranitelností a chyb, nové funkce, vylepšenou podporu "
+"hardwaru a další.<br><b>Pokud na aktualizaci zapomenete, nebudete na ni "
+"nijak upozorněni. Automatické aktualizace byste neměli mít vypnuté po delší "
+"dobu.</b>"
 
 #: src/pages/settings/Settings.qml:248
 msgid "I understand the risks."
-msgstr "Je comprends les risques."
+msgstr "Rozumím rizikům."
 
 #: src/pages/settings/Settings.qml:286
 msgid "OS Settings (read-only)"
-msgstr "Paramètres système (lecture seule)"
+msgstr "Nastavení OS (pouze pro čtení)"
 
 #: src/pages/settings/Settings.qml:291
 msgid "No system update command is defined."
-msgstr "Aucune commande de mise à jour système n'est définie."
+msgstr "Není definován příkaz pro aktualizaci systému."
 
 #: src/pages/settings/Settings.qml:292
 msgid "System Update Command"
-msgstr "Commande de mise à jour système"
+msgstr "Příkaz pro aktualizaci systému"
 
 #: src/pages/settings/Settings.qml:298
 msgid "No system rollback command is defined."
-msgstr "Aucune commande de retour arrière système est définie."
+msgstr "Není definován příkaz pro vrácení změn systému."
 
 #: src/pages/settings/Settings.qml:299
 msgid "System Rollback Command"
-msgstr "Commande système pour le retour arrière "
+msgstr "Příkaz pro vrácení změn systému"
 
 #: src/pages/settings/Settings.qml:306
 msgid "Allow commands to be cancelled early?"
-msgstr "Autoriser les commandes à être interrompues ?"
+msgstr "Umožnit předčasné zrušení příkazů?"
 
 #: src/pages/settings/Settings.qml:312
 msgid "No announcements/changelogs source is set."
-msgstr "Aucune source d'information est définie."
+msgstr "Není nastaven zdroj oznámení / seznamů změn."
 
 #: src/pages/settings/Settings.qml:313
 msgid "Changelogs RSS feed"
-msgstr "Flux RSS de liste des changements "
+msgstr "RSS kanál se seznamy změn"
 
 #: src/pages/settings/Settings.qml:320
 msgid "Enable the system rebase page"
-msgstr "Activer la page de rebase du système"
+msgstr "Povolit stránku pro rebase systému"
 
 #: src/pages/system_update/StorageFooter.qml:28
 msgctxt "progress bar displaying used storage space vs total available space"
 msgid "System Drive Used (%1)"
-msgstr "Lecteur système utilisé (%1)"
+msgstr "Využití systémového disku (%1)"
 
 #: src/pages/system_update/SystemUpdate.qml:26
 msgid "Start update"
-msgstr "Démarrer la mise à jour"
+msgstr "Spustit aktualizaci"
 
 #: src/pages/system_update/SystemUpdate.qml:31
 msgid "System Updating"
-msgstr "Mise à jour en cours"
+msgstr "Aktualizace systému"
 
 #: src/pages/system_update/SystemUpdate.qml:33
 msgid "Update Started"
-msgstr "Début de la mise à jour"
+msgstr "Aktualizace zahájena"
 
 #: src/pages/system_update/SystemUpdate.qml:37
 msgid "Update Failed."
-msgstr "La mise à jour a échouée."
+msgstr "Aktualizace selhala."
 
 #: src/pages/system_update/SystemUpdate.qml:39
 msgid "Update Failed. Check console for more details."
-msgstr "Échec de la mise à jour. Consultez la console pour plus de détails."
+msgstr "Aktualizace selhala. Další podrobnosti naleznete v konzoli."
 
 #: src/pages/system_update/SystemUpdate.qml:47
 msgid "Update Succeeded!"
-msgstr "Mise à jour réussie !"
+msgstr "Aktualizace proběhla úspěšně!"
 
 #: src/pages/system_update/SystemUpdate.qml:49
 msgid "System Updated!"
-msgstr "Système mis à jour !"
+msgstr "Systém aktualizován!"
 
 #: src/pages/system_update/SystemUpdate.qml:55
 msgid "You must reboot to apply changes."
-msgstr "Un redémarrage est nécessaire pour appliquer les changements."
+msgstr "Pro uplatnění změn je nutné provést restart."
 
 #: src/pages/system_update/SystemUpdate.qml:57
 msgid "No reboot necessary."
-msgstr "Aucun redémarrage nécessaire."
+msgstr "Není nutný restart."
 
 #: src/pages/system_update/SystemUpdate.qml:92
 msgid "Update Error"
-msgstr "Erreur de mise à jour"
+msgstr "Chyba při aktualizaci"
 
 #: src/pages/system_update/SystemUpdate.qml:98
 msgid "Ok"
-msgstr "Ok"
+msgstr "OK"
 
 #: src/pages/system_update/SystemUpdate.qml:161
 msgid "Click to update System Image and Software"
-msgstr "Mettre à jour l'image système et les logiciels"
+msgstr "Kliknutím aktualizujete obraz systému a software"
 
 #: src/pages/system_update/SystemUpdate.qml:170
 msgctxt "label, last update to the system."
 msgid "Last Update"
-msgstr "Dernière mise à jour"
+msgstr "Poslední aktualizace"
 
 #: src/pages/system_update/SystemUpdate.qml:172
 msgid "Right now!"
-msgstr "Maintenant !"
+msgstr "Právě teď!"
 
 #: src/pages/system_update/SystemUpdate.qml:209
 msgid "The System Update command is not defined."
-msgstr "La commande de mise à jour système n'est pas définie."
+msgstr "Není definován příkaz System Update."
 
 #: src/pages/system_update/SystemUpdate.qml:210
-msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
+msgid ""
+"Make sure the config file (/usr/share/teal-updater/config.ini) is present."
 msgstr ""
-"Veuillez vérifier que le fichier de configuration (/etc/bazzite-updater/"
-"config.ini) est présent."
+"Ujistěte se, že konfigurační soubor (/usr/share/teal-updater/config.ini) "
+"existuje."
 
 #: src/pages/system_update/SystemUpdate.qml:357
 msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
-msgstr[0] "%1 paquet superposé"
-msgstr[1] "%1 paquets superposés"
+msgstr[0] "%1 vrstvený balíček"
+msgstr[1] "%1 vrstvené balíčky"
+msgstr[2] "%1 vrstvených balíčků"
+
+#~ msgctxt "Features for the current system image"
+#~ msgid "The features of this image are unknown."
+#~ msgstr "Funkce tohoto obrazu nejsou známy."
 
 #~ msgid "loading..."
-#~ msgstr "chargement…"
+#~ msgstr "načítání..."
 
 #~ msgid "Image"
-#~ msgstr "Image"
+#~ msgstr "Obraz"
 
 #~ msgid "Vendor"
-#~ msgstr "Fournisseur"
+#~ msgstr "Výrobce"
 
 #~ msgid "Ref"
 #~ msgstr "Ref"
 
 #~ msgid "Tag"
-#~ msgstr "Étiquette"
+#~ msgstr "Štítek"
 
 #~ msgid "Branch"
-#~ msgstr "Branche"
+#~ msgstr "Větev"
 
 #~ msgid "Base Name"
-#~ msgstr "Nom de la base"
+#~ msgstr "Název základu"
 
 #~ msgid "Fedora Version"
-#~ msgstr "Version de Fedora"
+#~ msgstr "Verze Fedory"
 
 #~ msgid "Version"
-#~ msgstr "Version"
+#~ msgstr "Verze"
 
 #~ msgid "Version (Pretty)"
-#~ msgstr "Version (Pretty)"
+#~ msgstr "Verze (hezčí)"
 
 #~ msgid "Release Date"
-#~ msgstr "Date de sortie"
+#~ msgstr "Datum vydání"
 
 #, fuzzy
 #~ msgctxt "About <configured name for Bazzite Updater>"
 #~ msgid "About %1"
-#~ msgstr "À propos de %1"
+#~ msgstr "O systému %1"
 
 #~ msgid "Bazzite Updater"
-#~ msgstr "Mises à jour"
+#~ msgstr "Aktualizátor Bazzite"
 
 #~ msgctxt "@title:window"
 #~ msgid "Bazzite Updater"
-#~ msgstr "Mises à jour"
+#~ msgstr "Aktualizátor Bazzite"
 
 #~ msgid "About Bazzite Updater"
-#~ msgstr "À propos de Mises à jour"
+#~ msgstr "O aplikaci Aktualizátor Bazzite"
 
 #~ msgid "Updating and rebasing utility for Bazzite"
-#~ msgstr "Utilitaire de mise à jour et de rebasage de Bazzite"
-
-#, fuzzy
-#~ msgid "Layered Packages (%1 Active):"
-#~ msgstr "Paquets superposés (%1):"
-
-#, fuzzy
-#~ msgid "Layered Packages (%1 Next Boot):"
-#~ msgstr "Paquets superposés (%1):"
-
-#, fuzzy
-#~ msgid "Incoming Layered Packages:"
-#~ msgstr "Paquets superposés"
-
-#, fuzzy
-#~ msgid "Layered Packages after reboot (%1):"
-#~ msgstr "Paquets superposés (%1):"
+#~ msgstr "Nástroj pro aktualizaci a rebase systému Bazzite"

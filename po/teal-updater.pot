@@ -1,12 +1,12 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the bazzite-updater package.
+# This file is distributed under the same license as the teal-updater package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: bazzite-updater\n"
+"Project-Id-Version: teal-updater\n"
 "Report-Msgid-Bugs-To: \n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
@@ -757,7 +757,8 @@ msgid "The System Update command is not defined."
 msgstr ""
 
 #: src/pages/system_update/SystemUpdate.qml:210
-msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
+msgid ""
+"Make sure the config file (/usr/share/teal-updater/config.ini) is present."
 msgstr ""
 
 #: src/pages/system_update/SystemUpdate.qml:357

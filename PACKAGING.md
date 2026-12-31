@@ -12,14 +12,14 @@ If you are not using Terra, this will also need to be packaged.
 
 The project will install itself according to CMake's settings, but for simplicity I will assume default settings such as `CMAKE_INSTALL_PREFIX=/usr` were used.
 
-Here are all of the files that might need to be edited. `/etc/bazzite-updater` overrules `/usr/share/bazzite-updater` as is expected.
+Here are all of the files that might need to be edited. `/etc/teal-updater` overrules `/usr/share/teal-updater` as is expected.
 
 ```sh
 /usr
 └── share
     ├── applications
-    │   └── io.github.rfrench3.bazzite-updater.desktop
-    ├── bazzite-updater
+    │   └── io.github.rfrench3.teal-updater.desktop
+    ├── teal-updater
     │   ├── config.ini
     │   ├── KAboutData_OS.json
     │   └── rebase-targets.json
@@ -27,10 +27,10 @@ Here are all of the files that might need to be edited. `/etc/bazzite-updater` o
         └── hicolor
             └── scalable
                 └── apps
-                    └── io.github.rfrench3.bazzite-updater.svg
+                    └── io.github.rfrench3.teal-updater.svg
 ```
 
-The application will display in the menu as "System Updater". If you replace it with a custom name and do not translate it I recommend leaving the default translations instead of removing them, because the default translated name will still make sense. If you want to change the application's icon, you will need to replace the `svg` file. Otherwise, edit the files in `/usr/share/bazzite-updater` as needed.
+The application will display in the menu as "System Updater". If you replace it with a custom name and do not translate it I recommend leaving the default translations instead of removing them, because the default translated name will still make sense. If you want to change the application's icon, you will need to replace the `svg` file. Otherwise, edit the files in `/usr/share/teal-updater` as needed.
 
 ## System Update Command
 

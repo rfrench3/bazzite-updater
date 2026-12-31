@@ -207,7 +207,7 @@ Kirigami.ScrollablePage {
             visible: !AppConfig.systemUpdateCommand
             enabled: visible
             text: i18n("The System Update command is not defined.")
-            description: i18n("Make sure the config file (/etc/bazzite-updater/config.ini) is present.")
+            description: i18n("Make sure the config file (/usr/share/teal-updater/config.ini) is present.")
         }
     }
 

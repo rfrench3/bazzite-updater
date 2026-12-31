@@ -1,9 +1,9 @@
 # SPDX-License-Identifier: BSD-2-Clause
 # SPDX-FileCopyrightText: 2025-2026 Robert French <frenchrobertm@outlook.com>
 
-add_executable(bazzite-updater)
+add_executable(teal-updater)
 
-ecm_add_qml_module(bazzite-updater
+ecm_add_qml_module(teal-updater
     URI
     io.github.rfrench3.teal_updater
 )
@@ -12,7 +12,7 @@ set(PG_DIR "${CMAKE_CURRENT_SOURCE_DIR}/pages")
 set(COMP_DIR "${CMAKE_CURRENT_SOURCE_DIR}/components")
 set(FC_DIR "${COMP_DIR}/customFormcards")
 
-target_sources(bazzite-updater
+target_sources(teal-updater
     PRIVATE
     main.cpp
     utils.h
@@ -38,7 +38,7 @@ target_sources(bazzite-updater
     ${COMP_DIR}/kConfig/user_settings.cpp
 )
 
-target_include_directories(bazzite-updater
+target_include_directories(teal-updater
     PRIVATE
     ${PG_DIR}/settings
     ${PG_DIR}/system_update
@@ -54,7 +54,7 @@ set_source_files_properties(
   ${COMP_DIR}/QmlUtils.qml
   PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
 
-ecm_target_qml_sources(bazzite-updater
+ecm_target_qml_sources(teal-updater
     SOURCES
     ${PG_DIR}/Main.qml
     ${PG_DIR}/system_update/SystemUpdate.qml
@@ -85,7 +85,7 @@ ecm_target_qml_sources(bazzite-updater
     ${FC_DIR}/FormDelegateCollapsible.qml
 )
 
-target_link_libraries(bazzite-updater
+target_link_libraries(teal-updater
     PRIVATE
     Qt6::Core
     Qt6::Gui
@@ -109,4 +109,4 @@ target_link_libraries(bazzite-updater
 
 add_subdirectory(components)
 
-install(TARGETS bazzite-updater ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})
+install(TARGETS teal-updater ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})

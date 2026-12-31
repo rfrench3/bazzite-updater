@@ -2,9 +2,9 @@
 
 set -euo pipefail
 
-cd /workspaces/bazzite-updater/tests
+BASEDIR=$(cd "$(dirname "$0")" && pwd)
 
 while IFS= read -r line || [[ -n "$line" ]]; do
     echo "$line"
     sleep 0.05
-done < "./uupd-failure.txt"
+done < "$BASEDIR/uupd-failure.txt"

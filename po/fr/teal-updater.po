@@ -1,23 +1,24 @@
-# Tradução brasileira do Bazzite Updater.
+# Traduction de teal-updater.
 # Copyright (C) 2026, Robert French
-# This file is distributed under the same license as the bazzite-updater package.
-# Brazilian Portuguese translation.
+# This file is distributed under the same license as the PACKAGE package.
+# Mimolet <themimolet@proton.me>, 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: bazzite-updater\n"
+"Project-Id-Version: teal-updater\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: \n"
-"Language-Team: Brazilian Portuguese\n"
-"Language: pt_BR\n"
+"Last-Translator: Mimolet <themimolet@proton.me>\n"
+"Language-Team: French <international-french@discourse.gnome.org>\n"
+"Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Gtranslator 51.0\n"
 
 #: src/main.cpp:102
 msgid "Application for updating and managing your system"
-msgstr ""
+msgstr "Application pour gérer et mettre à jour votre système"
 
 #: src/main.cpp:104
 msgid "© 2025-2026 Robert French"
@@ -28,38 +29,37 @@ msgid ""
 "This application can be used through a controller or keyboard to perform "
 "various update-related system tasks!"
 msgstr ""
-"Este aplicativo pode ser usado com um controle ou teclado para realizar "
-"várias tarefas de atualização do sistema!"
+"Cette application peut être utilisée avec une manette ou un clavier pour "
+"effectuer des tâches de mises à jour système !"
 
 #: src/pages/other_utils/other_utils.cpp:56
 msgid "Rollback program was not found or failed to start."
-msgstr "O programa de reversão não foi encontrado ou não pôde ser iniciado."
+msgstr ""
+"Le programme de retour en arrière n'a pas été trouvé ou n'a pas pu démarrer."
 
 #: src/pages/other_utils/other_utils.cpp:82
-#, fuzzy
 msgid ""
 "If steam is open, you must restart it before %1 will appear in your library."
 msgstr ""
-"Se o Steam estiver aberto, reinicie-o para que o Atualizador do Bazzite "
-"apareça na sua biblioteca."
+"Si Steam est ouvert, vous aurez besoin de le relancer pour que %1 puisse "
+"apparaître dans votre bibliothèque."
 
 #: src/pages/other_utils/other_utils.cpp:90
 msgid "steamos-add-to-steam program was not found or failed to start."
 msgstr ""
-"O programa steamos-add-to-steam não foi encontrado ou não pôde ser iniciado."
+"Le programme steamos-add-to-steam n'a pas été trouvé ou n'a pas pu démarrer."
 
 #: src/pages/other_utils/other_utils.cpp:122
 msgid "rpm-ostree failed to start or was not found."
-msgstr ""
+msgstr "rpm-ostree n'a pas été trouvé ou n'a pas pu démarrer."
 
 #: src/pages/other_utils/other_utils.cpp:155
-#, fuzzy
 msgid "rpm-ostree was not found or failed to start."
-msgstr "O programa de reversão não foi encontrado ou não pôde ser iniciado."
+msgstr "rpm-ostree n'a pas été trouvé ou n'a pas pu démarrer."
 
 #: src/pages/system_update/system_update.cpp:124
 msgid "There is not enough free space available for system updates."
-msgstr "Não há espaço livre suficiente para as atualizações do sistema."
+msgstr "Il n'y a pas assez d'espace disponible pour des mises à jour système."
 
 #: src/pages/system_update/system_update.cpp:131
 msgid ""
@@ -68,231 +68,235 @@ msgid ""
 "\n"
 "They can be removed on the Other Utilities page."
 msgstr ""
+"Les paquets superposés suivants empêchent la mise à jour du système : %1\n"
+"\n"
+"Ils peuvent être supprimés depuis la page « Autres outils »."
 
 #: src/components/console/ConsoleDrawer.qml:57
 msgid "Copy to Clipboard"
-msgstr "Copiar para a área de transferência"
+msgstr "Copier dans le presse-papiers"
 
 #: src/components/console/ConsoleDrawer.qml:60
 msgid "Text Copied"
-msgstr "Texto copiado"
+msgstr "Texte copié"
 
 #: src/components/console/ConsoleDrawer.qml:74
 msgid "Close"
-msgstr "Fechar"
+msgstr "Fermer"
 
 #: src/components/console/ConsoleView.qml:79
 msgid "Warning: "
-msgstr "Aviso: "
+msgstr "Attention :"
 
 #: src/components/console/ConsoleView.qml:83
 msgid "Error: "
-msgstr "Erro: "
+msgstr "Erreur :"
 
 #: src/components/console/ConsoleView.qml:86
 msgid "Debug: "
-msgstr "Depuração: "
+msgstr "Debogage :"
 
 #: src/components/console/ConsoleView.qml:90
 msgid "Critical Error: "
-msgstr "Erro crítico: "
+msgstr "Erreur critique :"
 
 #: src/components/customFormcards/FCOsRelease.qml:19
 msgctxt "button label"
 msgid "Hide os-release"
-msgstr "Ocultar os-release"
+msgstr "Masquer os-release"
 
 #: src/components/customFormcards/FCOsRelease.qml:19
 msgctxt "button label"
 msgid "Display os-release"
-msgstr "Exibir os-release"
+msgstr "Afficher os-release"
 
 #: src/components/customFormcards/FCOstreeInfo.qml:24
 msgid "There is a pending system update. You must reboot to apply it."
 msgstr ""
-"Há uma atualização do sistema pendente. Reinicie o computador para aplicá-la."
+"Une mise à jour système est en attente. Vous devez redémarrer votre appareil "
+"pour l'appliquer."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:35
 msgid "Current Image"
-msgstr "Imagem atual"
+msgstr "Image actuelle"
 
 #: src/components/customFormcards/FCOstreeInfo.qml:64
 msgid "Last Update"
-msgstr "Última atualização"
+msgstr "Dernière mise à jour"
 
 #: src/components/customFormcards/FCOstreeInfo.qml:78
 msgid "The best drivers for your GPU are provided by the Linux kernel."
-msgstr "Os melhores drivers para sua GPU são fornecidos pelo kernel Linux."
+msgstr ""
+"Les meilleurs pilotes pour votre carte graphique sont issus du noyau Linux."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:80
 #: src/components/customFormcards/FCOstreeInfo.qml:82
 msgid "The best drivers for your GPU are "
-msgstr "Os melhores drivers para sua GPU são "
+msgstr "Les meilleurs pilotes pour votre carte graphique sont "
 
 #: src/components/customFormcards/FCOstreeInfo.qml:84
 msgid "Your GPU is unsupported."
-msgstr "Sua GPU não é compatível."
+msgstr "Votre carte graphique n'est pas prise en charge."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:104
 msgid "You have the best drivers installed."
-msgstr "Você já tem os melhores drivers instalados."
+msgstr "Les meilleurs pilotes sont déjà installés."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:108
 msgid "You do not have any nvidia drivers installed."
-msgstr "Você não tem nenhum driver NVIDIA instalado."
+msgstr "Aucun pilote NVIDIA n'est installé."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:110
 msgid "You currently have nvidia installed."
-msgstr "No momento, você tem o driver NVIDIA instalado."
+msgstr "Le pilote NVIDIA est déjà installé."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:112
 msgid "You currently have nvidia-open installed."
-msgstr "No momento, você tem o driver NVIDIA Open instalado."
+msgstr "Le pilote NVIDIA Open est déjà installé."
 
 #: src/components/customFormcards/FCOstreeInfo.qml:130
 msgid "Display less information"
-msgstr "Exibir menos informações"
+msgstr "Afficher moins d'informations"
 
 #: src/components/customFormcards/FCOstreeInfo.qml:130
 msgid "Display more information"
-msgstr "Exibir mais informações"
+msgstr "Afficher plus d'informations"
 
 #: src/components/customFormcards/FormCardCollapsible.qml:42
 msgid "Read more"
-msgstr "Ler mais"
+msgstr "Plus de détails"
 
 #: src/components/customFormcards/FormCardCollapsible.qml:50
 msgid "Read less"
-msgstr "Ler menos"
+msgstr "Moins de détails"
 
 #: src/pages/AboutDataApp.qml:7
 msgctxt "@title"
 msgid "About Application"
-msgstr "Sobre o aplicativo"
+msgstr "À propos"
 
 #: src/pages/AboutDataOS.qml:8 src/pages/Main.qml:325
 msgctxt "About (user's OS)"
 msgid "About %1"
-msgstr "Sobre %1"
+msgstr "À propos de %1"
 
 #: src/pages/Main.qml:28
-#, fuzzy
 msgid ""
 "Automatic Updates are disabled. You can enable them in the Settings page."
-msgstr "Iniciar atualização"
+msgstr ""
+"Les mises à jour automatiques sont désactivées. Vous pouvez les activer dans "
+"la page Paramètres."
 
 #: src/pages/Main.qml:268 src/pages/system_update/SystemUpdate.qml:21
 #: src/pages/system_update/SystemUpdate.qml:120
 msgid "System Update"
-msgstr "Atualização do sistema"
+msgstr "Mises à jour système"
 
 #: src/pages/Main.qml:280 src/pages/other_utils/OtherUtils.qml:18
 msgid "Other Utilities"
-msgstr "Outros utilitários"
+msgstr "Autres outils"
 
 #: src/pages/Main.qml:292 src/pages/rebase_page/RebasePage.qml:21
 msgid "Rebase Helper"
-msgstr "Assistente de rebase"
+msgstr "Aide au rebasage"
 
 #: src/pages/Main.qml:304 src/pages/rss_feed/RssPage.qml:22
 msgid "Announcements"
-msgstr "Avisos"
+msgstr "Actualité"
 
 #: src/pages/Main.qml:316 src/pages/settings/Settings.qml:17
 msgid "Settings"
-msgstr "Configurações"
+msgstr "Paramètres"
 
 #: src/pages/Main.qml:334
-#, fuzzy
 msgctxt "About <configured name for this application>"
 msgid "About %1"
-msgstr "Sobre %1"
+msgstr "À propos de %1"
 
 #: src/pages/Main.qml:347
 msgid "Reboot System"
-msgstr "Reiniciar o sistema"
+msgstr "Redémarrer le système"
 
 #: src/pages/Main.qml:358
 msgid "Quit"
-msgstr "Sair"
+msgstr "Quitter"
 
 #: src/pages/Main.qml:374
 msgctxt "@title:window"
 msgid "Reboot System"
-msgstr "Reiniciar o sistema"
+msgstr "Redémarrer le système"
 
 #: src/pages/Main.qml:379
 msgid "This will reboot the system."
-msgstr "O sistema será reiniciado."
+msgstr "Cela va redémarrer votre appareil."
 
 #: src/pages/Main.qml:384
 msgid "Reboot"
-msgstr "Reiniciar"
+msgstr "Redémarrer"
 
 #: src/pages/Main.qml:390 src/pages/Main.qml:467
 #: src/pages/rebase_page/RebasePage.qml:181 src/pages/settings/Settings.qml:268
 msgid "Cancel"
-msgstr "Cancelar"
+msgstr "Annuler"
 
 #: src/pages/Main.qml:407
 msgid ""
 "The app was unable to reboot. Reboot through your system menu to apply "
 "changes."
 msgstr ""
-"Não foi possível reiniciar o computador pelo aplicativo. Reinicie-o pelo "
-"menu do sistema para aplicar as alterações."
+"Mises à jour n'a pas pu redémarrer votre système. Veuillez redémarrer avec "
+"le menu système pour appliquer les changements."
 
 #: src/pages/Main.qml:413
 msgid "Exit Application"
-msgstr "Sair do aplicativo"
+msgstr "Fermer l'application"
 
 #: src/pages/Main.qml:420
 msgid "You must reboot to apply system updates."
-msgstr ""
-"Você precisa reiniciar o computador para aplicar as atualizações do sistema."
+msgstr "Un redémarrage est nécessaire pour appliquer les changements."
 
 #: src/pages/Main.qml:420
 msgid "No command is running, you may exit safely."
-msgstr "Nenhum comando está em execução; você pode sair com segurança."
+msgstr ""
+"Aucune commande n'est en cours d'exécution, vous pouvez quitter "
+"l'application."
 
 #: src/pages/Main.qml:423
 msgid ""
 "You should not exit the application until the running command completes. If "
 "you exit early, it may break your system."
 msgstr ""
-"Não saia do aplicativo antes que o comando em execução termine. Sair antes "
-"pode danificar o sistema."
+"Quitter l'application avant que les commandes ne soient achevées pourrait "
+"casser votre système."
 
 #: src/pages/Main.qml:425
 msgid ""
 "If you exit the application before the running command completes, it may not "
 "apply its changes."
 msgstr ""
-"Se você sair do aplicativo antes que o comando em execução termine, as "
-"alterações talvez não sejam aplicadas."
+"Si vous quitter l'application avant que les commandes soient achevées, ses "
+"changements ne seront pas appliqués."
 
 #: src/pages/Main.qml:435
 msgid "Do not show this again"
-msgstr "Não mostrar novamente"
+msgstr "Ne plus afficher ce message"
 
 #: src/pages/Main.qml:460
 msgctxt "dialog to exit the application"
 msgid "Exit"
-msgstr "Sair"
+msgstr "Quitter"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:49
 msgid "Close layered packages view"
-msgstr "Fechar a visualização dos pacotes em camadas"
+msgstr "Fermer la vue des paquets superposés"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:49
-#, fuzzy
 msgid "View layered packages"
-msgstr "Ver pacotes em camadas (%1)"
+msgstr "Afficher les paquets superposés"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:53
-#, fuzzy
 msgid "Active Layered Packages (%1):"
-msgstr "Pacotes em camadas (%1):"
+msgstr "Paquets superposés actifs (%1) :"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:56
 msgid ""
@@ -300,17 +304,20 @@ msgid ""
 "layered packages will become active only after you reboot. The controls "
 "apply to Staged layered packages."
 msgstr ""
+"Les paquets superposés actifs sont présents sur le système en cours "
+"d'exécution, alors que les paquets superposés en attente vont devenir actif "
+"seulement après le redémarrage. Les contrôles appliquent aux paquets "
+"superposés en attente."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:61
 #: src/pages/other_utils/FCLayeredPackages.qml:77
 msgctxt "Displayed when a list of layered packages is empty"
 msgid "None"
-msgstr ""
+msgstr "Aucun"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:68
-#, fuzzy
 msgid "Staged Layered Packages (%1):"
-msgstr "Pacotes em camadas (%1):"
+msgstr "Paquets superposés en attente (%1) :"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:71
 msgid ""
@@ -318,9 +325,9 @@ msgid ""
 "a package. Avoid layering packages whenever possible, as it can cause system "
 "updates to fail."
 msgstr ""
-"Adicionar pacotes em camadas deve ser o último recurso, quando não houver "
-"outra forma de instalar um pacote. Evite isso sempre que possível, pois pode "
-"fazer com que as atualizações do sistema falhem."
+"La superposition de paquets (layering) est un dernier recours quand il n'y a "
+"pas d'autres moyens d'installer un paquet. C'est une pratique à éviter, cela "
+"peut faire échouer des mises à jour système."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:88
 #: src/pages/rebase_page/RebasePage.qml:52
@@ -329,50 +336,51 @@ msgid ""
 "your password and are only available in desktop mode. Please open %1 in "
 "desktop mode to access these features."
 msgstr ""
+"Certaines fonctionnalités, telles que la gestion de paquets superposés ou le "
+"rebasage, ont besoin votre mot de passe et ne sont disponible que sur le "
+"mode bureau. Veuillez alors ouvrir %1 dans le mode bureau pour y avoir accès."
 
 #: src/pages/other_utils/FCLayeredPackages.qml:112
-#, fuzzy
 msgid "Remove all layered packages"
-msgstr "Fechar a visualização dos pacotes em camadas"
+msgstr "Enlever tous les paquets superposés"
 
 #: src/pages/other_utils/FCLayeredPackages.qml:131
-#, fuzzy
 msgid "Remove selected packages"
-msgstr "Fechar a visualização dos pacotes em camadas"
+msgstr "Enlever les paquets sélectionnés"
 
 #: src/pages/other_utils/OtherUtils.qml:23
 #: src/pages/rebase_page/RebasePage.qml:26
 #: src/pages/system_update/SystemUpdate.qml:69
 msgid "Toggle Console"
-msgstr "Mostrar/ocultar o console"
+msgstr "Afficher/masquer la console"
 
 #: src/pages/other_utils/OtherUtils.qml:32
 msgid "Rollback Last Update"
-msgstr "Reverter a última atualização"
+msgstr "Retour arrière à une version antérieure"
 
 #: src/pages/other_utils/OtherUtils.qml:42
 msgid ""
 "This will revert the last update to your system. Your user-level files such "
 "as documents and games will not be affected."
 msgstr ""
-"Isso reverterá a última atualização do sistema. Seus arquivos pessoais, como "
-"documentos e jogos, não serão afetados."
+"Cela va annuler votre dernière mise à jour système. Vos fichiers "
+"utilisateurs comme vos documents et vos jeux ne seront pas affectés."
 
 #: src/pages/other_utils/OtherUtils.qml:50
 msgid "Confirm"
-msgstr "Confirmar"
+msgstr "Confirmer"
 
 #: src/pages/other_utils/OtherUtils.qml:58
 msgid "Initiate Rollback"
-msgstr "Iniciar reversão"
+msgstr "Commencer le retour arrière"
 
 #: src/pages/other_utils/OtherUtils.qml:62
 msgid "Rollback Started"
-msgstr "Reversão iniciada"
+msgstr "Début du retour arrière"
 
 #: src/pages/other_utils/OtherUtils.qml:65
 msgid "Rollback Failed."
-msgstr "Falha na reversão."
+msgstr "Échec du retour arrière."
 
 #: src/pages/other_utils/OtherUtils.qml:65
 #: src/pages/other_utils/OtherUtils.qml:96
@@ -380,88 +388,88 @@ msgstr "Falha na reversão."
 #: src/pages/other_utils/OtherUtils.qml:151
 #: src/pages/system_update/SystemUpdate.qml:39
 msgid "Open console"
-msgstr "Abrir console"
+msgstr "Ouvrir la console"
 
 #: src/pages/other_utils/OtherUtils.qml:67
 msgid "Rollback Succeeded!"
-msgstr "Reversão concluída!"
+msgstr "Retour arrière réussi !"
 
 #: src/pages/other_utils/OtherUtils.qml:81
-#, fuzzy
 msgid "Layered Packages"
-msgstr "Pacotes em camadas (%1):"
+msgstr "Paquets superposés"
 
 #: src/pages/other_utils/OtherUtils.qml:94
 msgid ""
 "If those layered packages caused updates to fail, you should now be able to "
 "update successfully."
 msgstr ""
+"Si ces paquets superposés ont causé l'échec de mises à jour, vous pourrez "
+"dorénavant mettre à jour votre système en toute tranquillité."
 
 #: src/pages/other_utils/OtherUtils.qml:96
 #: src/pages/other_utils/OtherUtils.qml:115
-#, fuzzy
 msgid "Removing layered packages failed. Check console for more details."
-msgstr "Falha na atualização. Consulte o console para mais detalhes."
+msgstr ""
+"Échec de la suppression des paquets superposés. Consultez la console pour "
+"plus de détails."
 
 #: src/pages/other_utils/OtherUtils.qml:113
 msgid ""
 "If layered packages caused updates to fail, you should now be able to update "
 "successfully."
 msgstr ""
+"Si les paquets superposés ont causé l'échec de mises à jour, vous pourrez "
+"dorénavant mettre à jour votre système en toute tranquillité. "
 
 #: src/pages/other_utils/OtherUtils.qml:124
 msgid "System Image Information"
-msgstr "Informações da imagem do sistema"
+msgstr "Informations sur l'image système"
 
 #: src/pages/other_utils/OtherUtils.qml:132
 msgid "General Utilities"
-msgstr "Utilitários gerais"
+msgstr "Outils communs"
 
 #: src/pages/other_utils/OtherUtils.qml:142
-#, fuzzy
 msgid "Add %1 to your Steam library"
-msgstr "Adicionar o Atualizador do Bazzite à sua biblioteca Steam"
+msgstr "Ajouter %1 à votre bibliothèque Steam"
 
 #: src/pages/other_utils/OtherUtils.qml:143
-#, fuzzy
 msgid ""
 "You will need to restart Steam if it is running for %1 to appear in your "
 "library."
 msgstr ""
-"Se o Steam estiver em execução, será necessário reiniciá-lo para que o "
-"Atualizador do Bazzite apareça na sua biblioteca."
+"Vous aurez besoin de redémarrer Steam pour que %1 puisse apparaître dans "
+"votre bibliothèque."
 
 #: src/pages/other_utils/OtherUtils.qml:151
-#, fuzzy
 msgid "Adding %1 to Steam Failed."
-msgstr "Falha ao adicionar o Atualizador do Bazzite ao Steam."
+msgstr "Échec de l'ajout de %1 à Steam."
 
 #: src/pages/other_utils/OtherUtils.qml:153
-#, fuzzy
 msgid "Adding %1 to Steam Succeeded!"
-msgstr "Atualizador do Bazzite adicionado ao Steam!"
+msgstr "%1 a été ajouté à Steam avec succès ! "
 
 #: src/pages/other_utils/OtherUtils.qml:167
 msgctxt "card to display info from os-release"
 msgid "Additional Information"
-msgstr "Informações adicionais"
+msgstr "Informations supplémentaires"
 
 #: src/pages/rebase_page/FCSystemImage.qml:29
 msgid "Fetch all tags"
-msgstr "Buscar todas as tags"
+msgstr "Récupérer toutes les étiquettes"
 
 #: src/pages/rebase_page/FCSystemImage.qml:54
 msgid "Fetching tags"
-msgstr "Buscando tags"
+msgstr "Récupération des étiquettes"
 
 #: src/pages/rebase_page/FCSystemImage.qml:60
 msgid "Failed to fetch tags."
-msgstr "Falha ao buscar as tags."
+msgstr "Échec de la récupération des étiquettes."
 
 #: src/pages/rebase_page/FCSystemImage.qml:75
 msgctxt "all tags, used in 'List of {tag} tags' string."
 msgid "all"
-msgstr "todas"
+msgstr "tout"
 
 #: src/pages/rebase_page/FCSystemImage.qml:135
 msgid ""
@@ -469,39 +477,40 @@ msgid ""
 "updates. You should only use them temporarily if you are waiting for a "
 "critical bug to be fixed in the latest version."
 msgstr ""
-"Tags identificadas por uma data ou versão não recebem atualizações de "
-"segurança ou novos recursos. Use-as apenas temporariamente enquanto aguarda "
-"a correção de um erro crítico na versão mais recente."
+"Les étiquettes marquées avec une date ou un numéro de version ne vont pas "
+"recevoir de mise à jour. Elles ne devraient être utilisées que "
+"temporairement, le temps qu'un bug vous importunant soit corrigé dans la "
+"toute dernière version."
 
 #: src/pages/rebase_page/FCSystemImage.qml:143
 #: src/pages/rebase_page/FCSystemImage.qml:172
 msgid "%1 (Current Tag)"
-msgstr "%1 (tag atual)"
+msgstr "%1 (Étiquette actuelle)"
 
 #: src/pages/rebase_page/FCSystemImage.qml:153
 msgctxt "List of tags classified as stable, testing, etc"
 msgid "List of %1 tags"
-msgstr "Lista de tags %1"
+msgstr "Liste de %1 étiquettes"
 
 #: src/pages/rebase_page/RebasePage.qml:58
 msgid "Current System Image"
-msgstr "Imagem atual do sistema"
+msgstr "Image système actuelle"
 
 #: src/pages/rebase_page/RebasePage.qml:76
 msgid "Available System Images"
-msgstr "Imagens de sistema disponíveis"
+msgstr "Image système disponible"
 
 #: src/pages/rebase_page/RebasePage.qml:81
 msgid "Filter by Features"
-msgstr "Filtrar por recursos"
+msgstr "Filtrer par fonction"
 
 #: src/pages/rebase_page/RebasePage.qml:127
 msgid "Results (%1)"
-msgstr "Resultados (%1)"
+msgstr "Résultats (%1)"
 
 #: src/pages/rebase_page/RebasePage.qml:162
 msgid "Confirm rebase"
-msgstr "Confirmar rebase"
+msgstr "Confirmer le rebase"
 
 #: src/pages/rebase_page/RebasePage.qml:163
 msgid ""
@@ -513,71 +522,76 @@ msgid ""
 "to a tag with a date or version, you will not get system-level security and "
 "feature updates until you return to a base tag."
 msgstr ""
-"Isso levará bastante tempo e será necessário reiniciar depois para aplicar "
-"as alterações.\n"
-"Destino: %1\n"
+"L'opération va prendre un certain temps. Une fois terminée, vous aurez "
+"besoin de redémarrer votre système pour appliquer les changements.\n"
+"Cible : %1\n"
 "\n"
-"Pode ser necessário digitar sua senha várias vezes. Se você mudar para uma "
-"tag com data ou versão, não receberá atualizações de segurança nem de "
-"recursos do sistema até voltar para uma tag base."
+"Le programme va vous demander votre mot de passe plusieurs fois pour "
+"continuer. Si vous rebasez votre système sur une étiquette avec une date ou "
+"un numéro de version, vous n'aurez plus de mise à jour jusqu'à ce que vous "
+"rebasez sur une étiquette de base."
 
 #: src/pages/rebase_page/RebasePage.qml:169
 msgid "The rebase succeeded! Restart to apply changes."
-msgstr "Rebase concluído! Reinicie para aplicar as alterações."
+msgstr ""
+"Le rebase s'est achevé sans soucis. Vous pouvez redémarrer pour appliquer "
+"les changements."
 
 #: src/pages/rebase_page/RebasePage.qml:171
 msgid "The rebase failed. Check the console for more information."
-msgstr "Falha no rebase. Consulte o console para mais informações."
+msgstr ""
+"Le rebase a échoué. Vous pouvez consulter la console pour avoir plus "
+"d'informations."
 
 #: src/pages/rebase_page/RebasePage.qml:177 src/pages/settings/Settings.qml:264
 msgctxt "Dialog confirmation"
 msgid "Ok"
-msgstr "OK"
+msgstr "Ok"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:105
 msgctxt "elapsed time"
 msgid "in the future"
-msgstr "no futuro"
+msgstr "dans le futur"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:107
 msgctxt "elapsed time"
 msgid "just now"
-msgstr "agora mesmo"
+msgstr "à l’instant"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:109
 msgctxt "elapsed time"
 msgid "%1 minute ago"
 msgid_plural "%1 minutes ago"
-msgstr[0] "há %1 minuto"
-msgstr[1] "há %1 minutos"
+msgstr[0] "il y a %1 minute"
+msgstr[1] "il y a %1 minutes"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:111
 msgctxt "elapsed time"
 msgid "%1 hour ago"
 msgid_plural "%1 hours ago"
-msgstr[0] "há %1 hora"
-msgstr[1] "há %1 horas"
+msgstr[0] "il y a %1 heure"
+msgstr[1] "il y a %1 heures"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:113
 msgctxt "elapsed time"
 msgid "%1 day ago"
 msgid_plural "%1 days ago"
-msgstr[0] "há %1 dia"
-msgstr[1] "há %1 dias"
+msgstr[0] "il y a %1 jour"
+msgstr[1] "il y a %1 jours"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:115
 msgctxt "elapsed time"
 msgid "%1 month ago"
 msgid_plural "%1 months ago"
-msgstr[0] "há %1 mês"
-msgstr[1] "há %1 meses"
+msgstr[0] "il y a %1 mois"
+msgstr[1] "il y a %1 mois"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:117
 msgctxt "elapsed time"
 msgid "%1 year ago"
 msgid_plural "%1 years ago"
-msgstr[0] "há %1 ano"
-msgstr[1] "há %1 anos"
+msgstr[0] "il y a %1 an"
+msgstr[1] "il y a %1 ans"
 
 #: src/pages/rss_feed/FCRssDelegate.qml:120
 msgctxt "absolute date followed by relative time, e.g. 5 March (2 days ago)"
@@ -587,107 +601,111 @@ msgstr "%1 (%2)"
 #: src/pages/rss_feed/RssPage.qml:30
 msgctxt "@info:placeholder"
 msgid "No changelogs have been provided."
-msgstr "Nenhum registro de alterações foi fornecido."
+msgstr "Aucune liste de changements n'a été fourni."
 
 #: src/pages/rss_feed/RssPage.qml:36
 msgctxt "@info:placeholder"
 msgid "Loading changelog"
-msgstr "Carregando registro de alterações"
+msgstr "Chargement de la liste des changements"
 
 #: src/pages/rss_feed/RssPage.qml:56
 msgctxt "@info:placeholder"
 msgid "Error loading changelogs:"
-msgstr "Erro ao carregar os registros de alterações:"
+msgstr "Erreur lors du chargement de la liste :"
 
 #: src/pages/rss_feed/RssPage.qml:61
 msgctxt "@info:placeholder"
 msgid "An error has occurred loading changelogs."
-msgstr "Ocorreu um erro ao carregar os registros de alterações."
+msgstr ""
+"Une erreur s'est produite lors du chargement de la liste des changements."
 
 #: src/pages/settings/Settings.qml:20
 msgid "Interface Settings"
-msgstr "Configurações da interface"
+msgstr "Paramètres de l'interface"
 
 #: src/pages/settings/Settings.qml:25
 msgid "Reboot on exit reminder"
-msgstr "Lembrete para reiniciar ao sair"
+msgstr "Rappel du redémarrage à la sortie"
 
 #: src/pages/settings/Settings.qml:26
 msgid ""
 "Display a popup when exiting the app after a command completes, reminding "
 "you to reboot to apply changes."
 msgstr ""
-"Exibir um aviso ao sair do aplicativo após a conclusão de um comando, "
-"lembrando você de reiniciar para aplicar as alterações."
+"Affiche une fenêtre contextuelle lors de la fermeture de l'application après "
+"l'exécution d'une commande, vous rappelant de redémarrer pour appliquer les "
+"changements."
 
 #: src/pages/settings/Settings.qml:41
 msgid "Default fullscreen state"
-msgstr "Modo de tela cheia padrão"
+msgstr "État du plein écran par défaut"
 
 #: src/pages/settings/Settings.qml:42
 msgid "Should the application launch in fullscreen mode?"
-msgstr "O aplicativo deve iniciar em tela cheia?"
+msgstr "Est-ce que l'application devrait démarrer en mode Plein Écran ?"
 
 #: src/pages/settings/Settings.qml:57
 msgid "Default console state"
-msgstr "Estado padrão do console"
+msgstr "État par défaut de la console"
 
 #: src/pages/settings/Settings.qml:58
 msgid "Should the console panels start opened?"
-msgstr "Os painéis do console devem iniciar abertos?"
+msgstr "Est-ce que la console devrait démarré ouverte ? "
 
 #: src/pages/settings/Settings.qml:73
 msgid "Navigation Drawer State"
-msgstr ""
+msgstr "État du panneau de navigation"
 
 #: src/pages/settings/Settings.qml:74
 msgid "Should the navigation panel remain open, or should it close?"
 msgstr ""
+"Est-ce que le panneau de navigation devrait rester ouvert, ou devrait-il se "
+"fermer ?"
 
 #: src/pages/settings/Settings.qml:83
 msgctxt "@option:radio"
 msgid "Automatic"
-msgstr ""
+msgstr "Automatique"
 
 #: src/pages/settings/Settings.qml:87
 msgctxt "@option:radio"
 msgid "Always Open"
-msgstr ""
+msgstr "Toujours ouvert"
 
 #: src/pages/settings/Settings.qml:91
 msgctxt "@option:radio"
 msgid "Manually Opened"
-msgstr ""
+msgstr "Ouvert manuellement"
 
 #: src/pages/settings/Settings.qml:182
 msgid "Restore Defaults"
-msgstr "Restaurar padrões"
+msgstr "Restaurer les paramètres par défaut"
 
 #: src/pages/settings/Settings.qml:191
 msgid "OS Settings"
-msgstr "Configurações do sistema operacional"
+msgstr "Paramètres système"
 
 #: src/pages/settings/Settings.qml:210
-#, fuzzy
 msgid "Automatic updates"
-msgstr "Iniciar atualização"
+msgstr "Mises à jour automatiques"
 
 #: src/pages/settings/Settings.qml:212
 msgid "Open Settings in desktop mode to change automatic updates."
 msgstr ""
+"Veuillez ouvrir les paramètres dans le mode bureau pour modifier les mises à "
+"jour automatiques."
 
 #: src/pages/settings/Settings.qml:213
 msgid "Install updates automatically for all users."
-msgstr ""
+msgstr "Installe les mises à jour automatiquement pour tous les utilisateurs."
 
 #: src/pages/settings/Settings.qml:230
 msgid "Could not change automatic updates."
-msgstr ""
+msgstr "Les mises à jour automatiques n'ont pas pu être désactivés."
 
 #: src/pages/settings/Settings.qml:237
-#, fuzzy
 msgid "Disable Automatic Updates?"
-msgstr "Iniciar atualização"
+msgstr "Désactiver les mises à jour automatiques ?"
 
 #: src/pages/settings/Settings.qml:238
 msgid ""
@@ -696,172 +714,195 @@ msgid ""
 "and more.<br><b>There will be no reminders if you forget to update. You "
 "should not leave automatic updates off for long periods of time.</b>"
 msgstr ""
+"Si vous désactiver les mises à jour automatiques, il se pourrait que vous "
+"manqueriez des mises à jour de sécurité pour corriger des vulnérabilités et "
+"des bogues, l'ajout de nouvelles fonctionnalités, la prise en charge "
+"améliorée du matériel et plus.<br><b>Il n'y aura pas de rappel si vous "
+"oubliez de mettre à jour votre système. Il n'est pas recommandé d'éteindre "
+"les mises à jour automatiques pendant des périodes prolongées de temps.</b>"
 
 #: src/pages/settings/Settings.qml:248
 msgid "I understand the risks."
-msgstr ""
+msgstr "Je comprends les risques."
 
 #: src/pages/settings/Settings.qml:286
 msgid "OS Settings (read-only)"
-msgstr "Configurações do sistema operacional (somente leitura)"
+msgstr "Paramètres système (lecture seule)"
 
 #: src/pages/settings/Settings.qml:291
 msgid "No system update command is defined."
-msgstr "Nenhum comando de atualização do sistema foi definido."
+msgstr "Aucune commande de mise à jour système n'est définie."
 
 #: src/pages/settings/Settings.qml:292
 msgid "System Update Command"
-msgstr "Comando de atualização do sistema"
+msgstr "Commande de mise à jour système"
 
 #: src/pages/settings/Settings.qml:298
 msgid "No system rollback command is defined."
-msgstr "Nenhum comando de reversão do sistema foi definido."
+msgstr "Aucune commande de retour arrière système est définie."
 
 #: src/pages/settings/Settings.qml:299
 msgid "System Rollback Command"
-msgstr "Comando de reversão do sistema"
+msgstr "Commande système pour le retour arrière "
 
 #: src/pages/settings/Settings.qml:306
 msgid "Allow commands to be cancelled early?"
-msgstr "Permitir o cancelamento antecipado de comandos?"
+msgstr "Autoriser les commandes à être interrompues ?"
 
 #: src/pages/settings/Settings.qml:312
 msgid "No announcements/changelogs source is set."
-msgstr "Nenhuma fonte de avisos/registros de alterações foi definida."
+msgstr "Aucune source d'information est définie."
 
 #: src/pages/settings/Settings.qml:313
 msgid "Changelogs RSS feed"
-msgstr "Feed RSS de registros de alterações"
+msgstr "Flux RSS de liste des changements "
 
 #: src/pages/settings/Settings.qml:320
 msgid "Enable the system rebase page"
-msgstr "Ativar a página de rebase do sistema"
+msgstr "Activer la page de rebase du système"
 
 #: src/pages/system_update/StorageFooter.qml:28
 msgctxt "progress bar displaying used storage space vs total available space"
 msgid "System Drive Used (%1)"
-msgstr "Espaço usado no disco do sistema (%1)"
+msgstr "Lecteur système utilisé (%1)"
 
 #: src/pages/system_update/SystemUpdate.qml:26
 msgid "Start update"
-msgstr "Iniciar atualização"
+msgstr "Démarrer la mise à jour"
 
 #: src/pages/system_update/SystemUpdate.qml:31
 msgid "System Updating"
-msgstr "Atualizando o sistema"
+msgstr "Mise à jour en cours"
 
 #: src/pages/system_update/SystemUpdate.qml:33
 msgid "Update Started"
-msgstr "Atualização iniciada"
+msgstr "Début de la mise à jour"
 
 #: src/pages/system_update/SystemUpdate.qml:37
 msgid "Update Failed."
-msgstr "Falha na atualização."
+msgstr "La mise à jour a échouée."
 
 #: src/pages/system_update/SystemUpdate.qml:39
 msgid "Update Failed. Check console for more details."
-msgstr "Falha na atualização. Consulte o console para mais detalhes."
+msgstr "Échec de la mise à jour. Consultez la console pour plus de détails."
 
 #: src/pages/system_update/SystemUpdate.qml:47
 msgid "Update Succeeded!"
-msgstr "Atualização concluída!"
+msgstr "Mise à jour réussie !"
 
 #: src/pages/system_update/SystemUpdate.qml:49
 msgid "System Updated!"
-msgstr "Sistema atualizado!"
+msgstr "Système mis à jour !"
 
 #: src/pages/system_update/SystemUpdate.qml:55
 msgid "You must reboot to apply changes."
-msgstr "Você precisa reiniciar para aplicar as alterações."
+msgstr "Un redémarrage est nécessaire pour appliquer les changements."
 
 #: src/pages/system_update/SystemUpdate.qml:57
 msgid "No reboot necessary."
-msgstr "Não é necessário reiniciar."
+msgstr "Aucun redémarrage nécessaire."
 
 #: src/pages/system_update/SystemUpdate.qml:92
 msgid "Update Error"
-msgstr "Erro de atualização"
+msgstr "Erreur de mise à jour"
 
 #: src/pages/system_update/SystemUpdate.qml:98
 msgid "Ok"
-msgstr "OK"
+msgstr "Ok"
 
 #: src/pages/system_update/SystemUpdate.qml:161
 msgid "Click to update System Image and Software"
-msgstr "Clique para atualizar a imagem do sistema e os programas"
+msgstr "Mettre à jour l'image système et les logiciels"
 
 #: src/pages/system_update/SystemUpdate.qml:170
 msgctxt "label, last update to the system."
 msgid "Last Update"
-msgstr "Última atualização"
+msgstr "Dernière mise à jour"
 
 #: src/pages/system_update/SystemUpdate.qml:172
 msgid "Right now!"
-msgstr "Agora mesmo!"
+msgstr "Maintenant !"
 
 #: src/pages/system_update/SystemUpdate.qml:209
 msgid "The System Update command is not defined."
-msgstr "O comando de atualização do sistema não foi definido."
+msgstr "La commande de mise à jour système n'est pas définie."
 
 #: src/pages/system_update/SystemUpdate.qml:210
-msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
+msgid ""
+"Make sure the config file (/usr/share/teal-updater/config.ini) is present."
 msgstr ""
-"Verifique se o arquivo de configuração (/etc/bazzite-updater/config.ini) "
-"existe."
+"Veuillez vérifier que le fichier de configuration (/usr/share/teal-updater/"
+"config.ini) est présent."
 
 #: src/pages/system_update/SystemUpdate.qml:357
 msgid "%1 Layered package"
 msgid_plural "%1 Layered packages"
-msgstr[0] "%1 pacote em camadas"
-msgstr[1] "%1 pacotes em camadas"
+msgstr[0] "%1 paquet superposé"
+msgstr[1] "%1 paquets superposés"
 
 #~ msgid "loading..."
-#~ msgstr "carregando..."
+#~ msgstr "chargement…"
 
 #~ msgid "Image"
-#~ msgstr "Imagem"
+#~ msgstr "Image"
 
 #~ msgid "Vendor"
-#~ msgstr "Fornecedor"
+#~ msgstr "Fournisseur"
 
 #~ msgid "Ref"
-#~ msgstr "Referência"
+#~ msgstr "Ref"
 
 #~ msgid "Tag"
-#~ msgstr "Tag"
+#~ msgstr "Étiquette"
 
 #~ msgid "Branch"
-#~ msgstr "Ramo"
+#~ msgstr "Branche"
 
 #~ msgid "Base Name"
-#~ msgstr "Nome da base"
+#~ msgstr "Nom de la base"
 
 #~ msgid "Fedora Version"
-#~ msgstr "Versão do Fedora"
+#~ msgstr "Version de Fedora"
 
 #~ msgid "Version"
-#~ msgstr "Versão"
+#~ msgstr "Version"
 
 #~ msgid "Version (Pretty)"
-#~ msgstr "Versão (formatada)"
+#~ msgstr "Version (Pretty)"
 
 #~ msgid "Release Date"
-#~ msgstr "Data de lançamento"
+#~ msgstr "Date de sortie"
 
 #, fuzzy
 #~ msgctxt "About <configured name for Bazzite Updater>"
 #~ msgid "About %1"
-#~ msgstr "Sobre %1"
+#~ msgstr "À propos de %1"
 
 #~ msgid "Bazzite Updater"
-#~ msgstr "Atualizador do Bazzite"
+#~ msgstr "Mises à jour"
 
 #~ msgctxt "@title:window"
 #~ msgid "Bazzite Updater"
-#~ msgstr "Atualizador do Bazzite"
+#~ msgstr "Mises à jour"
 
 #~ msgid "About Bazzite Updater"
-#~ msgstr "Sobre o Atualizador do Bazzite"
+#~ msgstr "À propos de Mises à jour"
 
 #~ msgid "Updating and rebasing utility for Bazzite"
-#~ msgstr "Utilitário de atualização e rebase do Bazzite"
+#~ msgstr "Utilitaire de mise à jour et de rebasage de Bazzite"
+
+#, fuzzy
+#~ msgid "Layered Packages (%1 Active):"
+#~ msgstr "Paquets superposés (%1):"
+
+#, fuzzy
+#~ msgid "Layered Packages (%1 Next Boot):"
+#~ msgstr "Paquets superposés (%1):"
+
+#, fuzzy
+#~ msgid "Incoming Layered Packages:"
+#~ msgstr "Paquets superposés"
+
+#, fuzzy
+#~ msgid "Layered Packages after reboot (%1):"
+#~ msgstr "Paquets superposés (%1):"

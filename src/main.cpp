@@ -91,24 +91,24 @@ int main(int argc, char *argv[])
 
     setup_theming();
 
-    const QString FULL_APP_DOMAIN = u"io.github.rfrench3.bazzite-updater"_s;
+    const QString FULL_APP_DOMAIN = u"io.github.rfrench3.teal-updater"_s;
     QGuiApplication::setDesktopFileName(FULL_APP_DOMAIN); // must be set before appConfig() is called
-    KLocalizedString::setApplicationDomain("bazzite-updater");
+    KLocalizedString::setApplicationDomain("teal-updater");
     QCoreApplication::setOrganizationName(u"UniversalBlue"_s);
 
-    KAboutData aboutData(u"bazzite-updater"_s,
+    KAboutData aboutData(u"teal-updater"_s,
                          appConfig()->appName(),
                          QStringLiteral(TEAL_UPDATER_VERSION_STRING),
                          i18n("Application for updating and managing your system"),
                          KAboutLicense::Unknown, // Can't directly set v2-or-later here
                          i18n("© 2025-2026 Robert French"),
                          i18n("This application can be used through a controller or keyboard to perform various update-related system tasks!"),
-                         u"https://github.com/rfrench3/bazzite_updater"_s,
-                         u"https://github.com/rfrench3/bazzite_updater/issues"_s);
+                         u"https://github.com/rfrench3/teal-updater"_s,
+                         u"https://github.com/rfrench3/teal-updater/issues"_s);
     aboutData.setLicense(KAboutLicense::GPL_V2, KAboutLicense::OrLaterVersions);
     aboutData.addCredit(u"Robert French"_s, u"Developer"_s, u""_s, u"https://github.com/rfrench3"_s);
     aboutData.addCredit(u"Gareth Widlansky"_s, u"Uupd integration"_s, u""_s, u"https://github.com/gerblesh"_s);
-    aboutData.addCredit(u"And many more!"_s, u"Contributors"_s, u""_s, u"https://github.com/rfrench3/bazzite-updater/graphs/contributors"_s);
+    aboutData.addCredit(u"And many more!"_s, u"Contributors"_s, u""_s, u"https://github.com/rfrench3/teal-updater/graphs/contributors"_s);
     aboutData.setDesktopFileName(FULL_APP_DOMAIN);
 
     const QIcon appIcon = QIcon::fromTheme(FULL_APP_DOMAIN, QIcon(u":/fallbackLogo"_s));

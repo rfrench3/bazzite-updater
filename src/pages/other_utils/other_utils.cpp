@@ -74,7 +74,7 @@ void OtherUtilsBackend::addToSteam(QJSValue callback)
         return;
     }
 
-    const QStringList cmd = {u"/usr/bin/steamos-add-to-steam"_s, QStandardPaths::findExecutable(u"bazzite-updater"_s)};
+    const QStringList cmd = {u"/usr/bin/steamos-add-to-steam"_s, QStandardPaths::findExecutable(u"teal-updater"_s)};
 
     auto onFinish = [=, this](int exit_code) {
         if (exit_code == 0)

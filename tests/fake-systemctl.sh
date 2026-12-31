@@ -3,7 +3,7 @@
 #   dir=$(mktemp -d)
 #   ln -s "$PWD/tests/fake-systemctl.sh" "$dir/systemctl"
 #   echo enabled > "$dir/state"
-#   PATH="$dir:$PATH" bazzite-updater
+#   PATH="$dir:$PATH" teal-updater
 # Use "masked" to hide the switch or touch "$dir/refuse" to simulate denied access.
 
 set -eu

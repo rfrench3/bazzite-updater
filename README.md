@@ -17,15 +17,15 @@ This app often uses the latest KDE/Kirigami components available in upstream Fed
 
 # Where to Install the latest release
 
-The app is available in [Terra](https://docs.terrapkg.com/usage/installing/). Once the installation instructions are met, the package will be available as `bazzite-updater`.
+The app is available in [Terra](https://docs.terrapkg.com/usage/installing/). Once the installation instructions are met, the package will be available as `teal-updater`.
 
 ```bash
-sudo dnf install bazzite-updater
+sudo dnf install teal-updater
 ```
 
 # Configuration
 
-High-level actions, like the configured Update command and system rebase targets, can be set within `/usr/share/bazzite-updater/config.ini` or `/etc/bazzite-updater/config.ini`. Settings for the interface itself can be set within the Settings page and are stored in `~/.config/bazzite-updaterrc`.
+High-level actions, like the configured Update command and system rebase targets, can be set within `/usr/share/teal-updater/config.ini` or `/etc/teal-updater/config.ini`. Settings for the interface itself can be set within the Settings page and are stored in `~/.config/teal-updaterrc`.
 
 # License
 

@@ -8,7 +8,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 file(READ "version.txt" APP_VERSION)
-project(bazzite-updater VERSION ${APP_VERSION})
+project(teal-updater VERSION ${APP_VERSION})
 
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
@@ -79,19 +79,19 @@ add_subdirectory(src)
 
 ### Install desktop files ###
 
-install(FILES io.github.rfrench3.bazzite-updater.desktop DESTINATION ${KDE_INSTALL_APPDIR})
-install(FILES io.github.rfrench3.bazzite-updater.svg DESTINATION ${CMAKE_INSTALL_PREFIX}/share/icons/hicolor/scalable/apps/)
-install(FILES io.github.rfrench3.bazzite-updater.metainfo.xml DESTINATION ${KDE_INSTALL_METAINFODIR})
+install(FILES io.github.rfrench3.teal-updater.desktop DESTINATION ${KDE_INSTALL_APPDIR})
+install(FILES io.github.rfrench3.teal-updater.svg DESTINATION ${CMAKE_INSTALL_PREFIX}/share/icons/hicolor/scalable/apps/)
+install(FILES io.github.rfrench3.teal-updater.metainfo.xml DESTINATION ${KDE_INSTALL_METAINFODIR})
 
 if(_USE_XDG_CONFIG)
   install(
     DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/src/resources/"
-    DESTINATION "${CMAKE_INSTALL_PREFIX}/etc/xdg/bazzite-updater"
+    DESTINATION "${CMAKE_INSTALL_PREFIX}/etc/xdg/teal-updater"
   )
 else()
   install(
     DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/src/resources/"
-    DESTINATION "${CMAKE_INSTALL_DATADIR}/bazzite-updater"
+    DESTINATION "${CMAKE_INSTALL_DATADIR}/teal-updater"
   )
 endif()
 

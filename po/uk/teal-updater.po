@@ -819,9 +819,10 @@ msgid "The System Update command is not defined."
 msgstr "Команду оновлення системи не визначено."
 
 #: src/pages/system_update/SystemUpdate.qml:210
-msgid "Make sure the config file (/etc/bazzite-updater/config.ini) is present."
+msgid ""
+"Make sure the config file (/usr/share/teal-updater/config.ini) is present."
 msgstr ""
-"Переконайтеся, що файл налаштувань (/etc/bazzite-updater/config.ini) існує."
+"Переконайтеся, що файл налаштувань (/usr/share/teal-updater/config.ini) існує."
 
 #: src/pages/system_update/SystemUpdate.qml:357
 msgid "%1 Layered package"

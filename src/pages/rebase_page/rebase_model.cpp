@@ -144,8 +144,8 @@ void RebaseModel::runRebase(QString image, QJSValue callback = QJSValue())
 
     appState.setRebaseRunning(true);
 
-    // TODO: ideally this would use run0
-    // https://github.com/bootc-dev/bootc/issues/2422
+    // TODO: run0 --via-shell --background='' might be able to replace pkexec, but it needs testing.
+    // It can trigger output from bash_completion installed with brew.
     QStringList program{u"pkexec"_s};
 
     if (rebaseProgram == RPM_OSTREE) {
@@ -158,7 +158,6 @@ void RebaseModel::runRebase(QString image, QJSValue callback = QJSValue())
         program << u"bootc switch --enforce-container-sigpolicy %1"_s.arg(image);
     }
 
-    // TODO: potentially try the default "bazzite" password before prompting user, if possible?
     m_console->runProcess(program, onFinish, onError);
 }
 

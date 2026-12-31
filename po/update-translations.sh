@@ -7,7 +7,7 @@ set -euo pipefail
 BASEDIR=$(cd "$(dirname "$0")/.." && pwd)
 
 cd $BASEDIR
-POTFILE="po/bazzite-updater.pot"
+POTFILE="po/teal-updater.pot"
 
 COMMON_ARGS=(
     --from-code=UTF-8
@@ -24,7 +24,7 @@ COMMON_ARGS=(
     -kki18nc:1c,2
     -kki18np:1,2
     -kki18ncp:1c,2,3
-    --package-name=bazzite-updater
+    --package-name=teal-updater
 )
 
 echo "Updating potfile..."
@@ -45,7 +45,7 @@ xgettext --files-from=- \
 sed -i '/"POT-Creation-Date:/d' "$POTFILE"
 
 echo "Updating pofiles..."
-for po in "$BASEDIR"/po/*/bazzite-updater.po; do
+for po in "$BASEDIR"/po/*/teal-updater.po; do
     msgmerge -U "$po" "$POTFILE"
     sed -i -e '/"POT-Creation-Date:/d' -e '/"PO-Revision-Date:/d' "$po"
 done
