@@ -182,10 +182,10 @@ msgid "About %1"
 msgstr "Про %1"
 
 #: src/pages/Main.qml:28
-#, fuzzy
 msgid ""
 "Automatic Updates are disabled. You can enable them in the Settings page."
-msgstr "Автоматично"
+msgstr ""
+"Автоматичні оновлення вимкнено. Увімкнути їх можна на сторінці «Параметри»."
 
 #: src/pages/Main.qml:268 src/pages/system_update/SystemUpdate.qml:21
 #: src/pages/system_update/SystemUpdate.qml:120
@@ -679,26 +679,26 @@ msgid "OS Settings"
 msgstr "Параметри системи"
 
 #: src/pages/settings/Settings.qml:210
-#, fuzzy
 msgid "Automatic updates"
-msgstr "Автоматично"
+msgstr "Автоматичні оновлення"
 
 #: src/pages/settings/Settings.qml:212
 msgid "Open Settings in desktop mode to change automatic updates."
 msgstr ""
+"Щоб увімкнути або вимкнути автоматичні оновлення, відкрийте «Параметри» в "
+"режимі робочого столу."
 
 #: src/pages/settings/Settings.qml:213
 msgid "Install updates automatically for all users."
-msgstr ""
+msgstr "Автоматично встановлювати оновлення для всіх користувачів."
 
 #: src/pages/settings/Settings.qml:230
 msgid "Could not change automatic updates."
-msgstr ""
+msgstr "Не вдалося змінити параметри автоматичних оновлень."
 
 #: src/pages/settings/Settings.qml:237
-#, fuzzy
 msgid "Disable Automatic Updates?"
-msgstr "Автоматично"
+msgstr "Вимкнути автоматичні оновлення?"
 
 #: src/pages/settings/Settings.qml:238
 msgid ""
@@ -707,10 +707,14 @@ msgid ""
 "and more.<br><b>There will be no reminders if you forget to update. You "
 "should not leave automatic updates off for long periods of time.</b>"
 msgstr ""
+"Якщо вимкнути автоматичні оновлення, ви не отримуватимете автоматичних "
+"виправлень уразливостей і помилок, нових функцій, поліпшеної підтримки "
+"обладнання тощо.<br><b>Нагадувань не буде, навіть якщо ви забудете оновити "
+"систему. Не залишайте автоматичні оновлення вимкненими надовго.</b>"
 
 #: src/pages/settings/Settings.qml:248
 msgid "I understand the risks."
-msgstr ""
+msgstr "Я розумію ризики."
 
 #: src/pages/settings/Settings.qml:286
 msgid "OS Settings (read-only)"
